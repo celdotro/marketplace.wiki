@@ -6,7 +6,7 @@ In acest WIKI sunt prezentate instructiunile generale legate de utilizarea wrapp
 # Structura
 WIKI-ul este structurat pe 2 nivele:
 1. Acest nivel cuprinde, de obicei, informatii generale legate de functionalitate si o lista a metodelor implementate de API. Exceptiile sunt procesul de autentificare si dispatcher-ul
-2. Acest nivel cuprinde 4 parti:
+2. Acest nivel cuprinde 4 parti:  
     i. Despre = prezentare generala a functionalitatii  
     ii. Parametri = detalii despre parametrii care trebuie trimisi  
     iii. Raspuns = raspunsul primit ca urmare a apelarii metodei API-ului  
