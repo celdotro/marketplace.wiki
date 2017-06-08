@@ -3,7 +3,7 @@
 * Un AWB poate fi creat numai pentru un curier, asadar livrarea la sediu este incompatibila cu metoda de creare.
 
 # Parametri
-cmd = ID-ul comenzii
+* cmd = ID-ul comenzii
 
 # Raspuns
 Un array cu urmatoarele coloane
