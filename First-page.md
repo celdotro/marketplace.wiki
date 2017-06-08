@@ -4,7 +4,7 @@ This WIKI contains general instructions about the wrapper's usage. In order to s
 
 # Contents
 * [First page](https://github.com/celdotro/marketplace/wiki/HomeEN)
-* [AWB](https://github.com/celdotro/marketplace/wiki/AWBEN)
+* [AWB](https://github.com/celdotro/marketplace/wiki/AWB-(en))
   * [Import](https://github.com/celdotro/marketplace/wiki/AWBCreateEN)
   * [Delete](https://github.com/celdotro/marketplace/wiki/AWBDeleteEN)
   * [Print](https://github.com/celdotro/marketplace/wiki/AWBPrintEN)
