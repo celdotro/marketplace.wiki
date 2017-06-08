@@ -1,6 +1,9 @@
 # Despre
 Metoda de stergere presupune existenta unui AWB atasat unei anumite comenzi, asadar este nevoie de specificarea ID-ului comenzii.
 
+# Parametri
+cmd = ID-ul comenzii
+
 # Raspuns
 Un array cu urmatoarele coloane
 * success
