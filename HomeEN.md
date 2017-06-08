@@ -1,5 +1,3 @@
-**[WIKI](https://github.com/celdotro/marketplace/wiki/)**
-
 # About
 This WIKI provides clarifications for programmers that wish to implement CEL.ro's API Wrapper in order to connect their own applications to CEL Marketplace.  
 This WIKI contains general instructions about the wrapper's usage. In order to see examples implemented in PHP, please use: [https://github.com/celdotro/marketplace_examples](https://github.com/celdotro/marketplace_examples)
