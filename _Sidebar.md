@@ -1,5 +1,5 @@
 * Prima pagina [[RO](https://github.com/celdotro/marketplace/wiki/Prima-pagina)] | First page [[EN](https://github.com/celdotro/marketplace/wiki/First-page)]
-* AWB [[RO](https://github.com/celdotro/marketplace/wiki/AWBRO)] | [[EN](https://github.com/celdotro/marketplace/wiki/AWB-(en))]
+* AWB [[RO](https://github.com/celdotro/marketplace/wiki/AWB-(ro))] | [[EN](https://github.com/celdotro/marketplace/wiki/AWB-(en))]
   * Adaugare [[RO](https://github.com/celdotro/marketplace/wiki/AWBCreateRO)] | Import [[EN](https://github.com/celdotro/marketplace/wiki/AWB-Import)]
   * Stergere [[RO](https://github.com/celdotro/marketplace/wiki/AWBDeleteRO)] | Delete [[EN](https://github.com/celdotro/marketplace/wiki/AWB-Delete)]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/AWBPrintRO)] | Print [[EN](https://github.com/celdotro/marketplace/wiki/AWB-Print)]
