@@ -2,6 +2,15 @@
 This WIKI provides clarifications for programmers that wish to implement CEL.ro's API Wrapper in order to connect their own applications to CEL Marketplace.  
 This WIKI contains general instructions about the wrapper's usage. In order to see examples implemented in PHP, please use: [https://github.com/celdotro/marketplace_examples](https://github.com/celdotro/marketplace_examples)
 
+# Structure
+The WIKI has a 2 level structure:
+1. This level usually contains general information about a specific capability and a list of methods implemented by the API. By exception, the authentication process and the dispatcher also belong to this level.
+2. This level has 4 parts:  
+    i. About = general information about the method  
+    ii. Parameters = details about the parameters that have to be sent  
+    iii. Response = the response returned by the API's method  
+    iv. Example = link to the example from [marketplace_examples](https://github.com/celdotro/marketplace_examples)  
+
 # Contents
 * [First page](https://github.com/celdotro/marketplace/wiki/HomeEN)
 * [AWB](https://github.com/celdotro/marketplace/wiki/AWB-(en))
