@@ -1,4 +1,4 @@
-# AWB removal
+# About
 Removing an existing AWB attached to an order can be done by supplying the order's ID to the deletion method
 
 ## Response
