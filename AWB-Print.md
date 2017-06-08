@@ -1,6 +1,9 @@
 # About
 Printing an AWB is done by sending the order's ID to the API method.
 
+# Parameters
+* cmd = order's ID
+
 # Response
 Base64 encoded PDF document.
 
