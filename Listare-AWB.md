@@ -1,4 +1,4 @@
-# Listare AWB
+# Despre
 Listarea la imprimanta a unui AWB presupune trimiterea id-ului comenzii metodei din API.  
 
 ## Raspuns
