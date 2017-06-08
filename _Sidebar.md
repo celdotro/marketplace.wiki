@@ -20,7 +20,7 @@
 * Pagini [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Pages [[EN]()]
   * Date [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Data [[EN]()]
   * Adaugare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Import [[EN]()]
-  * Stergere [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Delete
+  * Stergere [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Delete [[EN]()]
 * Produse [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)]| Products [[EN]()]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | List [[EN]()]
   * Adaugare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Insert [[EN]()]
