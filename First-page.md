@@ -6,7 +6,7 @@ This WIKI contains general instructions about the wrapper's usage. In order to s
 * [First page](https://github.com/celdotro/marketplace/wiki/HomeEN)
 * [AWB](https://github.com/celdotro/marketplace/wiki/AWB-(en))
   * [Import](https://github.com/celdotro/marketplace/wiki/AWB-Import)
-  * [Delete](https://github.com/celdotro/marketplace/wiki/AWBDeleteEN)
+  * [Delete](https://github.com/celdotro/marketplace/wiki/AWB-Delete)
   * [Print](https://github.com/celdotro/marketplace/wiki/AWBPrintEN)
 * [Campaigns]()
   * [Create]()
