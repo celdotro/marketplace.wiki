@@ -6,7 +6,7 @@
 * Campanii [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Campaigns [[EN]()]
   * Creare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Create [[EN]()]
   * Editare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Edit [[EN]()]
-  * Informatii [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Informations
+  * Informatii [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Informations [[EN]()]
 * Facturi [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Invoices [[EN]()]
   * Generare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Generate [[EN]()]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Print [[EN]()]
@@ -21,7 +21,7 @@
   * Date [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Data [[EN]()]
   * Adaugare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Import [[EN]()]
   * Stergere [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Delete [[EN]()]
-* Produse [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)]| Products [[EN]()]
+* Produse [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Products [[EN]()]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | List [[EN]()]
   * Adaugare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Insert [[EN]()]
   * Date despre un produs [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Product's data [[EN]()]
