@@ -7,7 +7,7 @@ Metoda de stergere presupune existenta unui AWB atasat unei anumite comenzi, asa
 # Raspuns
 Un array cu urmatoarele coloane
 * success
-  * 1 = success
+  * 1 = succes
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/AWB/2.deleteAwb.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/2.deleteAwb.php)

@@ -8,7 +8,7 @@
 # Raspuns
 Un array cu urmatoarele coloane
 * success
-  * 1 = success
+  * 1 = succes
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/AWB/1.setAwb.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/1.setAwb.php)
