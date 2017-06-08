@@ -3,7 +3,7 @@
   * Adaugare [[RO](https://github.com/celdotro/marketplace/wiki/Creare-AWB)] | Import [[EN](https://github.com/celdotro/marketplace/wiki/AWB-Import)]
   * Stergere [[RO](https://github.com/celdotro/marketplace/wiki/Stergere-AWB)] | Delete [[EN](https://github.com/celdotro/marketplace/wiki/AWB-Delete)]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/Listare-AWB)] | Print [[EN](https://github.com/celdotro/marketplace/wiki/AWB-Print)]
-* Campanii [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Campaigns [[EN]()]
+* Campanii [[RO](https://github.com/celdotro/marketplace/wiki/Campanii-(ro))] | Campaigns [[EN](https://github.com/celdotro/marketplace/wiki/Campaigns-(en))]
   * Creare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Create [[EN]()]
   * Editare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Edit [[EN]()]
   * Informatii [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Informations [[EN]()]

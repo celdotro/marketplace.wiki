@@ -17,7 +17,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Adaugare](https://github.com/celdotro/marketplace/wiki/Creare-AWB)
   * [Stergere](https://github.com/celdotro/marketplace/wiki/Stergere-AWB)
   * [Listare](https://github.com/celdotro/marketplace/wiki/Listare-AWB)
-* [Campanii](https://github.com/celdotro/marketplace/wiki/HomeRO)
+* [Campanii](https://github.com/celdotro/marketplace/wiki/Campanii-(ro))
   * [Creare](https://github.com/celdotro/marketplace/wiki/HomeRO)
   * [Editare](https://github.com/celdotro/marketplace/wiki/HomeRO)
   * [Informatii](https://github.com/celdotro/marketplace/wiki/HomeRO)
