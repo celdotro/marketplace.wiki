@@ -5,7 +5,7 @@ In acest WIKI sunt prezentate instructiunile generale legate de folosirea wrappe
 # Cuprins
 * [AWB](https://github.com/celdotro/marketplace/wiki/AWB-(ro))
   * [Adaugare](https://github.com/celdotro/marketplace/wiki/Creare-AWB)
-  * [Stergere](https://github.com/celdotro/marketplace/wiki/AWBDeleteRO)
+  * [Stergere](https://github.com/celdotro/marketplace/wiki/Stergere-AWB)
   * [Listare](https://github.com/celdotro/marketplace/wiki/AWBPrintRO)
 * [Campanii](https://github.com/celdotro/marketplace/wiki/HomeRO)
   * [Creare](https://github.com/celdotro/marketplace/wiki/HomeRO)
