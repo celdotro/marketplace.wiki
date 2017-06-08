@@ -3,7 +3,7 @@ Acest WIKI se adreseaza programatorilor care doresc sa implementeze API Wrapper-
 In acest WIKI sunt prezentate instructiunile generale legate de folosirea wrapper-ului. Pentru exemple implementate in PHP puteti consulta: [https://github.com/celdotro/marketplace_examples](https://github.com/celdotro/marketplace_examples)
 
 # Cuprins
-* [AWB](https://github.com/celdotro/marketplace/wiki/AWBRO)
+* [AWB](https://github.com/celdotro/marketplace/wiki/AWB-(ro))
   * [Adaugare](https://github.com/celdotro/marketplace/wiki/AWBCreateRO)
   * [Stergere](https://github.com/celdotro/marketplace/wiki/AWBDeleteRO)
   * [Listare](https://github.com/celdotro/marketplace/wiki/AWBPrintRO)
