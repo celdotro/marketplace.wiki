@@ -2,7 +2,7 @@
 Listarea la imprimanta a unui AWB presupune trimiterea id-ului comenzii metodei din API.  
 
 # Parametri
-cmd = ID-ul comenzii
+* cmd = ID-ul comenzii
 
 # Raspuns
 Document PDF encodat in Base64.
