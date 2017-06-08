@@ -1,5 +1,9 @@
 **[WIKI](https://github.com/celdotro/marketplace/wiki/)**
 
+# Despre
+Acest WIKI se adreseaza programatorilor care doresc sa implementeze API Wrapper-ul de la CEL.ro pentru a face o legatura directa intre aplicatiile proprii si CEL Marketplace.  
+In acest WIKI sunt prezentate instructiunile generale legate de folosirea wrapper-ului. Pentru exemple implementate in PHP puteti consulta: [https://github.com/celdotro/marketplace_examples](https://github.com/celdotro/marketplace_examples)
+
 # Cuprins
 * [AWB](https://github.com/celdotro/marketplace/wiki/HomeRO)
   * [Adaugare](https://github.com/celdotro/marketplace/wiki/HomeRO)
