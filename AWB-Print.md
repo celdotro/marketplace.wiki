@@ -1,4 +1,4 @@
-# AWB printing
+# About
 Printing an AWB is done by sending the order's ID to the API method.
 
 ## Response
