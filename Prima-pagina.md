@@ -1,6 +1,16 @@
 # Despre
 Acest WIKI se adreseaza programatorilor care doresc sa implementeze API Wrapper-ul de la CEL.ro pentru a face o legatura directa intre aplicatiile proprii si CEL Marketplace.  
+
 In acest WIKI sunt prezentate instructiunile generale legate de folosirea wrapper-ului. Pentru exemple implementate in PHP puteti consulta: [https://github.com/celdotro/marketplace_examples](https://github.com/celdotro/marketplace_examples)
+
+# Structura
+WIKI-ul este structurat pe 2 nivele:
+1. Acest nivel cuprinde, de obicei, informatii generale legate de functionalitate si o lista a functionalitatilor implementate. Exceptiile sunt procesul de autentificare si dispatcher-ul
+2. Acest nivel cuprinde 3 parti:
+    i. Despre = prezentare generala a functionalitatii  
+    ii. Parametri = detalii despre parametrii care trebuie trimisi  
+    iii. Raspuns = raspunsul primit ca urmare a apelarii metodei API-ului  
+    iv. Exemplu = link catre exemplul din [marketplace_examples](https://github.com/celdotro/marketplace_examples)  
 
 # Cuprins
 * [AWB](https://github.com/celdotro/marketplace/wiki/AWB-(ro))
