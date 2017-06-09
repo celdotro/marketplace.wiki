@@ -5,7 +5,7 @@
 * order = id-ul comenzii
 
 # Raspuns
-Un obiect cu urmatoarele coloane
+Un obiect cu urmatoarele atribute
 * success = 1 -> stergerea a fost realizata cu succes
 
 # Exemplu
