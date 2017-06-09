@@ -1,0 +1,14 @@
+# About
+* Allows a product to be added to a campaign with a custom promotional price that doesn't keep into account the campaign's discount
+
+# Parameters
+* numecampanie = campaign's name
+* model = product's model
+* promo = promotional price
+
+# Response
+An array that contains the following
+* message = Produsul a fost adaugat -> successfully added, Produsul nu a fost adaugat -> failed to add the product
+
+# Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/4.saveProduct.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/4.saveProduct.php)

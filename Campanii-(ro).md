@@ -6,7 +6,7 @@ De obicei, aceeasi reducere este aplicata tuturor produselor. Prin exceptie, red
 * Adaugare campanie
 * Salvare campanie
 * Citire campanie
-* Salvare produs
-* Adaugare produs
-* Eliminare produs
+* Adaugare produs in campanie
+* Salvare produs in campanie
+* Eliminare produs din campanie
 * Listare campanii active

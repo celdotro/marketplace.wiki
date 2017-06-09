@@ -1,0 +1,18 @@
+# About
+* Modify and save campaign data
+
+# Parameters
+* numecampanie = campaign name
+* CampaignData = array
+  * numecampanie = new campaign name
+  * datastart = start date
+  * dataend = end date
+  * reducere = discount value
+
+# Response
+An array that contains the following
+* status
+  * ok = successfully modified campaign data
+
+# Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/2.saveCampaign.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/2.saveCampaign.php)

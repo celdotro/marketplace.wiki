@@ -1,0 +1,91 @@
+# About
+* Reads campaign data
+* Filter and list campaign's products
+* Filter and list all other available products
+* **Attention!** A maximum of 10 products per products category are returned
+
+# Parameters
+* numecampanie = campaign's name
+* products = campaign's products -> array
+  * start = start position
+  * limit = maximum number of returned products
+  * search = search field -> array
+    * byName = search by name
+* avialableProducts = available products -> array
+  * start = start position
+  * limit = maximum number of returned products
+  * search = search field -> array
+    * byName = search by name
+
+# Response
+An array that contains the following
+* campaign = campaign data -> array
+  * found = 1 -> found, 0 -> not found
+  * data = campaign's data -> array
+    * numecampanie = campaign's name
+    * reducere = valoarea reducerii
+    * data creare = campaing's creation date
+    * datastart = start date
+    * dataend = end date
+* products = campaign's products
+  * limit = maximum number of returned products
+  * start = returned list's start position
+  * moreavailable = 1 -> there are more products that haven't been returned, 0 -> there are no more products to be returned
+  * data = products' data -> array
+    * (array element) = product's data -> object
+      * products_id = product's id
+      * id_furnizor = supplier's / affiliate's id (the API user) 
+      * pretf = supplier's price
+      * moneda = currency id
+      * pretlei = Lei (RON | ROL) price
+      * adaos = added value
+      * products_model = product's model
+      * principal = 1 -> is principal, 0 -> is not principal
+      * bonus = bonus value
+      * stoc = stock value
+      * cand = add date
+      * pret_vechi = old price
+      * id_campanie = the id of the product's campaign
+      * pret_promo = promotional price computed using the Lei price and discount
+      * start = start
+      * end = end
+      * procesare_in = processing
+      * comType = type
+      * status = status
+      * pretspecial = product's special price
+      * products_name = product's name
+      * products_status = product's status
+      * manufacturers_name = manufacturer's name
+  * count = the number of total products that correspond to the filter rules
+* availableProducts = available products (other than those listed in the campaign)
+  * limit = maximum number of returned products
+  * start = returned list's start position
+  * moreavailable = 1 -> there are more products that haven't been returned, 0 -> there are no more products to be returned
+  * data = products' data -> array
+    * (array element) = product's data -> object
+      * products_id = product's id
+      * id_furnizor = supplier's / affiliate's id (the API user) 
+      * pretf = supplier's price
+      * moneda = currency id
+      * pretlei = Lei (RON | ROL) price
+      * adaos = added value
+      * products_model = product's model
+      * principal = 1 -> is principal, 0 -> is not principal
+      * bonus = bonus value
+      * stoc = stock value
+      * cand = add date
+      * pret_vechi = old price
+      * id_campanie = the id of the product's campaign
+      * pret_promo = promotional price computed using the Lei price and discount
+      * start = start
+      * end = end
+      * procesare_in = processing
+      * comType = type
+      * status = status
+      * pretspecial = product's special price
+      * products_name = product's name
+      * products_status = product's status
+      * manufacturers_name = manufacturer's name
+  * count = the number of total products that correspond to the filter rules
+# Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/3.readCampaign.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/3.readCampaign.php)

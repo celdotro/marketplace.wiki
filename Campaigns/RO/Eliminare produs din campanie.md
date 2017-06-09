@@ -1,0 +1,13 @@
+# Despre
+* Permite eliminarea unui produs dintr-o campanie
+
+# Parametri
+* numecampanie = numele campaniei
+* model = modelul produslui
+
+# Raspuns
+Un array cu urmatoarele coloane
+* message = Produsul a fost sters -> stergerea a fost efectuata cu succes, Produsul nu a fost sters -> stergerea a esuat
+
+# Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/6.removeProduct.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/6.removeProduct.php)

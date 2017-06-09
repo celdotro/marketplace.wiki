@@ -1,0 +1,18 @@
+# Despre
+* Modificarea datelor campaniei si salvarea acestora
+
+# Parametri
+* numecampanie = numele campaniei
+* CampaignData = array
+  * numecampanie = noul nume al campaniei
+  * datastart = data de inceput
+  * dataend = data de sfarsit
+  * reducere = valoarea reducerii
+
+# Raspuns
+Un array cu urmatoarele coloane
+* status
+  * ok = modificarea a fost efectuata cu succes
+
+# Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/2.saveCampaign.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/2.saveCampaign.php)
