@@ -64,11 +64,17 @@ Se recomanda folosirea impreuna cu pagina de WIKI.
     ```
     composer install
     ```
-3. Ruleaza fiecare fisier manual
+# Folosire
+1. Ruelaza fiecare fisier manual   
+  i. Gaseste urmatoarea instructiune in fisier si inlocuieste USERNAME (nume de utilizator) si PASSWORD (parola) cu cele pe care le detii       
     ```
-    php /CALE_CATRE_PROIECT/Orders/1.getOrdersSummary.php
+    Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
-4. (Optional)  
+   ii. Ruleaza fisierul folosind interpretorul de PHP  
+    ```
+    php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
+    ```
+2. (Optional)  
 Fisierul index.php contine un cuprins generat automat al directoarelor si fisierelor principale din proiect.
  ```
  http://****/marketplace_examples/index.php

@@ -64,11 +64,17 @@ It is recommended to use this alongside the WIKI.
     ```
     composer install
     ```
-3. Manually run each file
+# Use
+1. Manually run each file   
+  i. Find the following instruction in the file and Replace the USERNAME and PASSWORD with your own    
+    ```
+    Auth::setUserDetails('USERNAME', 'PASSWORD');
+    ```
+   ii. Run the file using the PHP interpreter  
     ```
     php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
     ```
-4. (Optional)  
+2. (Optional)  
 The file index.php lists an automatically generated contents of the project's main folders and files.
  ```
  http://****/marketplace_examples/index.php
