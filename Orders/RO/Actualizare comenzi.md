@@ -9,7 +9,7 @@
   * (element din array) = produs cu datele aferente -> array
     * products_price = pretul produsului
     * cantitate = cantitatea de produs
-    * tva = valoarea tva-ului
+    * tva = valoarea procentuala a tva-ului
     * id_prod_com = id-ul de comanda al produsului (id unic indiferent de comanda)
     * deschidere_colet = optiunea de deschidere a coletului
       * 0 = nu se deschide coletul
@@ -17,7 +17,7 @@
     * status_livrare = statusul livrarii
 
 # Raspuns
-Mesaul s-au actualizat X produse, unde X reprezinta numarulde produse actualizate
+Mesajul: "S-au actualizat X produse", unde X reprezinta numarul de produse actualizate
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/4.updateProductsFromOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/4.updateProductsFromOrder.php)
