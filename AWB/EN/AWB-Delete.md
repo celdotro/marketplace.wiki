@@ -5,7 +5,7 @@ Removing an existing AWB attached to an order can be done by supplying the order
 * cmd = order's ID
 
 # Response
-An array with the following columns
+An object with the following attributes
 * success
   * 1 = success
 

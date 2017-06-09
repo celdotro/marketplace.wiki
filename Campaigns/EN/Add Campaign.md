@@ -9,7 +9,7 @@
 * dataend = end date
 
 # Response
-An array that contains the following
+An object with the following attributes
 * status
   * ok = successfully added a new campaign
 

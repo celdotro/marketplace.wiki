@@ -10,7 +10,7 @@
   * reducere = valoarea reducerii
 
 # Raspuns
-Un array cu urmatoarele coloane
+Un obiect cu urmatoarele atribute
 * status
   * ok = modificarea a fost efectuata cu succes
 

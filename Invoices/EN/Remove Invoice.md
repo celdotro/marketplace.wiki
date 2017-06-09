@@ -1,0 +1,12 @@
+# About
+* Removes an invoice
+
+# Parameters
+* order = order's id
+
+# Response
+An object with the following attributes
+* success = 1 -> successfully deleted an invoice
+
+# Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Invoices/3.removeInvoice.php](https://github.com/celdotro/marketplace_examples/blob/master/Invoices/3.removeInvoice.php)

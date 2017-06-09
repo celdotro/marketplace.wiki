@@ -6,7 +6,7 @@
 * model = modelul produslui
 
 # Raspuns
-Un array cu urmatoarele coloane
+Un obiect cu urmatoarele atribute
 * message = Produsul a fost sters -> stergerea a fost efectuata cu succes, Produsul nu a fost sters -> stergerea a esuat
 
 # Exemplu

@@ -6,7 +6,7 @@
 * model = product's model
 
 # Response
-An array that contains the following
+An object with the following attributes
 * message = Produsul a fost sters -> successfully removed, Produsul nu a fost sters -> failed to remove the product
 
 # Example

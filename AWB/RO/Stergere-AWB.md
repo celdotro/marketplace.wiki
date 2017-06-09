@@ -5,7 +5,7 @@ Metoda de stergere presupune existenta unui AWB atasat unei anumite comenzi, asa
 * cmd = ID-ul comenzii
 
 # Raspuns
-Un array cu urmatoarele coloane
+Un obiect cu urmatoarele atribute
 * success
   * 1 = succes
 

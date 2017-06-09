@@ -9,7 +9,7 @@
 * search = cautare in functie de numele campaniei
 
 # Response
-An array that contains the following
+An object with the following attributes
 * limit = maximum number of returned campaigns
 * start = start position
 * moreavailable = 1 -> there are more campaigns that haven't been returned, 0 -> there are no more campaigns to be returned

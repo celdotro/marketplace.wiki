@@ -9,7 +9,7 @@
 * search = cautare in functie de numele campaniei
 
 # Raspuns
-Un array cu urmatoarele coloane
+Un obiect cu urmatoarele atribute
 * limit = numarul maxim de campanii returnate
 * start = pozitia de inceput a listarii
 * moreavailable = 1 -> mai sunt campanii nelistate, 0 -> nu mai sunt campanii nelistate

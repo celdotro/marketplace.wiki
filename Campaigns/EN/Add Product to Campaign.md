@@ -6,7 +6,7 @@
 * model = product's model
 
 # Response
-An array that contains the following
+An object with the following attributes
 * message = Produsul a fost adaugat -> successfully added, Produsul nu a fost adaugat -> failed to add the product
 
 # Example

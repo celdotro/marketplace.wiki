@@ -18,7 +18,7 @@
     * byName = cautare in functie de nume
 
 # Raspuns
-Un array cu urmatoarele coloane
+Un obiect cu urmatoarele atribute
 * campaign = campania -> array
   * found = 1 -> a fost gasita, 0 -> nu a fost gasita
   * data = datele campaniei -> array

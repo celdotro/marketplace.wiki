@@ -10,7 +10,7 @@
   * reducere = discount value
 
 # Response
-An array that contains the following
+An object with the following attributes
 * status
   * ok = successfully modified campaign data
 

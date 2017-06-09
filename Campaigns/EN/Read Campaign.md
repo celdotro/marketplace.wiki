@@ -18,7 +18,7 @@
     * byName = search by name
 
 # Response
-An array that contains the following
+An object with the following attributes
 * campaign = campaign data -> array
   * found = 1 -> found, 0 -> not found
   * data = campaign's data -> array

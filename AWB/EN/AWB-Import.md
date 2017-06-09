@@ -6,7 +6,7 @@
 * cmd = order's ID
 
 # Response
-An array with the following columns
+An object with the following attributes
 * success
   * 1 = success
 

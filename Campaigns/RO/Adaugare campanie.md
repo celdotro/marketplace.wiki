@@ -9,7 +9,7 @@
 * dataend = data de sfarsit
 
 # Raspuns
-Un array cu urmatoarele coloane
+Un obiect cu urmatoarele atribute
 * status
   * ok = adaugarea a fost efectuata cu succes
 

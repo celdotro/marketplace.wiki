@@ -1,0 +1,12 @@
+# Despre
+* Permite generarea unei facturi
+
+# Parametri
+* order = id-ul comenzii
+
+# Raspuns
+Un obiect cu urmatoarele atribute
+* nr_factura = numarul facturii
+
+# Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Invoices/1.generateInvoice.php](https://github.com/celdotro/marketplace_examples/blob/master/Invoices/1.generateInvoice.php)

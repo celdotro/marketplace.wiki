@@ -7,7 +7,7 @@
 * promo = pretul promotional
 
 # Raspuns
-Un array cu urmatoarele coloane
+Un obiect cu urmatoarele atribute
 * message = Produsul a fost adaugat -> adaugare cu succes, Produsul nu a fost adaugat -> adaugarea a esuat
 
 # Exemplu
