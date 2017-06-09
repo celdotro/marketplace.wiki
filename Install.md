@@ -1,6 +1,6 @@
 Install:
-* [marketplace](#Header1) - API wrapper
-* [marketplace_example](#Header2) - Examples for the API wrapper
+* [marketplace](https://github.com/celdotro/marketplace/wiki/Install#marketplace) - API wrapper
+* [marketplace_example](https://github.com/celdotro/marketplace/wiki/Install#marketplace_examples) - Examples for the API wrapper
 ___
 # marketplace
 > CEL.ro Marketplace API wrapper in PHP   

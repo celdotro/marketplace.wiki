@@ -1,6 +1,6 @@
 Instalare:
-* [marketplace](#Header1) - API wrapper
-* [marketplace_example](#Header2) - Exemple pentru folosirea API wrapper-ului
+* [marketplace](https://github.com/celdotro/marketplace/wiki/Instalare#marketplace) - API wrapper
+* [marketplace_example](https://github.com/celdotro/marketplace/wiki/Instalare#marketplace_examples) - Exemple pentru folosirea API wrapper-ului
 ___
 # marketplace
 > CEL.ro Marketplace API wrapper in PHP   
