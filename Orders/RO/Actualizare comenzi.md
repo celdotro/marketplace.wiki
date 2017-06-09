@@ -1,0 +1,23 @@
+# Despre
+* Actualizeaza datele unei comenzi
+* Daca a fost emisa o factura, singura data care poate fi modificata este statusul livrarii
+* Taxele de transport si de deschidere colet vor fi ignorate (nu pot fi modificate)
+
+# Parametri
+* order = id-ul comenzii
+* data = datele produselor ce se doresc a fi modificate -> array
+  * (element din array) = produs cu datele aferente -> array
+    * products_price = pretul produsului
+    * cantitate = cantitatea de produs
+    * tva = valoarea tva-ului
+    * id_prod_com = id-ul de comanda al produsului (id unic indiferent de comanda)
+    * deschidere_colet = optiunea de deschidere a coletului
+      * 0 = nu se deschide coletul
+      * 1 = deschidere colet
+    * status_livrare = statusul livrarii
+
+# Raspuns
+Mesaul s-au actualizat X produse, unde X reprezinta numarulde produse actualizate
+
+# Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/4.updateProductsFromOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/4.updateProductsFromOrder.php)
