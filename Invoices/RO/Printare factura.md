@@ -3,7 +3,7 @@
 
 # Parametri
 * order = id-ul comenzii
-* check = true -> verifica stocul produselor si printeaza factura numai daca produsele sunt in stoc, false -> printeaza direct factura indiferent de valoarea stocului produselor
+* skip_check = false -> verifica stocul produselor si printeaza factura numai daca produsele sunt in stoc, true -> printeaza direct factura indiferent de valoarea stocului produselor
 
 # Raspuns
 Un document PDF encodat in base64

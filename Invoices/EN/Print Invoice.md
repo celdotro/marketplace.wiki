@@ -3,7 +3,7 @@
 
 # Parameters
 * order = order's id
-* check = true -> checks the stock and only prints an invoice if all products are available, false -> prints an invoice directly without checking the products' stock
+* skip_check = false -> checks the stock and only prints an invoice if all products are available, true -> prints an invoice directly without checking the products' stock
 
 # Response
 A PDF document encoded in base64
