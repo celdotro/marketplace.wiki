@@ -2,11 +2,11 @@
 * Lists active campaigns
 
 # Parameters
-* start = pozitia de pornire a listei de campanii returnate
-* limit = numarul maxim de campanii returnate
-* date_from = data de inceput
-* date_to = data de sfarsit
-* search = cautare in functie de numele campaniei
+* start = start position for the list
+* limit = maximum number of returned values
+* date_from = starting date
+* date_to = end date
+* search = search the campaign name
 
 # Response
 An object with the following attributes
