@@ -3,10 +3,10 @@ Campaigns are used as reasons to apply discounts to different products.
 Usually the discount is the same for all products that belong to a specific campaign. By exception, a products' discount can be modified and the product can still be part of the campaign.
 
 ## The API implements the following actions:
-* Add campaign
-* Save campaign
-* Read campaign
-* Add product to campaign
-* Save product in campaign
-* Remove product from campaign
-* List active campaigns
+* [Add campaign](https://github.com/celdotro/marketplace/wiki/Add-Campaign)
+* [Save campaign](https://github.com/celdotro/marketplace/wiki/Save-Campaign)
+* [Read campaign](https://github.com/celdotro/marketplace/wiki/Read-Campaign)
+* [Add product to campaign](https://github.com/celdotro/marketplace/wiki/Add-Product-to-Campaign)
+* [Save product in campaign](https://github.com/celdotro/marketplace/wiki/Save-Product-in-Campaign)
+* [Remove product from campaign](https://github.com/celdotro/marketplace/wiki/Remove-Product-from-Campaign)
+* [List active campaigns](https://github.com/celdotro/marketplace/wiki/List-Active-Campaigns)
