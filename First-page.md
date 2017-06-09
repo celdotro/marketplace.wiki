@@ -4,7 +4,7 @@ This WIKI contains general instructions about the wrapper's usage. In order to s
 
 # Structure
 The WIKI has a 2 level structure:
-1. This level usually contains general information about a specific capability and a list of methods implemented by the API. By exception, the authentication process and the dispatcher also belong to this level.
+1. This level usually contains general information about a specific capability and a list of methods implemented by the API. By exception, the authentication process, the dispatcher, and the installation instructions also belong to this level.
 2. This level has 4 parts:  
     i. About = general information about the method  
     ii. Parameters = details about the parameters that have to be sent  
@@ -12,7 +12,7 @@ The WIKI has a 2 level structure:
     iv. Example = link to the example from [marketplace_examples](https://github.com/celdotro/marketplace_examples)  
 
 # Contents
-* [First page](https://github.com/celdotro/marketplace/wiki/HomeEN)
+* [Install](https://github.com/celdotro/marketplace/wiki/Install)
 * [AWB](https://github.com/celdotro/marketplace/wiki/AWB-(en))
   * [Import](https://github.com/celdotro/marketplace/wiki/AWB-Import)
   * [Delete](https://github.com/celdotro/marketplace/wiki/AWB-Delete)
