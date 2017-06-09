@@ -26,7 +26,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Salvare produs in campanie](https://github.com/celdotro/marketplace/wiki/Salvare-produs-in-campanie)
   * [Eliminare produs din campanie](https://github.com/celdotro/marketplace/wiki/Eliminare-produs-din-campanie)
   * [Listare campanii active](https://github.com/celdotro/marketplace/wiki/Listare-campanii-active)
-* [FacturiRO](https://github.com/celdotro/marketplace/wiki/Facturi-(ro))
+* [Facturi](https://github.com/celdotro/marketplace/wiki/Facturi-(ro))
   * [Generare factura](https://github.com/celdotro/marketplace/wiki/Generare-factura)
   * [Printare factura](https://github.com/celdotro/marketplace/wiki/Printare-factura)
   * [Stergere factura](https://github.com/celdotro/marketplace/wiki/Stergere-factura)
