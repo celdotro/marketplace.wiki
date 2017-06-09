@@ -1,0 +1,76 @@
+Install:
+* [marketplace](#Header1) - API wrapper
+* [marketplace_example](#Header2) - Examples for the API wrapper
+___
+# marketplace
+> CEL.ro Marketplace API wrapper in PHP   
+
+The API wrapper can be installed in 2 ways: by using the packagist package and manually. Below are listed the necessary steps for the two methods.  
+
+## Requirements
+1. PHP >= 5.3
+2. composer
+
+## Installation
+### Method 1. Packagist (recommended)
+#### Method 1.1.
+1. Create a file named **composer.json** with the following contents  
+    ```
+    {  
+        "require": {  
+            "celdotro/marketplace": "*"
+        },
+        "minimum-stability": "dev",
+        "prefer-stable": true
+    }
+    ```
+2. Run the following command  
+    ```
+    composer install
+    ```
+#### Method 1.2.
+Run the following command  
+```
+composer require celdotro/marketplace
+```
+
+### Method 2. Git clone
+1. Run the following command  
+    ```
+    git clone https://github.com/celdotro/marketplace.git
+    ```
+2. In newly created folder, run the following command  
+    ```
+    composer install
+    ```
+
+## Configuration
+In order to use the API wrapper's methods, you will need to authenticate in the PHP script using  
+```
+use celmarket\Auth;
+Auth::setUserDetails('USERNAME', 'PASSWORD');
+```
+
+# marketplace_examples
+Examples for the CEL.ro Marketplace API wrapper.  
+It is recommended to use this alongside the WIKI.  
+
+# Installation
+1. Clone the git repository
+    ```
+    git clone https://github.com/celdotro/marketplace_examples.git
+    ```
+2. In newly created folder, run the following command  
+    ```
+    composer install
+    ```
+3. Manually run each file
+    ```
+    php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
+    ```
+4. (Optional)  
+The file index.php lists an automatically generated contents of the project's main folders and files.
+ ```
+ http://****/marketplace_examples/index.php
+ ```
+    

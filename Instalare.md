@@ -1,0 +1,75 @@
+Instalare:
+* [marketplace](#Header1) - API wrapper
+* [marketplace_example](#Header2) - Exemple pentru folosirea API wrapper-ului
+___
+# marketplace
+> CEL.ro Marketplace API wrapper in PHP   
+
+Instalarea se poate face in 2 moduri: folosind pachetul de pe packagist si manual. Mai jos sunt detaliate ambele moduri.
+
+## Programe necesare
+1. PHP >= 5.3
+2. composer
+
+## Instalare
+### Metoda 1. Packagist (recomandata)
+#### Metoda 1.1.
+1. Creati un fisier denumit **composer.json** cu urmatorul continut
+    ```
+    {  
+        "require": {  
+            "celdotro/marketplace": "*"
+        },
+        "minimum-stability": "dev",
+        "prefer-stable": true
+    }
+    ```
+2. Rulati urmatoarea comanda
+    ```
+    composer install
+    ```
+#### Metoda 1.2.
+Rulati urmatoarea comanda
+```
+composer require celdotro/marketplace
+```
+
+### Metoda 2. Git clone
+1. Rulati urmatoarea comanda
+    ```
+    git clone https://github.com/celdotro/marketplace.git
+    ```
+2. In folderul nou creat, rulati urmatoarea comanda
+    ```
+    composer install
+    ```
+
+## Configurare
+Pentru a folosi oricare dintre metodele API wrapper-ului, va trebui sa va autentificati in script-ul PHP folosind
+```
+use celmarket\Auth;
+Auth::setUserDetails('USERNAME', 'PASSWORD');
+```
+
+# marketplace_examples
+Exemple pentru folosirea API Wrapper-ului pentru CEL.ro Marketplace.  
+Se recomanda folosirea impreuna cu pagina de WIKI.
+
+# Instalare
+1. Cloneaza repository-ul git
+    ```
+    git clone https://github.com/celdotro/marketplace_examples.git
+    ```
+2. In folderul nou creat, ruleaza urmatoarea comanda
+    ```
+    composer install
+    ```
+3. Ruleaza fiecare fisier manual
+    ```
+    php /CALE_CATRE_PROIECT/Orders/1.getOrdersSummary.php
+    ```
+4. (Optional)  
+Fisierul index.php contine un cuprins generat automat al directoarelor si fisierelor principale din proiect.
+ ```
+ http://****/marketplace_examples/index.php
+ ```
