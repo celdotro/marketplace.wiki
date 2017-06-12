@@ -65,7 +65,7 @@ It is recommended to use this alongside the WIKI.
     composer install
     ```
 # Use
-1. Manually run each file   
+## Method 1. Manually run each file (recommended)
   i. Find the following instruction in the file and Replace the USERNAME and PASSWORD with your own    
     ```
     Auth::setUserDetails('USERNAME', 'PASSWORD');
@@ -74,9 +74,9 @@ It is recommended to use this alongside the WIKI.
     ```
     php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
     ```
-2. (Optional)  
-The file index.php lists an automatically generated contents of the project's main folders and files.
+## Method 2. Use a server  
+The file index.php lists an automatically generated contents of the project's main folders and files.  
+The response is not optimised for browser, because this is a collection of examples, not a web interface.
  ```
  http://****/marketplace_examples/index.php
- ```
-    
+ ```   

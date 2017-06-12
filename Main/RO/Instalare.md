@@ -65,17 +65,18 @@ Se recomanda folosirea impreuna cu pagina de WIKI.
     composer install
     ```
 # Folosire
-1. Ruelaza fiecare fisier manual   
-  i. Gaseste urmatoarea instructiune in fisier si inlocuieste USERNAME (nume de utilizator) si PASSWORD (parola) cu cele pe care le detii       
+## Metoda 1. Ruleaza fiecare fisier manual (recomandata)
+1. Gaseste urmatoarea instructiune in fisier si inlocuieste USERNAME (nume de utilizator) si PASSWORD (parola) cu cele pe care le detii       
     ```
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
-   ii. Ruleaza fisierul folosind interpretorul de PHP  
+2. Ruleaza fisierul folosind interpretorul de PHP  
     ```
     php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
     ```
-2. (Optional)  
-Fisierul index.php contine un cuprins generat automat al directoarelor si fisierelor principale din proiect.
- ```
- http://****/marketplace_examples/index.php
- ```
+## Metoda 2. Foloseste un server
+Fisierul index.php contine un cuprins generat automat al directoarelor si fisierelor principale din proiect.  
+Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o colectie de exemple, nu o interfata web.
+```
+http://****/marketplace_examples/index.php
+```
