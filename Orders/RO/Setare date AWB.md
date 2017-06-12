@@ -1,0 +1,21 @@
+# Despre
+* Seteaza datele comenzii necesare AWB-ului
+* Este necesara specificarea numarului de pachete si kg sau de trimiterea prin plic
+
+# Parametri
+* cmd = id-ul comenzii
+* courier = curierul
+* plic = daca este sau nu trimisa prin plic
+  * 0 / null / lipsa = nu este trimisa prin plic
+  * 1 = este trimisa prin plic
+* packages = numar colete
+* kg = greutate in kilograme
+* sambata = daca poate fi trimis sambata
+
+# Raspuns
+Un obiect cu urmatoarele atribute
+* success = daca modificarile au fost executate cu succes
+  * 1 = succes
+
+# Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/6.setAwbInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/6.setAwbInfo.php)

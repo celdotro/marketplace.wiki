@@ -1,0 +1,17 @@
+# Despre
+* Anuleaza o anumita comanda
+* Este nevoie de un motiv valid
+* O comanda nu poate fi anulata daca a fost emisa o factura
+
+# Parametri
+* order = id-ul comenzii
+* reason = motivul stergerii
+  * trebuie sa contina cel putin 1 caracter diferit de spatiu
+
+# Raspuns
+Un obiect cu urmatoarele atribute
+* success
+  * 1 = stergerea a fost efectuata cu succes
+
+# Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/5.cancelOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/5.cancelOrder.php)
