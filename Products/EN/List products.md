@@ -1,0 +1,50 @@
+# About
+* Returns data for products whose name fit a pattern. The list is limited by a start and limit pair of values, but also contains a field for the total number of products that fit the filter's pattern.
+* No matter what limit is chosen, the maximum number of products that are returned for a call is 10.
+
+# Class
+celmaret\Products\ProductsList
+
+# Method
+listProducts
+
+# Parameters
+* start = start position
+* limit = maximum number of products
+* search = name based search
+  * the string will be split into words and the products that contain the words in the specified order in their names will be returned
+
+# Response
+An object with the following attributes
+* limit = total number of returned products
+* start = start position of the returned list
+* moreavailable = there are more products
+* data = products -> array
+  * pretf = supplier's price
+  * products_model = product's model
+  * bonus = bonus values -> array
+    * (array element) = bonus
+  * stoc = stock value
+  * cand = add date
+  * pret_vechi = old price
+  * id_campanie = the id of the product's campaign
+  * pret_promo = promotional price computed using the Lei price and discount
+  * start = start
+  * adaos = added value
+  * pretlei = Lei (RON | ROL) price
+  * moneda = currency id
+  * end = end
+  * procesare_in = processing
+  * status = status
+  * products_name = product's name
+  * products_url = product's url
+  * garantie = warranty for persons
+  * garantie_pj = warranty for companies
+  * url = url value
+  * pretspecial = product's special price
+  * products_description = products' description
+    * the description is encoded in base64
+* count = total number of products whose names fit the filter'so pattern
+
+# Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/2.listProducts.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/2.listProducts.php)
