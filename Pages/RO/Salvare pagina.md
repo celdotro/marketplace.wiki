@@ -1,0 +1,15 @@
+# Despre
+* Se adauga pagini noi sau se actualizeaza pagini vechi
+
+# Parametri
+* id = id-ul paginii
+* data = datele paginii
+  * pkey = cheia paginii
+  * ctnp = continutul paginii
+  * pg_n = numarul paginii
+
+# Raspuns
+In caz de succes, se va returna un mesaj cu urmatorul text: "Pagina salvata";
+
+# Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Pages/2.savePages.php](https://github.com/celdotro/marketplace_examples/blob/master/Pages/2.savePages.php)

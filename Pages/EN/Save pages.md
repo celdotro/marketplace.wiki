@@ -1,0 +1,15 @@
+# About
+* Adds a new page or updates an existing one.
+
+# Parameters
+* id = page id
+* data = page's data
+  * pkey = page key
+  * ctnp = page content
+  * pg_n = page number
+
+# Response
+In case of success, the following text will be returned: "Pagina salvata";
+
+# Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Pages/2.savePages.php](https://github.com/celdotro/marketplace_examples/blob/master/Pages/2.savePages.php)

@@ -39,7 +39,7 @@ The WIKI has a 2 level structure:
   * [Set AWB data](https://github.com/celdotro/marketplace/wiki/Set-AWB-Info)
 * [Pages]()
   * [List]()
-  * [Import]()
+  * [Save]()
   * [Delete]()
 * [Products]()
   * [List]()
