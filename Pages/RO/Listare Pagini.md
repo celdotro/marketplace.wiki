@@ -1,13 +1,13 @@
 # Despre
 * Returneaza datele aferente paginilor disponibile
 * Sunt 2 tipuri de pagini
-  * Implicite:
+  * Implicite
     1. default = pagina implicita cu informatii generale
     2. livrare-produse = pagina livrarii produselor
     3. retur-produse = pagina de retur al produselor
     4. garantie-produse = pagina de garantie a produselor
     5. confidentialitate = pagina cu detalii de confidentialitate
-  * Pagini adaugte de utilizator
+  * Pagini adaugte de utilizatorul API-ului
 
 # Clasa
 celmaret\Pages\PagesData

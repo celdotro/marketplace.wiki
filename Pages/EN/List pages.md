@@ -1,13 +1,13 @@
 # About
 * Returns data for all available pages
 * There are 2 types of pages
-  * default:
+  * Default
     1. default = default page with general information
     2. livrare-produse = products delivery page
     3. retur-produse = products return page
     4. garantie-produse = products warranty page
     5. confidentialitate = confidentiality details page
-  * user added pages
+  * Pages added by the API user
 
 # Class
 celmaret\Pages\PagesData
