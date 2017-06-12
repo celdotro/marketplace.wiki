@@ -39,7 +39,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Sumar](https://github.com/celdotro/marketplace/wiki/Sumar-comenzi)
   * [Setare date AWB](https://github.com/celdotro/marketplace/wiki/Setare-date-AWB)
 * [Pagini](https://github.com/celdotro/marketplace/wiki/HomeRO)
-  * [Date](https://github.com/celdotro/marketplace/wiki/HomeRO)
+  * [Listare](https://github.com/celdotro/marketplace/wiki/HomeRO)
   * [Adaugare](https://github.com/celdotro/marketplace/wiki/HomeRO)
   * [Stergere](https://github.com/celdotro/marketplace/wiki/HomeRO)
 * [Produse](https://github.com/celdotro/marketplace/wiki/HomeRO)
