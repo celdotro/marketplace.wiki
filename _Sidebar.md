@@ -34,5 +34,3 @@
   * Date despre un produs [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Product's data [[EN]()]
   * Actualizare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Update [[EN]()]
   * Bonus [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Bonus [[EN]()]
-* Autentificare [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | Authentication [[EN]()]
-* Dispatcher.php [[RO](https://github.com/celdotro/marketplace/wiki/HomeRO)] | [[EN]()]
