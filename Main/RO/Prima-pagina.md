@@ -5,7 +5,7 @@ In acest WIKI sunt prezentate instructiunile generale legate de utilizarea wrapp
 
 # Structura
 WIKI-ul este structurat pe 2 nivele:
-1. Acest nivel cuprinde, de obicei, informatii generale legate de functionalitate si o lista a metodelor implementate de API. Exceptiile sunt procesul de autentificare, dispatcher-ul si instructiunile de instalare
+1. Acest nivel cuprinde, de obicei, informatii generale legate de functionalitate si o lista a metodelor implementate de API. Exceptiile sunt instructiunile de instalare si informatiile generale.
 2. Acest nivel cuprinde 4 parti:  
    1. Despre = prezentare generala a functionalitatii  
    2. Clasa = clasa folosita din wrapper (cu namespace)
@@ -50,5 +50,3 @@ WIKI-ul este structurat pe 2 nivele:
   * [Date despre un produs](https://github.com/celdotro/marketplace/wiki/HomeRO)
   * [Actualizare](https://github.com/celdotro/marketplace/wiki/HomeRO)
   * [Bonus](https://github.com/celdotro/marketplace/wiki/HomeRO)
-* [Autentificare](https://github.com/celdotro/marketplace/wiki/HomeRO)
-* [Dispatcher.php](https://github.com/celdotro/marketplace/wiki/HomeRO)
