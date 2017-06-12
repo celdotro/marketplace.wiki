@@ -2,9 +2,9 @@
 Comenzile sunt preluate automat, contin unul sau mai multe produse si pe baza lor se pot genera facturi si AWB-uri.
 
 ## API-ul permite urmatoarele operatiuni:
-  * [Listare]()
-  * [Actualizare]()
-  * [Datele unei comenzi]()
-  * [Anulare]()
-  * [Sumar]()
-  * [Setare date AWB]()
+  * [Listare](https://github.com/celdotro/marketplace/wiki/Listare-comenzi)
+  * [Actualizare](https://github.com/celdotro/marketplace/wiki/Actualizare-comenzi)
+  * [Datele unei comenzi](https://github.com/celdotro/marketplace/wiki/Datele-comenzii)
+  * [Anulare](https://github.com/celdotro/marketplace/wiki/Anularea-comenzii)
+  * [Sumar](https://github.com/celdotro/marketplace/wiki/Sumar-comenzi)
+  * [Setare date AWB](https://github.com/celdotro/marketplace/wiki/Setare-date-AWB)
