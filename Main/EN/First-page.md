@@ -6,10 +6,10 @@ This WIKI contains general instructions about the wrapper's usage. In order to s
 The WIKI has a 2 level structure:
 1. This level usually contains general information about a specific capability and a list of methods implemented by the API. By exception, the authentication process, the dispatcher, and the installation instructions also belong to this level.
 2. This level has 4 parts:  
-    i. About = general information about the method  
-    ii. Parameters = details about the parameters that have to be sent  
-    iii. Response = the response returned by the API's method  
-    iv. Example = link to the example from [marketplace_examples](https://github.com/celdotro/marketplace_examples)  
+   1. About = general information about the method  
+   2. Parameters = details about the parameters that have to be sent  
+   3. Response = the response returned by the API's method  
+   4. Example = link to the example from [marketplace_examples](https://github.com/celdotro/marketplace_examples)  
 
 # Contents
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
