@@ -1,7 +1,13 @@
 # Despre
 * Permite adaugarea unui produs intr-o campanie
 
-# Parametri
+# Clasa
+celmaret\Campaigns\CampaignsEdit
+
+# Method
+addProduct
+
+# Metoda
 * numecampanie = numele campaniei
 * model = modelul produslui
 

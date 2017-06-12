@@ -1,7 +1,13 @@
 # About
-* Updates an orders' data
+* Updates an orders' products data
 * If an invoice was generated, the only data that can be modified is the delivery status
 * Transportation and package opening taxes will be ignored (can't be modified)
+
+# Class
+celmaret\Orders\OrdersUpdate
+
+# Method
+updateProductsFromOrder
 
 # Parameters
 * order = order's id

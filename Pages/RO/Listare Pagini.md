@@ -9,6 +9,12 @@
     5. confidentialitate = pagina cu detalii de confidentialitate
   * Pagini adaugte de utilizator
 
+# Clasa
+celmaret\Pages\PagesData
+
+# Metoda
+getPages
+
 # Parametri
 (lipsa)  
 *Desi nu se trimite niciun parametru metodei din API wrapper, aceasta va adauga un parametru fara semnificatie la apelul metodei din API. Asadar atentie daca doriti sa folositi direct API-ul!* 

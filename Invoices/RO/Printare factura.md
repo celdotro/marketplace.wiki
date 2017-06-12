@@ -1,6 +1,12 @@
 # Despre
 * Permite printarea unei facturi
 
+# Clasa
+celmaret\Invoices\InvoicesPrint
+
+# Metoda
+printInvoice
+
 # Parametri
 * order = id-ul comenzii
 * skip_check = false -> verifica stocul produselor si printeaza factura numai daca produsele sunt in stoc, true -> printeaza direct factura indiferent de valoarea stocului produselor

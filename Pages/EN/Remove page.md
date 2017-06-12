@@ -1,6 +1,12 @@
 # About
 * Deletes a page
 
+# Class
+celmaret\Pages\PagesDelete
+
+# Method
+deletePage
+
 # Parameters
 * id = page id
 

@@ -3,6 +3,12 @@
 * Daca a fost emisa o factura, singura data care poate fi modificata este statusul livrarii
 * Taxele de transport si de deschidere colet vor fi ignorate (nu pot fi modificate)
 
+# Clasa
+celmaret\Orders\OrdersUpdate
+
+# Metoda
+updateProductsFromOrder
+
 # Parametri
 * order = id-ul comenzii
 * data = datele produselor ce se doresc a fi modificate -> array

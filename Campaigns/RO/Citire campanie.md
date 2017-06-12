@@ -4,6 +4,12 @@
 * Filtrarea si afisarea produselor disponibile
 * **Atentie!** Se returneaza maxim 10 produse din fiecare categorie
 
+# Clasa
+celmaret\Campaigns\CampaignsInfo
+
+# Metoda
+readCampaign
+
 # Parametri
 * numecampanie = numele campaniei
 * products = produse din campanie -> array

@@ -4,6 +4,12 @@
 * Filter and list all other available products
 * **Attention!** A maximum of 10 products per products category are returned
 
+# Class
+celmaret\Campaigns\CampaignsInfo
+
+# Method
+readCampaign
+
 # Parameters
 * numecampanie = campaign's name
 * products = campaign's products -> array

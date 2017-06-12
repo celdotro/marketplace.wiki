@@ -1,6 +1,12 @@
 # About
 * Modify and save campaign data
 
+# Class
+celmaret\Campaigns\CampaignsEdit
+
+# Method
+saveCampaign
+
 # Parameters
 * numecampanie = campaign name
 * CampaignData = array

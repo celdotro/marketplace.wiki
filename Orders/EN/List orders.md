@@ -1,6 +1,12 @@
 # About
 * Lists commands that fit the filters
 
+# Class
+celmaret\Orders\OrdersList
+
+# Method
+listOrders
+
 # Parameters
 * start = start position for the list
 * limit = maximum number of returned values

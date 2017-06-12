@@ -3,6 +3,12 @@
 * Este nevoie de un motiv valid
 * O comanda nu poate fi anulata daca a fost emisa o factura
 
+# Clasa
+celmaret\Orders\OrdersCancel
+
+# Metoda
+cancelOrder
+
 # Parametri
 * order = id-ul comenzii
 * reason = motivul stergerii

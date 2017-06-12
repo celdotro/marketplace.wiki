@@ -1,6 +1,12 @@
 # About
 * Allows a product to be added to a campaign with a custom promotional price that doesn't keep into account the campaign's discount
 
+# Class
+celmaret\Campaigns\CampaignsEdit
+
+# Method
+saveProduct
+
 # Parameters
 * numecampanie = campaign's name
 * model = product's model

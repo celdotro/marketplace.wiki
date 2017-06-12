@@ -1,6 +1,12 @@
 # Despre
 * Permite stergerea unei facturi
 
+# Clasa
+celmaret\Invoices\InvoicesRemove
+
+# Metoda
+removeInvoice
+
 # Parametri
 * order = id-ul comenzii
 

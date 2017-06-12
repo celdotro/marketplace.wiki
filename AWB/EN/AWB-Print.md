@@ -1,6 +1,12 @@
 # About
 Printing an AWB is done by sending the order's ID to the API method.
 
+# Class
+celmaret\AWB\AWBInfo
+
+# Method
+printAwb
+
 # Parameters
 * cmd = order's ID
 

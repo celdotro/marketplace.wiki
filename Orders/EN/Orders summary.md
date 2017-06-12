@@ -1,6 +1,12 @@
 # About
 * Return a summary of orders for a previous number of days specified as a parameter
 
+# Class
+celmaret\Orders\OrdersSummary
+
+# Method
+getOrdersSummary
+
 # Parameters
 * nrDays = previous number of days
 

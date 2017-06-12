@@ -1,6 +1,12 @@
 # About
 * List an order's data
 
+# Class
+celmaret\Orders\OrdersData
+
+# Method
+getOrderInfo
+
 # Parameters
 * order = order's id
 

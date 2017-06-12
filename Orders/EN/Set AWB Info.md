@@ -2,6 +2,12 @@
 * Set order's data necessary for AWBs
 * It's necessary to specify the number of packages and kg or if the order will be delivered by envelope
 
+# Class
+celmaret\Orders\OrdersAWBInfo
+
+# Method
+setAwbInfo
+
 # Parameters
 * cmd = order's id
 * courier = courier's name

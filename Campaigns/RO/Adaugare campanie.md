@@ -3,6 +3,12 @@
 * Data de inceput trebuie sa fie mai mica sau egala cu data de sfarsit
 * **Atentie!** Data de inceput poate fi mai mica decat data curenta.
 
+# Clasa
+celmaret\Campaigns\CampaignsCreate
+
+# Metoda
+newCampaign
+
 # Parametri
 * numecampanie = numele campaniei
 * datastart = data de inceput

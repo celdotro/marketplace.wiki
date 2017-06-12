@@ -1,6 +1,12 @@
 # About
 * Generates a new invoice
 
+# Class
+celmaret\Invoices\InvoicesGenerate
+
+# Method
+generateInvoice
+
 # Parameters
 * order = order's id
 

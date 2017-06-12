@@ -1,6 +1,12 @@
 # Despre
 * Modificarea datelor campaniei si salvarea acestora
 
+# Clasa
+celmaret\Campaigns\CampaignsEdit
+
+# Metoda
+saveCampaign
+
 # Parametri
 * numecampanie = numele campaniei
 * CampaignData = array

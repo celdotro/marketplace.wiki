@@ -8,9 +8,11 @@ WIKI-ul este structurat pe 2 nivele:
 1. Acest nivel cuprinde, de obicei, informatii generale legate de functionalitate si o lista a metodelor implementate de API. Exceptiile sunt procesul de autentificare, dispatcher-ul si instructiunile de instalare
 2. Acest nivel cuprinde 4 parti:  
    1. Despre = prezentare generala a functionalitatii  
-   2. Parametri = detalii despre parametrii care trebuie trimisi  
-   3. Raspuns = raspunsul primit ca urmare a apelarii metodei API-ului  
-   4. Exemplu = link catre exemplul din [marketplace_examples](https://github.com/celdotro/marketplace_examples)  
+   2. Clasa = clasa folosita din wrapper (cu namespace)
+   3. Metoda = metoda apelata din clasa
+   4. Parametri = detalii despre parametrii care trebuie trimisi  
+   5. Raspuns = raspunsul primit ca urmare a apelarii metodei API-ului  
+   6. Exemplu = link catre exemplul din [marketplace_examples](https://github.com/celdotro/marketplace_examples)  
 
 # Cuprins
 * [Instalare](https://github.com/celdotro/marketplace/wiki/Instalare)

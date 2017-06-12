@@ -1,6 +1,12 @@
 # Despre
 Listarea la imprimanta a unui AWB presupune trimiterea id-ului comenzii metodei din API.  
 
+# Clasa
+celmaret\AWB\AWBInfo
+
+# Metoda
+printAwb
+
 # Parametri
 * cmd = ID-ul comenzii
 

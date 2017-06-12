@@ -1,6 +1,12 @@
 # About
 * Adds a product to a campaign
 
+# Class
+celmaret\Campaigns\CampaignsEdit
+
+# Method
+addProduct
+
 # Parameters
 * numecampanie = campaign's name
 * model = product's model

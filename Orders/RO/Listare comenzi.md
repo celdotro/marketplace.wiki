@@ -1,6 +1,12 @@
 # Despre
 * Permite listarea comenzilor care indeplinesc anumite criterii
 
+# Clasa
+celmaret\Orders\OrdersList
+
+# Metoda
+listOrders
+
 # Parametri
 * start = pozitia de pornire a listei de comenzi returnate
 * limit = numarul maxim de comenzi returnate

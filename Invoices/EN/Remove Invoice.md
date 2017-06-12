@@ -1,6 +1,12 @@
 # About
 * Removes an invoice
 
+# Class
+celmaret\Invoices\InvoicesRemove
+
+# Method
+removeInvoice
+
 # Parameters
 * order = order's id
 

@@ -1,6 +1,12 @@
 # Despre
 * Returneaza un sumar al comenzilor pe un numar de zile specificat prin parametru
 
+# Clasa
+celmaret\Orders\OrdersSummary
+
+# Metoda
+getOrdersSummary
+
 # Parametri
 * nrDays = numarul de zile din urma
 

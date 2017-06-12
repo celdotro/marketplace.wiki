@@ -1,6 +1,12 @@
 # About
 * Removes a product from a campaign
 
+# Class
+celmaret\Campaigns\CampaignsEdit
+
+# Method
+removeProduct
+
 # Parameters
 * numecampanie = campaign's name
 * model = product's model

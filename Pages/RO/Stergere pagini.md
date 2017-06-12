@@ -1,6 +1,12 @@
 # Despre
 * Sterge o pagina
 
+# Clasa
+celmaret\Pages\PagesDelete
+
+# Metoda
+deletePage
+
 # Parametri
 * id = id-ul paginii
 

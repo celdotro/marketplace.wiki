@@ -1,6 +1,12 @@
 # Despre
 * Permite eliminarea unui produs dintr-o campanie
 
+# Clasa
+celmaret\Campaigns\CampaignsEdit
+
+# Metoda
+removeProduct
+
 # Parametri
 * numecampanie = numele campaniei
 * model = modelul produslui

@@ -1,6 +1,12 @@
 # Despre
 * Listeaza datele unei comenzi
 
+# Clasa
+celmaret\Orders\OrdersData
+
+# Metoda
+getOrderInfo
+
 # Parametri
 * order = id-ul comenzii
 

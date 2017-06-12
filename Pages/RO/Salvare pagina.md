@@ -1,6 +1,12 @@
 # Despre
 * Se adauga pagini noi sau se actualizeaza pagini vechi
 
+# Clasa
+celmaret\Pages\PagesImport
+
+# Metoda
+savePage
+
 # Parametri
 * id = id-ul paginii
 * data = datele paginii

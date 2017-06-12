@@ -2,6 +2,12 @@
 * Seteaza datele comenzii necesare AWB-ului
 * Este necesara specificarea numarului de pachete si kg sau de trimiterea prin plic
 
+# Clasa
+celmaret\Orders\OrdersAWBInfo
+
+# Metoda
+setAwbInfo
+
 # Parametri
 * cmd = id-ul comenzii
 * courier = curierul

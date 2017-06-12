@@ -1,6 +1,12 @@
 # About
 * Lists active campaigns
 
+# Class
+celmaret\Campaigns\CampaignsInfo
+
+# Method
+listActiveCampaigns
+
 # Parameters
 * start = start position for the list
 * limit = maximum number of returned values

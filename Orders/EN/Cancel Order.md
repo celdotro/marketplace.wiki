@@ -3,6 +3,12 @@
 * A valid reason is required
 * An order can't be cancelled if an invoice was generated
 
+# Class
+celmaret\Orders\OrdersCancel
+
+# Method
+cancelOrder
+
 # Parameters
 * order = order's id
 * reason = reason for cancelling

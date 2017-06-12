@@ -1,6 +1,12 @@
 # Despre
 * Listeaza datele campaniilor active
 
+# Clasa
+celmaret\Campaigns\CampaignsInfo
+
+# Metoda
+listActiveCampaigns
+
 # Parametri
 * start = pozitia de pornire a listei de campanii returnate
 * limit = numarul maxim de campanii returnate

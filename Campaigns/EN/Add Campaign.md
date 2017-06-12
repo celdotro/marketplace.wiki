@@ -3,6 +3,12 @@
 * The starting date has to be smaller or equal to the end date
 * **Attention!** The starting date can be smaller than the current date
 
+# Class
+celmaret\Campaigns\CampaignsCreate
+
+# Method
+newCampaign
+
 # Parameters
 * numecampanie = campaign name
 * datastart = start date

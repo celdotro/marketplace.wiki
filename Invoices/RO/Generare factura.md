@@ -1,6 +1,12 @@
 # Despre
 * Permite generarea unei facturi
 
+# Clasa
+celmaret\Invoices\InvoicesGenerate
+
+# Metoda
+generateInvoice
+
 # Parametri
 * order = id-ul comenzii
 

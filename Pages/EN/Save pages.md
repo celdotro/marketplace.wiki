@@ -1,6 +1,12 @@
 # About
 * Adds a new page or updates an existing one.
 
+# Class
+celmaret\Pages\PagesImport
+
+# Method
+savePage
+
 # Parameters
 * id = page id
 * data = page's data
