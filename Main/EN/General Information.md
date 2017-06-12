@@ -45,4 +45,4 @@ Usually methods contain
   * dispatcher call
   * result returning
  
-For more informations regarding a method, check the accompanying comments.
+For more informations regarding a method, check the accompanying comments for each method.
