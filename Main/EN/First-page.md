@@ -13,7 +13,7 @@ The WIKI has a 2 level structure:
 
 # Contents
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
-* [General information]()
+* [General information](https://github.com/celdotro/marketplace/wiki/General-Information)
 * [AWB](https://github.com/celdotro/marketplace/wiki/AWB-(en))
   * [Import](https://github.com/celdotro/marketplace/wiki/AWB-Import)
   * [Delete](https://github.com/celdotro/marketplace/wiki/AWB-Delete)
