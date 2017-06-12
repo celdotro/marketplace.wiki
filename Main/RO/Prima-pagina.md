@@ -14,7 +14,7 @@ WIKI-ul este structurat pe 2 nivele:
 
 # Cuprins
 * [Instalare](https://github.com/celdotro/marketplace/wiki/Instalare)
-* [Consideratii generale]()
+* [Informatii generale]()
 * [AWB](https://github.com/celdotro/marketplace/wiki/AWB-(ro))
   * [Adaugare](https://github.com/celdotro/marketplace/wiki/Creare-AWB)
   * [Stergere](https://github.com/celdotro/marketplace/wiki/Stergere-AWB)
