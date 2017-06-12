@@ -27,7 +27,17 @@ Aceasta este partea principala a wrapper-ului.
 > Link: [https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php](https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php)
 
 ## Namespace-urile actiunilor si metodelor
-Actiunile sunt directoare din structura proiectului care contin fisiere, fiecare dintre acestea descriind o clasa care grupeaza metode relevante.  
+Actiunile sunt directoare din structura proiectului care contin fisiere, fiecare dintre acestea descriind o clasa care grupeaza metode relevante.
+
+### Actiuni
+1. AWB
+2. Campaigns (ro.: campanii)
+3. Invoices (ro.: facturi)
+4. Orders (ro.: comenzi)
+5. Pages (ro.: pagini)
+6. Products (ro.: produse)
+
+### Metode
 De obicei metodele contin  
   * verificare pentru integritatea datelor 
   * numele actiunilor si metodelor API-ului

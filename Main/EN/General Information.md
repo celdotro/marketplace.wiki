@@ -28,6 +28,16 @@ This is the main part of the API wrapper.
 
 ## Action and method namespaces
 Actions are folders in the project's structure that contain multiple files, each one describing a class that groups relevant methods.    
+
+### Actions
+1. AWB
+2. Campaigns
+3. Invoices
+4. Orders
+5. Pages
+6. Products
+
+### Methods
 Usually methods contain
   * data sanity check
   * API's action and method names
