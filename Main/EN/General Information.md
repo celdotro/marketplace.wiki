@@ -24,7 +24,8 @@ This is the main part of the API wrapper.
      1. Data received via the 3rd parameter as the request's body
      2. Token used for bearer type authorization header
   4. Processes the response in order to throw relevant exception messages or return the correctly formed response
-  
+>Link: [https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php](https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php)
+
 ## Action and method namespaces
 Actions are folders in the project's structure that contain multiple files, each one describing a class that groups relevant methods.    
 Usually methods contain

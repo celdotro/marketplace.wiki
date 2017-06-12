@@ -24,6 +24,7 @@ Aceasta este partea principala a wrapper-ului.
      1. Datele primite in al 3-lea parametru  
      2. Token-ul folosit pentru header-ul de autorizare de tip bearer 
   4.  Proceseaza raspunsul pentru a arunca exceptii cu mesaje relevante sau pentru a returna raspunsul cu o forma corecta
+> Link: [https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php](https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php)
 
 ## Namespace-urile actiunilor si metodelor
 Actiunile sunt directoare din structura proiectului care contin fisiere, fiecare dintre acestea descriind o clasa care grupeaza metode relevante.  
