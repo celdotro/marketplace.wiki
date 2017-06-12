@@ -3,7 +3,7 @@ API Wrapper-ul de la CEL.ro foloseste namespace-ul "celmarket".
 Contine 3 script-uri principale: Auth.php, Config.php si Dispatcher.php. Pe langa acestea, contine script-uri specifice fiecarei actiuni si metode grupate in foldere diferite.  
 
 # Namespace-uri
-celmarket
+Namespace-ul de baza: **celmarket**
 
 ## Config
 Contine constante cu datele server-ului de API.
