@@ -1,12 +1,77 @@
 # About
-* Returns an order's data
+* List an order's data
 
 # Parameters
 * order = order's id
 
 # Response
 An object with the following attributes
-Mesajul: "S-au actualizat X produse", unde X reprezinta numarul de produse actualizate
+* id_comanda = order's id
+* data = order's date
+* ora = order's hour
+* data_livrare = delivery date
+* mod_plata = payment method
+* observatii_cmd = client's comments
+* valoarecomanda = order's value
+* nume_firma = name of the company or person
+* billing_info = invoice address
+* delivery_info = delivery address
+* avans_confirmat = payment in advance confiramtion 
+  * 0 = unconfirmed
+  * 1 = confirmed
+* platit = payment information
+* status = status information
+* mod_livrare = delivery mode
+* colete = number of packages
+* kg = number of kilograms
+  * -1 = envelope
+* sambata = delivery on Saturday
+* customers = customer's data -> object
+  * name = customer's name
+  * customers_email_address = customer's email address
+  * customers_telephone = customer's telephone
+  * customer_company = personal / company name of the client
+* products = products informations -> array
+  * (array element) = product's data -> object
+    * id_prod_com = order id of a product (unique id for all orders)
+    * id_comanda = order's id
+    * id_produs = product's id (product's unique id can be used in more than 1 order)
+    * product_name = product's name
+    * furnizor = supplier's / affiliate's name (the API user)
+    * disp_furnizor = supplier dispositions
+    * data_rezervarii = reservation date
+    * data_comenzii = order's date
+    * cantitate = ordered quantity
+    * disponibilitate = product's availability
+    * observatii = product's observations
+    * data_sosirii = product's date of arrival
+    * sosit = whether the product has arrived
+      * 1 = arrived
+      * 0 = hasn't arrived
+    * status = product's status
+    * products_price = product's price
+    * products_price_lei = product's price in Lei / RON / ROL
+    * tva = product's VAT value as a percent
+    * moenda = currency
+    * termen_rezervare = reservation term
+    * cantitate_disponibila = available quantity
+    * tip = product's type
+    * cantitate_primita = received quantity
+    * tip_stoc = stock type
+    * id_parent = product's parent ID
+    * cantitate_disponibila_stoc = available stock quantity
+    * cantitate_ceruta = requested quantity
+    * id_cerere = request ID
+    * termen = product's term
+    * deschidere colet = whether the package must be opened upon delivery
+      * 0 = must not be opened
+      * 1 = must be opened
+    * status_livrare = delivery status
+  * comments = client's comments
+  * nr_factura = invoice number
+  * awb = AWB's details -> object
+    * num = AWB's number
+    * status = AWB's status
 
 # Example
-> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/4.updateProductsFromOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/4.updateProductsFromOrder.php)
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)
