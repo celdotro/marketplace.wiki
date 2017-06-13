@@ -1,4 +1,4 @@
-Instalare:
+Sectiunile paginii:
 * [marketplace](https://github.com/celdotro/marketplace/wiki/Instalare#marketplace) - API wrapper
 * [marketplace_example](https://github.com/celdotro/marketplace/wiki/Instalare#marketplace_examples) - Exemple pentru folosirea API wrapper-ului
 ___

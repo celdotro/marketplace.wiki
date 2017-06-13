@@ -1,4 +1,4 @@
-Install:
+Page sections:
 * [marketplace](https://github.com/celdotro/marketplace/wiki/Install#marketplace) - API wrapper
 * [marketplace_example](https://github.com/celdotro/marketplace/wiki/Install#marketplace_examples) - Examples for the API wrapper
 ___
