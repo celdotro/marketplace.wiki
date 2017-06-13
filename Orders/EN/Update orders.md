@@ -21,6 +21,9 @@ updateProductsFromOrder
       * 0 = don't open package
       * 1 = open package
     * status_livrare = delivery status
+      * 0 = unverified
+      * 4 = out of stock
+      * 5 = prepared for delivery
 
 # Response
 The message: 'S-au actualizat X produse', where X represents the number of updated products

@@ -78,6 +78,9 @@ Un obiect cu urmatoarele atribute
   * awb = detaliile AWB-ului -> obiect
     * num = numarul AWB-ului
     * status = statusul AWB-ului
+      * 0 = neverificat
+      * 4 = lipsa stoc
+      * 5 = pregatit de livrare
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)

@@ -73,6 +73,9 @@ An object with the following attributes
       * 0 = must not be opened
       * 1 = must be opened
     * status_livrare = delivery status
+      * 0 = unverified
+      * 4 = out of stock
+      * 5 = prepared for delivery
   * comments = client's comments
   * nr_factura = invoice number
   * awb = AWB's details -> object

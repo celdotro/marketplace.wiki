@@ -21,6 +21,9 @@ updateProductsFromOrder
       * 0 = nu se deschide coletul
       * 1 = deschidere colet
     * status_livrare = statusul livrarii
+      * 0 = neverificat
+      * 4 = lipsa stoc
+      * 5 = pregatit de livrare
 
 # Raspuns
 Mesajul: "S-au actualizat X produse", unde X reprezinta numarul de produse actualizate
