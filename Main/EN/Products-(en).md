@@ -3,3 +3,9 @@ Products can be grouped in categories, can have bonuses and can be added directl
 After import a product must be approved by our company.
   
 ## The API implements the following actions:
+* [List categories](https://github.com/celdotro/marketplace/wiki/List-categories)
+* [List products](https://github.com/celdotro/marketplace/wiki/List-products)
+* [Import products](https://github.com/celdotro/marketplace/wiki/Import-products)
+* [Add bonus](https://github.com/celdotro/marketplace/wiki/Add-bonus)
+* [Get bonus](https://github.com/celdotro/marketplace/wiki/List-bonus)
+* [Delete bonus](https://github.com/celdotro/marketplace/wiki/Delete-bonus)
