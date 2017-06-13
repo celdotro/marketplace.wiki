@@ -10,7 +10,7 @@
   * Pages added by the API user
 
 # Class
-celmaret\Pages\PagesData
+celmarket\Pages\PagesData
 
 # Method
 getPages

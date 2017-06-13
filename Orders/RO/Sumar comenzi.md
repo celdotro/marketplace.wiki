@@ -2,7 +2,7 @@
 * Returneaza un sumar al comenzilor pe un numar de zile specificat prin parametru
 
 # Clasa
-celmaret\Orders\OrdersSummary
+celmarket\Orders\OrdersSummary
 
 # Metoda
 getOrdersSummary

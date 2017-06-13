@@ -2,7 +2,7 @@
 * Modify and save campaign data
 
 # Class
-celmaret\Campaigns\CampaignsEdit
+celmarket\Campaigns\CampaignsEdit
 
 # Method
 saveCampaign

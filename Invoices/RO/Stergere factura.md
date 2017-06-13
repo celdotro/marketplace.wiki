@@ -3,7 +3,7 @@
 * O factura nu poate fi stearsa daca exista un AWB pentru comanda pentru care a fost emisa
 
 # Clasa
-celmaret\Invoices\InvoicesRemove
+celmarket\Invoices\InvoicesRemove
 
 # Metoda
 removeInvoice

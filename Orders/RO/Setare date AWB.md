@@ -3,7 +3,7 @@
 * Este necesara specificarea numarului de pachete si kg sau de trimiterea prin plic
 
 # Clasa
-celmaret\Orders\OrdersAWBInfo
+celmarket\Orders\OrdersAWBInfo
 
 # Metoda
 setAwbInfo

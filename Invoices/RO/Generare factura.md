@@ -2,7 +2,7 @@
 * Permite generarea unei facturi
 
 # Clasa
-celmaret\Invoices\InvoicesGenerate
+celmarket\Invoices\InvoicesGenerate
 
 # Metoda
 generateInvoice

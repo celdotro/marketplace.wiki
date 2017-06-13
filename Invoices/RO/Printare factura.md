@@ -2,7 +2,7 @@
 * Permite printarea unei facturi
 
 # Clasa
-celmaret\Invoices\InvoicesPrint
+celmarket\Invoices\InvoicesPrint
 
 # Metoda
 printInvoice

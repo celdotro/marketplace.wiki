@@ -2,7 +2,7 @@
 * Modificarea datelor campaniei si salvarea acestora
 
 # Clasa
-celmaret\Campaigns\CampaignsEdit
+celmarket\Campaigns\CampaignsEdit
 
 # Metoda
 saveCampaign

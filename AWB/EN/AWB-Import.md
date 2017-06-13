@@ -3,7 +3,7 @@
 * An AWB can be created only for a courier, therefore delivery to the headquaters (rom.: livrarea la sediu) is not a valid option for the creation method.
 
 # Class
-celmaret\AWB\AWBImport
+celmarket\AWB\AWBImport
 
 # Method
 setAwb

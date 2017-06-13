@@ -2,7 +2,7 @@
 * Listeaza datele unei comenzi
 
 # Clasa
-celmaret\Orders\OrdersData
+celmarket\Orders\OrdersData
 
 # Metoda
 getOrderInfo

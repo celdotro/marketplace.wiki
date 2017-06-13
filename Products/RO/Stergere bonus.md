@@ -2,7 +2,7 @@
 * Sterge bonusurile produselor
 
 # Clasa
-celmaret\Products\ProductsBonus
+celmarket\Products\ProductsBonus
 
 # Metoda
 deleteBonus

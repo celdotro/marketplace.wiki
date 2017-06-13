@@ -4,7 +4,7 @@
 * Transportation and package opening taxes will be ignored (can't be modified)
 
 # Class
-celmaret\Orders\OrdersUpdate
+celmarket\Orders\OrdersUpdate
 
 # Method
 updateProductsFromOrder

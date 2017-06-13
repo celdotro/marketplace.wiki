@@ -10,7 +10,7 @@
   * Pagini adaugte de utilizatorul API-ului
 
 # Clasa
-celmaret\Pages\PagesData
+celmarket\Pages\PagesData
 
 # Metoda
 getPages

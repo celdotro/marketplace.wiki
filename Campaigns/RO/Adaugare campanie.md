@@ -4,7 +4,7 @@
 * **Atentie!** Data de inceput poate fi mai mica decat data curenta.
 
 # Clasa
-celmaret\Campaigns\CampaignsCreate
+celmarket\Campaigns\CampaignsCreate
 
 # Metoda
 newCampaign

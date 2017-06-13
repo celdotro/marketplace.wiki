@@ -2,7 +2,7 @@
 * Returneaza categoriile de produse
 
 # Clasa
-celmaret\Products\ProductsList
+celmarket\Products\ProductsList
 
 # Metoda
 getCategories

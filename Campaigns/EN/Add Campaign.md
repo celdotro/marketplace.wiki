@@ -4,7 +4,7 @@
 * **Attention!** The starting date can be smaller than the current date
 
 # Class
-celmaret\Campaigns\CampaignsCreate
+celmarket\Campaigns\CampaignsCreate
 
 # Method
 newCampaign

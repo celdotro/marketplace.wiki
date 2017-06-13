@@ -5,7 +5,7 @@
 * **Atentie!** Se returneaza maxim 10 produse din fiecare categorie
 
 # Clasa
-celmaret\Campaigns\CampaignsInfo
+celmarket\Campaigns\CampaignsInfo
 
 # Metoda
 readCampaign

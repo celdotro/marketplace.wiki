@@ -3,7 +3,7 @@
 * Indiferent de limita aleasa, vor fi afisate maxim 10 produse pe apel.
 
 # Clasa
-celmaret\Products\ProductsList
+celmarket\Products\ProductsList
 
 # Metoda
 listProducts

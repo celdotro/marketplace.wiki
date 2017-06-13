@@ -3,7 +3,7 @@
 * No matter what limit is chosen, the maximum number of products that are returned for a call is 10.
 
 # Class
-celmaret\Products\ProductsList
+celmarket\Products\ProductsList
 
 # Method
 listProducts

@@ -3,7 +3,7 @@
 * It's necessary to specify the number of packages and kg or if the order will be delivered by envelope
 
 # Class
-celmaret\Orders\OrdersAWBInfo
+celmarket\Orders\OrdersAWBInfo
 
 # Method
 setAwbInfo

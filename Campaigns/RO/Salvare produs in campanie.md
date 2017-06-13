@@ -2,7 +2,7 @@
 * Permite adaugarea unui produs intr-o campanie folosind un pret promotional diferit de discount-ul campaniei
 
 # Clasa
-celmaret\Campaigns\CampaignsEdit
+celmarket\Campaigns\CampaignsEdit
 
 # Metoda
 saveProduct

@@ -2,7 +2,7 @@
 * Deletes a page
 
 # Class
-celmaret\Pages\PagesDelete
+celmarket\Pages\PagesDelete
 
 # Method
 deletePage

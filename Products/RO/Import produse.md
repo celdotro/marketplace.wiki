@@ -4,7 +4,7 @@
 * Daca modelul unui produs este gasit in lista de produse in curs de aprobare sau neaprobate, toate datele sale vor fi inlocuite
 
 # Clasa
-celmaret\Products\ProductsInsert
+celmarket\Products\ProductsInsert
 
 # Metoda
 importProducts

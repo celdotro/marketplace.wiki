@@ -2,7 +2,7 @@
 * Gets a product's bonuses
 
 # Class
-celmaret\Products\ProductsBonus
+celmarket\Products\ProductsBonus
 
 # Method
 getBonus

@@ -2,7 +2,7 @@
 * Adds a product to a campaign
 
 # Class
-celmaret\Campaigns\CampaignsEdit
+celmarket\Campaigns\CampaignsEdit
 
 # Method
 addProduct

@@ -2,7 +2,7 @@
 * Deletes products' bonuses
 
 # Class
-celmaret\Products\ProductsBonus
+celmarket\Products\ProductsBonus
 
 # Method
 addBonus

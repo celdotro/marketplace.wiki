@@ -2,7 +2,7 @@
 * Adds a new page or updates an existing one.
 
 # Class
-celmaret\Pages\PagesImport
+celmarket\Pages\PagesImport
 
 # Method
 savePage

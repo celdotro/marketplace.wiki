@@ -2,7 +2,7 @@
 * Adauga bonusuri pentru produsele deja aprobate
 
 # Clasa
-celmaret\Products\ProductsBonus
+celmarket\Products\ProductsBonus
 
 # Metoda
 addBonus

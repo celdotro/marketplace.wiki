@@ -2,7 +2,7 @@
 * Generates a new invoice
 
 # Class
-celmaret\Invoices\InvoicesGenerate
+celmarket\Invoices\InvoicesGenerate
 
 # Method
 generateInvoice

@@ -2,7 +2,7 @@
 * Lists active campaigns
 
 # Class
-celmaret\Campaigns\CampaignsInfo
+celmarket\Campaigns\CampaignsInfo
 
 # Method
 listActiveCampaigns

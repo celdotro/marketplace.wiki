@@ -2,7 +2,7 @@
 * Allows a product to be added to a campaign with a custom promotional price that doesn't keep into account the campaign's discount
 
 # Class
-celmaret\Campaigns\CampaignsEdit
+celmarket\Campaigns\CampaignsEdit
 
 # Method
 saveProduct

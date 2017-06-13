@@ -2,7 +2,7 @@
 * Lists commands that fit the filters
 
 # Class
-celmaret\Orders\OrdersList
+celmarket\Orders\OrdersList
 
 # Method
 listOrders

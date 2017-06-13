@@ -2,7 +2,7 @@
 * Adds bonuses for the products that have been approved
 
 # Class
-celmaret\Products\ProductsBonus
+celmarket\Products\ProductsBonus
 
 # Method
 addBonus

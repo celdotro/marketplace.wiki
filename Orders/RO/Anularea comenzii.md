@@ -4,7 +4,7 @@
 * O comanda nu poate fi anulata daca a fost emisa o factura
 
 # Clasa
-celmaret\Orders\OrdersCancel
+celmarket\Orders\OrdersCancel
 
 # Metoda
 cancelOrder

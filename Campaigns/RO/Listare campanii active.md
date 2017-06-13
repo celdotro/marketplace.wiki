@@ -2,7 +2,7 @@
 * Listeaza datele campaniilor active
 
 # Clasa
-celmaret\Campaigns\CampaignsInfo
+celmarket\Campaigns\CampaignsInfo
 
 # Metoda
 listActiveCampaigns

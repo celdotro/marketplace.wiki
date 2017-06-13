@@ -2,7 +2,7 @@
 * Listeaza bonusurile unui produs
 
 # Clasa
-celmaret\Products\ProductsBonus
+celmarket\Products\ProductsBonus
 
 # Metoda
 getBonus

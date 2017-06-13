@@ -2,7 +2,7 @@
 * Sterge o pagina
 
 # Clasa
-celmaret\Pages\PagesDelete
+celmarket\Pages\PagesDelete
 
 # Metoda
 deletePage

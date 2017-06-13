@@ -2,7 +2,7 @@
 * Prints an invoice
 
 # Class
-celmaret\Invoices\InvoicesPrint
+celmarket\Invoices\InvoicesPrint
 
 # Method
 printInvoice

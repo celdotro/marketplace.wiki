@@ -2,7 +2,7 @@
 * Removes a product from a campaign
 
 # Class
-celmaret\Campaigns\CampaignsEdit
+celmarket\Campaigns\CampaignsEdit
 
 # Method
 removeProduct

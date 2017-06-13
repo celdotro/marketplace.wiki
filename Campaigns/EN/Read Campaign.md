@@ -5,7 +5,7 @@
 * **Attention!** A maximum of 10 products per products category are returned
 
 # Class
-celmaret\Campaigns\CampaignsInfo
+celmarket\Campaigns\CampaignsInfo
 
 # Method
 readCampaign

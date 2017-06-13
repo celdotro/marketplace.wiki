@@ -2,7 +2,7 @@
 * Return a summary of orders for a previous number of days specified as a parameter
 
 # Class
-celmaret\Orders\OrdersSummary
+celmarket\Orders\OrdersSummary
 
 # Method
 getOrdersSummary

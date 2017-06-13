@@ -2,7 +2,7 @@
 * Returns product categories
 
 # Class
-celmaret\Products\ProductsList
+celmarket\Products\ProductsList
 
 # Method
 getCategories

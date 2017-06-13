@@ -3,7 +3,7 @@
 * An invoice cannot be removed if there is an AWB for its order
 
 # Class
-celmaret\Invoices\InvoicesRemove
+celmarket\Invoices\InvoicesRemove
 
 # Method
 removeInvoice

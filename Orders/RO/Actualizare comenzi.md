@@ -4,7 +4,7 @@
 * Taxele de transport si de deschidere colet vor fi ignorate (nu pot fi modificate)
 
 # Clasa
-celmaret\Orders\OrdersUpdate
+celmarket\Orders\OrdersUpdate
 
 # Metoda
 updateProductsFromOrder

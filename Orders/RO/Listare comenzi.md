@@ -2,7 +2,7 @@
 * Permite listarea comenzilor care indeplinesc anumite criterii
 
 # Clasa
-celmaret\Orders\OrdersList
+celmarket\Orders\OrdersList
 
 # Metoda
 listOrders

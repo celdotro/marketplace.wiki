@@ -2,7 +2,7 @@
 * List an order's data
 
 # Class
-celmaret\Orders\OrdersData
+celmarket\Orders\OrdersData
 
 # Method
 getOrderInfo

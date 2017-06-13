@@ -2,7 +2,7 @@
 * Permite eliminarea unui produs dintr-o campanie
 
 # Clasa
-celmaret\Campaigns\CampaignsEdit
+celmarket\Campaigns\CampaignsEdit
 
 # Metoda
 removeProduct

@@ -2,7 +2,7 @@
 Listarea unui AWB presupune trimiterea id-ului comenzii metodei din API.  
 
 # Clasa
-celmaret\AWB\AWBInfo
+celmarket\AWB\AWBInfo
 
 # Metoda
 printAwb

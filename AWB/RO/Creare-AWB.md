@@ -3,7 +3,7 @@
 * Un AWB poate fi creat numai pentru un curier, asadar livrarea la sediu este incompatibila cu metoda de creare.
 
 # Clasa
-celmaret\AWB\AWBImport
+celmarket\AWB\AWBImport
 
 # Metoda
 setAwb
