@@ -1,5 +1,5 @@
 # Despre
-Listarea la imprimanta a unui AWB presupune trimiterea id-ului comenzii metodei din API.  
+Listarea unui AWB presupune trimiterea id-ului comenzii metodei din API.  
 
 # Clasa
 celmaret\AWB\AWBInfo
