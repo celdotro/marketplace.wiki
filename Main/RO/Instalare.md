@@ -55,7 +55,7 @@ Auth::setUserDetails('USERNAME', 'PASSWORD');
 Exemple pentru folosirea API Wrapper-ului pentru CEL.ro Marketplace.  
 Se recomanda folosirea impreuna cu pagina de WIKI.
 
-# Instalare
+## Instalare
 1. Cloneaza repository-ul git
     ```
     git clone https://github.com/celdotro/marketplace_examples.git
@@ -64,8 +64,8 @@ Se recomanda folosirea impreuna cu pagina de WIKI.
     ```
     composer install
     ```
-# Folosire
-## Metoda 1. Ruleaza fiecare fisier manual (recomandata)
+## Folosire
+### Metoda 1. Ruleaza fiecare fisier manual (recomandata)
 1. Gaseste urmatoarea instructiune in fisier si inlocuieste USERNAME (nume de utilizator) si PASSWORD (parola) cu cele pe care le detii       
     ```
     Auth::setUserDetails('USERNAME', 'PASSWORD');
@@ -74,7 +74,7 @@ Se recomanda folosirea impreuna cu pagina de WIKI.
     ```
     php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
     ```
-## Metoda 2. Foloseste un server
+### Metoda 2. Foloseste un server
 Fisierul index.php contine un cuprins generat automat al directoarelor si fisierelor principale din proiect.  
 Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o colectie de exemple, nu o interfata web.
 ```

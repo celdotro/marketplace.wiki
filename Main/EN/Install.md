@@ -55,7 +55,7 @@ Auth::setUserDetails('USERNAME', 'PASSWORD');
 Examples for the CEL.ro Marketplace API wrapper.  
 It is recommended to use this alongside the WIKI.  
 
-# Installation
+## Installation
 1. Clone the git repository
     ```
     git clone https://github.com/celdotro/marketplace_examples.git
@@ -64,8 +64,8 @@ It is recommended to use this alongside the WIKI.
     ```
     composer install
     ```
-# Use
-## Method 1. Manually run each file (recommended)
+## Use
+### Method 1. Manually run each file (recommended)
   i. Find the following instruction in the file and Replace the USERNAME and PASSWORD with your own    
     ```
     Auth::setUserDetails('USERNAME', 'PASSWORD');
@@ -74,7 +74,7 @@ It is recommended to use this alongside the WIKI.
     ```
     php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
     ```
-## Method 2. Use a server  
+### Method 2. Use a server  
 The file index.php lists an automatically generated contents of the project's main folders and files.  
 The response is not optimised for browser, because this is a collection of examples, not a web interface.
  ```
