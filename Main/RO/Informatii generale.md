@@ -41,8 +41,8 @@ Actiunile sunt directoare din structura proiectului care contin fisiere, fiecare
 De obicei metodele contin  
   * verificare pentru integritatea datelor 
   * numele actiunilor si metodelor API-ului
-  * setarea si uneori procesarea array-ului de date
+  * setarea si, uneori, procesarea array-ului de date
   * apelarea dispatcher-ului
-  * returnarea resultatului
+  * returnarea rezultatului
 
 Pentru mai multe informatii despre fiecare metoda, verificati comentariile care o insotesc. 
