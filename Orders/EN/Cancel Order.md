@@ -12,7 +12,7 @@ cancelOrder
 # Parameters
 * order = order's id
 * reason = reason for cancelling
-  * must have at least on character other than space
+  * must have at least one character other than space
 
 # Response
 An object with the following attributes
