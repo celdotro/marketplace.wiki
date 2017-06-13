@@ -40,8 +40,8 @@ Un obiect cu urmatoarele atribute
     * status = status-ul
     * products_name = numele produsului
     * products_url = adresa url a produslui
-    * garantie = durata garantie pentru persoanele fizice
-    * garantie_pj = durata garantie pentru persoanele juridice
+    * garantie = durata garantiei in luni pentru persoanele fizice
+    * garantie_pj = durata garantiei in luni pentru persoanele juridice
     * url = url-ul
     * pretspecial = pret special pentru produs
     * products_description = descrierea produsului

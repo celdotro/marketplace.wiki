@@ -1,0 +1,21 @@
+# About
+* Deletes products' bonuses
+
+# Class
+celmaret\Products\ProductsBonus
+
+# Method
+addBonus
+
+# Parameters
+* model = product's model
+* bonus = bonus' models -> array
+  * (array element) = the model of the bonus product
+
+# Response
+An object with the following attributes
+* success
+  * 1 = successfully deleted
+  
+# Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/6.deleteBonus.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/6.deleteBonus.php)

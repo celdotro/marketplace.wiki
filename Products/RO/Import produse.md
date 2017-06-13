@@ -1,0 +1,46 @@
+# Despre
+* Insereaza sau actualizeaza un produs.
+* Poate primi o forma detaliata sau una scurta, cu toate acestea, pentru adaugarea unui produs nou poate fi folosita numai forma detaliata.
+
+# Clasa
+celmaret\Products\ProductsInsert
+
+# Metoda
+importProducts
+
+# Parametri
+* (products) = lista produselor importate => pot fi 2 tipuri -> array
+  1. *import complet* (campurile scrise cu caractere aldine sunt obligatorii) -> array
+    * **products_name** = numele produsului
+    * **products_model** = modelul produsului
+    * **moneda** = id-ul monedei in care este exprimat pretul
+    * **products_description** = descrierea produsului
+    * **garantie** = durata garantiei in luni
+    * **categories_id** = id-ul categoriei
+    * **stoc** = valoarea stocului
+    * **pretf** = pret furnizor
+    * products_url = adresa url a produslui
+    * products_image = imaginea produsului
+    * charact = caracteristici -> array
+      * (element din array) = caracteristica -> array
+        * (id caracteristica) => denumire caracteristica
+    * products_weight = greutatea produsului
+    * products_status = statusul produsului
+    * import_code = codul de import
+    * products_quantity = cantitatea produsului
+    * adaos = adaos comercial
+    * bonus = valoarea bonusului
+    * recomandate = valoare recomandate
+    * image = poza
+    * cand = data de la care este disponibil
+    * pret_vechi = pretul vechi
+  2. *import rapid* (campurile scrise cu caractere aldine sunt obligatorii) -> array
+    * **products_model** = modelul produsului
+    * **pretf** = pret furnizor
+    * **stoc** = valoarea stocului
+
+# Raspuns
+In caz de succes, va fi afisat mesajul "Total updated: X", unde X este numarul total al produselor actualizate
+
+# Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/3.importProducts.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/3.importProducts.php)
