@@ -50,7 +50,7 @@ An object with the following attributes
       * bonus = bonus value
       * stoc = stock value
       * cand = add date
-      * pret_vechi = old price
+      * pret_vechi = former price
       * id_campanie = the id of the product's campaign
       * pret_promo = promotional price computed using the Lei price and discount
       * start = start
@@ -80,7 +80,7 @@ An object with the following attributes
       * bonus = bonus value
       * stoc = stock value
       * cand = add date
-      * pret_vechi = old price
+      * pret_vechi = former price
       * id_campanie = the id of the product's campaign
       * pret_promo = promotional price computed using the Lei price and discount
       * start = start
