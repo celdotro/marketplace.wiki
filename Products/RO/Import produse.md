@@ -1,6 +1,7 @@
 # Despre
 * Insereaza sau actualizeaza un produs.
 * Poate primi o forma detaliata sau una scurta, cu toate acestea, pentru adaugarea unui produs nou poate fi folosita numai forma detaliata.
+* Daca modelul unui produs este gasit in lista de produse in curs de aprobare sau neaprobate, toate datele sale vor fi inlocuite
 
 # Clasa
 celmaret\Products\ProductsInsert

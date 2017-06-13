@@ -1,6 +1,7 @@
 # About
 * Inserts or updates a product.
 * Can receive a detailed list of data or a short list, but for inserting a new product the detailed list is necessary.
+* If a product model is found in the unapproved or disapproved link, everything about it will be replaced
 
 # Class
 celmaret\Products\ProductsInsert
