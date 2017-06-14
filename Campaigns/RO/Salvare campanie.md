@@ -9,7 +9,7 @@ saveCampaign
 
 # Parametri
 * numecampanie = numele campaniei
-* CampaignData = array
+* CampaignData = datele campaniei -> array
   * numecampanie = noul nume al campaniei
   * datastart = data de inceput
   * dataend = data de sfarsit
