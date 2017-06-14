@@ -78,6 +78,6 @@ More information about the project and its file structure: [https://github.com/c
 ### Method 2. Use a server  
 The file index.php lists an automatically generated contents of the project's main folders and files.  
 The response is not optimised for browser, because this is a collection of examples, not a web interface.
- ```
- http://****/marketplace_examples/index.php
- ```   
+```
+http://****/marketplace_examples/index.php
+```   
