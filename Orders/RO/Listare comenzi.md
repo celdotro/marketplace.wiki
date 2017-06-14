@@ -33,7 +33,6 @@ listOrders
   * order_status = starea comenzii
     * null, 0, **99** sau sirul vid duc la neaplicarea filtrului
 
-
 # Raspuns
 Un obiect cu urmatoarele atribute
 * limit = numarul maxim de comenzi returnate

@@ -33,7 +33,6 @@ listOrders
   * order_status = order's status
     * null, 0, **99** or empty string will render the filter not applicable
 
-
 # Response
 An object with the following attributes
 * limit = maximum number of returned campaigns
