@@ -58,7 +58,11 @@ Un obiect cu urmatoarele atribute
     * products_price = pretul produsului
     * products_price_lei = pretul in lei al produslui
     * tva = valoarea procentuala a TVA-ului aferent produsului
-    * moenda = moneda in care este exprimat pretul produsului
+    * moenda = denumirea monedei in care este exprimat pretul produsului
+      * USD = Dolar SUA
+      * EUR = Euro
+      * RON = Leu romanesc
+      * lei = Leu romanesc
     * termen_rezervare = termenul de rezervare al produsului
     * cantitate_disponibila = cantitatea disponibila din produs
     * tip = tipul produsului

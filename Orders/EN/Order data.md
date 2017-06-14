@@ -58,7 +58,11 @@ An object with the following attributes
     * products_price = product's price
     * products_price_lei = product's price in Lei / RON / ROL
     * tva = product's VAT value as a percent
-    * moenda = currency
+    * moenda = currency's name
+      * USD = USA Dollar
+      * EUR = Euro
+      * RON = Romanian Leu
+      * lei = Romanian Leu
     * termen_rezervare = reservation term
     * cantitate_disponibila = available quantity
     * tip = product's type
