@@ -5,7 +5,7 @@ This WIKI contains general instructions about the wrapper's usage. In order to s
 # Structure
 The WIKI has a 2 level structure:
 1. This level usually contains general information about a specific capability and a list of methods implemented by the API. By exception, installation instructions and general information also belong to this level.
-2. This level has 4 parts:  
+2. This level is made up of 4 parts:  
    1. About = general information about the method  
    2. Class = used class (with namespace)
    3. Method = method's name

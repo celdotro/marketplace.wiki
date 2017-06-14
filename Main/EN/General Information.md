@@ -1,6 +1,6 @@
 # About
 CEL.ro's API Wrapper uses the namespace "celmarket".  
-It has 3 main scripts: Auth.php, Config.php, and Dispatcher.php. Alongside these, there are specific scripts for each action and method grouped in different folders.
+It contains 3 main scripts: Auth.php, Config.php, and Dispatcher.php. Alongside these, there are specific scripts for each action and method grouped in different folders.
 
 # Namespaces
 Main namespace: **celmarket**
