@@ -34,7 +34,6 @@ importProducts
     * import_code = import code
     * products_quantity = product's quantity
     * adaos = added value
-    * adaos = adaos comercial
     * bonus = bonus value
     * recomandate = value of recommended field
     * image = picture
