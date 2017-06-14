@@ -8,8 +8,8 @@ The WIKI has a 2 level structure:
 2. This level has 4 parts:  
    1. About = general information about the method  
    2. Class = used class (with namespace)
-   3. Method = used class method
-   4. Parameters = details about the parameters that have to be sent  
+   3. Method = method's name
+   4. Parameters = details about the method's parameters  
    5. Response = the response returned by the API's method  
    6. Example = link to the example from [marketplace_examples](https://github.com/celdotro/marketplace_examples)  
 
