@@ -1,5 +1,6 @@
 # About
 Pages are used to show relevant information to customers.  
+
 There are 2 types of pages:
 * Default
   1. default = default page with general information
