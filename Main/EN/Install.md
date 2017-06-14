@@ -67,11 +67,11 @@ More information about the project and its file structure: [https://github.com/c
     ```
 ## Use
 ### Method 1. Manually run each file (recommended)
-  i. Find the following instruction in the file and Replace the USERNAME and PASSWORD with your own    
+1. Find the following instruction in the file and Replace the USERNAME and PASSWORD with your own    
     ```
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
-   ii. Run the file using the PHP interpreter  
+2. Run the file using the PHP interpreter  
     ```
     php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
     ```
