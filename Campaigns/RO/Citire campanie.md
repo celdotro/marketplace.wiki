@@ -47,7 +47,7 @@ Un obiect cu urmatoarele atribute
         * EUR = Euro
         * RON = Leu romanesc
         * lei = Leu romanesc
-      * pretlei = pretul in lei
+      * pretlei = pretul in lei cu TVA
       * adaos = adaos comercial
       * products_model = modelul produslui
       * principal = 1 -> este principal, 0 -> nu este principal
@@ -81,7 +81,7 @@ Un obiect cu urmatoarele atribute
         * EUR = Euro
         * RON = Leu romanesc
         * lei = Leu romanesc
-      * pretlei = pretul in lei
+      * pretlei = pretul in lei cu TVA
       * adaos = adaos comercial
       * products_model = modelul produslui
       * principal = 1 -> este principal, 0 -> nu este principal

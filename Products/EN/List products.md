@@ -31,7 +31,7 @@ An object with the following attributes
   * pret_promo = promotional price computed using the Lei price and discount
   * start = start
   * adaos = added value
-  * pretlei = Lei (RON | ROL) price
+  * pretlei = Lei (RON | ROL) price including VAT
   * moneda = currency's name
     * USD = USA Dollar
     * EUR = Euro

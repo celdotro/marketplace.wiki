@@ -47,7 +47,7 @@ An object with the following attributes
         * EUR = Euro
         * RON = Romanian Leu
         * lei = Romanian Leu
-      * pretlei = Lei (RON | ROL) price
+      * pretlei = Lei (RON | ROL) price including VAT
       * adaos = added value
       * products_model = product's model
       * principal = 1 -> is principal, 0 -> is not principal
@@ -81,7 +81,7 @@ An object with the following attributes
         * EUR = Euro
         * RON = Romanian Leu
         * lei = Romanian Leu
-      * pretlei = Lei (RON | ROL) price
+      * pretlei = Lei (RON | ROL) price including VAT
       * adaos = added value
       * products_model = product's model
       * principal = 1 -> is principal, 0 -> is not principal

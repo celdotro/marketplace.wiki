@@ -33,7 +33,7 @@ Un obiect cu urmatoarele atribute
     * pret_promo = pretul promotional calculat pe baza pretului in lei si a discount-ului
     * start = start
     * adaos = adaos comercial
-    * pretlei = pretul in lei
+    * pretlei = pretul in lei cu TVA
     * moneda = denumirea monedei
       * USD = Dolar SUA
       * EUR = Euro
