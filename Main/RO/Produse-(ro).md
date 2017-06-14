@@ -1,7 +1,7 @@
 # Despre
 Produsele pot fi grupate in categorii, li se pot adauga bonusuri si pot fi adaugate direct de catre furnizori / afiliati.  
 
-Dupa import, un produs trebuie sa fie aprobat de compania noastra.
+Dupa import, un produs va trece prin procesul de aprobare.
 
 ## API-ul permite urmatoarele operatiuni:
 * [Listare categorii](https://github.com/celdotro/marketplace/wiki/Listeaza-categorii)
