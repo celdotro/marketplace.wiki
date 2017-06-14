@@ -2,7 +2,7 @@
 CEL.ro's API Wrapper uses the namespace "celmarket".  
 It contains 3 main scripts: Auth.php, Config.php, and Dispatcher.php. Alongside these, there are specific scripts for each action and method grouped in different folders.
 
-# Namespaces
+# Namespaces and classes
 Main namespace: **celmarket**
 
 ## Config
@@ -27,7 +27,7 @@ This is the main part of the API wrapper.
 >Link: [https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php](https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php)
 
 ## Action and method namespaces
-Actions are folders in the project's structure that contain multiple files, each one describing a class that groups relevant methods.    
+Actions are sub-namespaces and folders in the project's structure that contain multiple files, each one describing a class that groups relevant methods.    
 
 ### Actions
 1. AWB

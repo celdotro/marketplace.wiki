@@ -2,7 +2,7 @@
 API Wrapper-ul de la CEL.ro foloseste namespace-ul "celmarket".  
 Contine 3 script-uri principale: Auth.php, Config.php si Dispatcher.php. Pe langa acestea, contine script-uri specifice fiecarei actiuni si metode grupate in foldere diferite.  
 
-# Namespace-uri
+# Namespace-uri si clase
 Namespace-ul de baza: **celmarket**
 
 ## Config
@@ -27,7 +27,7 @@ Aceasta este partea principala a wrapper-ului.
 > Link: [https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php](https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php)
 
 ## Namespace-urile actiunilor si metodelor
-Actiunile sunt directoare din structura proiectului care contin fisiere, fiecare dintre acestea descriind o clasa care grupeaza metode relevante.
+Actiunile sunt sub-namespace-uri si directoare din structura proiectului care contin fisiere, fiecare dintre acestea descriind o clasa care grupeaza metode relevante.
 
 ### Actiuni
 1. AWB
