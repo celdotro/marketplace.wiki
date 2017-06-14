@@ -1,5 +1,5 @@
 # About
-AWB-urile (air waybill) are being used by couriers to track packages.  
+AWBs (air waybill) are being used by couriers to track packages.  
 
 ## The API implements the following actions:
 * [Import](https://github.com/celdotro/marketplace/wiki/AWB-Import)
