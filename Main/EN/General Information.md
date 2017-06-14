@@ -38,11 +38,11 @@ Actions are sub-namespaces and folders in the project's structure that contain m
 6. Products
 
 ### Methods
-Usually methods contain
+Usually methods contain:
   * data sanity check
   * API's action and method names
   * data array setting and sometimes processing
   * dispatcher call
-  * result returning
+  * result returning statement
  
-For more informations regarding a method, check the accompanying comments for each method.
+For more information regarding a method, check the accompanying comments for each method.
