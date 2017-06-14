@@ -1,7 +1,7 @@
 # About
 Campaigns are used as reasons to apply discounts to different products.  
 
-Usually the discount is the same for all products that belong to a specific campaign. By exception, a products' discount can be modified and the product can still be part of the campaign.
+Usually the discount is the same for all products that belong to a specific campaign. By exception, a product's discount can be modified and the product can still be part of the campaign.
 
 ## The API implements the following actions:
 * [Add campaign](https://github.com/celdotro/marketplace/wiki/Add-Campaign)
