@@ -32,7 +32,11 @@ An object with the following attributes
   * start = start
   * adaos = added value
   * pretlei = Lei (RON | ROL) price
-  * moneda = currency id
+  * moneda = currency's name
+    * USD = USA Dollar
+    * EUR = Euro
+    * RON = Romanian Leu
+    * lei = Romanian Leu
   * end = end
   * procesare_in = processing
   * status = status

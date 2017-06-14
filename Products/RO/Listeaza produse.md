@@ -34,7 +34,11 @@ Un obiect cu urmatoarele atribute
     * start = start
     * adaos = adaos comercial
     * pretlei = pretul in lei
-    * moneda = id-ul monedei
+    * moneda = denumirea monedei
+      * USD = Dolar SUA
+      * EUR = Euro
+      * RON = Leu romanesc
+      * lei = Leu romanesc
     * end = sfarsit
     * procesare_in = procesare
     * status = status-ul

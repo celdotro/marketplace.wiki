@@ -42,7 +42,11 @@ Un obiect cu urmatoarele atribute
       * products_id = id-ul produsului
       * id_furnizor = id-ul furnizorului / afiliatului (al celui care foloseste API-ul)
       * pretf = pret furnizor
-      * moneda = id-ul monedei
+      * moneda = denumirea monedei
+        * USD = Dolar SUA
+        * EUR = Euro
+        * RON = Leu romanesc
+        * lei = Leu romanesc
       * pretlei = pretul in lei
       * adaos = adaos comercial
       * products_model = modelul produslui
@@ -72,7 +76,11 @@ Un obiect cu urmatoarele atribute
       * products_id = id-ul produsului
       * id_furnizor = id-ul furnizorului / afiliatului (al celui care foloseste API-ul)
       * pretf = pret furnizor
-      * moneda = id-ul monedei
+      * moneda = denumirea monedei
+        * USD = Dolar SUA
+        * EUR = Euro
+        * RON = Leu romanesc
+        * lei = Leu romanesc
       * pretlei = pretul in lei
       * adaos = adaos comercial
       * products_model = modelul produslui

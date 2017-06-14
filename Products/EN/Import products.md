@@ -14,7 +14,11 @@ importProducts
   1. *full import* (fields written in bold characters are mandatory) -> array
     * **products_name** = product's name
     * **products_model** = product's model
-    * **moneda** = price's currency ID
+    * **moneda** = price's currency name
+      * USD = USA Dollar
+      * EUR = Euro
+      * RON = Romanian Leu
+      * lei = Romanian Leu
     * **products_description** = product's description
     * **garantie** = duration of warranty in months
     * **categories_id** = category's DI

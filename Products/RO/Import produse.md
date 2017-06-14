@@ -14,7 +14,11 @@ importProducts
   1. *import complet* (campurile scrise cu caractere aldine sunt obligatorii) -> array
     * **products_name** = numele produsului
     * **products_model** = modelul produsului
-    * **moneda** = id-ul monedei in care este exprimat pretul
+    * **moneda** = denumirea monedei in care este exprimat pretul
+      * USD = Dolar SUA
+      * EUR = Euro
+      * RON = Leu romanesc
+      * lei = Leu romanesc
     * **products_description** = descrierea produsului
     * **garantie** = durata garantiei in luni
     * **categories_id** = id-ul categoriei

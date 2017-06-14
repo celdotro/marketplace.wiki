@@ -42,7 +42,11 @@ An object with the following attributes
       * products_id = product's id
       * id_furnizor = supplier's / affiliate's id (the API user) 
       * pretf = supplier's price
-      * moneda = currency id
+      * moneda = currency's name
+        * USD = USA Dollar
+        * EUR = Euro
+        * RON = Romanian Leu
+        * lei = Romanian Leu
       * pretlei = Lei (RON | ROL) price
       * adaos = added value
       * products_model = product's model
@@ -72,7 +76,11 @@ An object with the following attributes
       * products_id = product's id
       * id_furnizor = supplier's / affiliate's id (the API user) 
       * pretf = supplier's price
-      * moneda = currency id
+      * moneda = currency's name
+        * USD = USA Dollar
+        * EUR = Euro
+        * RON = Romanian Leu
+        * lei = Romanian Leu
       * pretlei = Lei (RON | ROL) price
       * adaos = added value
       * products_model = product's model
