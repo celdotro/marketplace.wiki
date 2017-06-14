@@ -93,5 +93,6 @@ An object with the following attributes
       * products_status = product's status
       * manufacturers_name = manufacturer's name
   * count = the number of total products that correspond to the filter rules
+  
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/3.readCampaign.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/3.readCampaign.php)
