@@ -1,6 +1,8 @@
 # Despre
 * Insereaza sau actualizeaza un produs.
-* Poate primi o forma detaliata sau una scurta, cu toate acestea, pentru adaugarea unui produs nou poate fi folosita numai forma detaliata.
+* Poate primi o forma detaliata sau una scurta.
+  * **Forma detailiata** este folosita pentru produsele care nu au fost adaugate inca sau pentru care se fac schimbari majore (altele decat cele permise de parametrii formei scurte)
+  * **Forma scurta** este pentru produsele deja existente
 * Daca modelul unui produs este gasit in lista de produse in curs de aprobare sau neaprobate, toate datele sale vor fi inlocuite
 
 # Clasa

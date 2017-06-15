@@ -1,6 +1,8 @@
 # About
 * Inserts or updates a product.
-* Can receive a detailed list of data or a short list, but for inserting a new product the detailed list is necessary.
+* Can receive a detailed list of data or a short list
+  * The **detailed list** is used for products that haven't been added or for major changes in existing products (other changes than those allowed by the short list's parameters)
+  * The **short list** is used for small changes in existing products
 * If a product model is found in the unapproved or disapproved link, everything about it will be replaced
 
 # Class
@@ -39,7 +41,7 @@ importProducts
     * image = picture
     * cand = date when it becomes available
     * pret_vechi = former price
-  2. *import rapid* (campurile scrise cu caractere aldine sunt obligatorii) -> array
+  2. *import rapid* (fields written in bold characters are mandatory) -> array
     * **products_model** = product's model
     * **pretf** = supplier's price
     * **stoc** = stock value
