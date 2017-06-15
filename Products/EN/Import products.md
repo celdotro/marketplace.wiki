@@ -2,7 +2,7 @@
 * Inserts or updates a product.
 * Can receive a detailed list of data or a short list
   * The **detailed list** is used for products that haven't been added or for major changes in existing products (other changes than those allowed by the short list's parameters)
-  * The **short list** is used for small changes in existing products
+  * The **short list** is used for small changes in already approved products
 * If a product model is found in the unapproved or disapproved link, everything about it will be replaced
 
 # Class
