@@ -67,7 +67,7 @@ More information about the project and its file structure: [https://github.com/c
     ```
 ## Use
 ### Method 1. Manually run each file (recommended)
-1. Find the following instruction in the file and Replace the USERNAME and PASSWORD with your own    
+1. Find the following instruction in the file and replace the USERNAME and PASSWORD with your own    
     ```
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
@@ -79,7 +79,7 @@ More information about the project and its file structure: [https://github.com/c
 The file index.php lists an automatically generated contents of the project's main folders and files.  
 The response is not optimised for browser, because this is a collection of examples, not a web interface.
 
-1. Find the following instruction in the file and Replace the USERNAME and PASSWORD with your own    
+1. Find the following instruction in the file and replace the USERNAME and PASSWORD with your own    
     ```
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
