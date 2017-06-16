@@ -77,7 +77,13 @@ Mai multe informatii despre proiect si structura fisierelor: [https://github.com
     ```
 ### Metoda 2. Foloseste un server
 Fisierul index.php contine un cuprins generat automat al directoarelor si fisierelor principale din proiect.  
-Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o colectie de exemple, nu o interfata web.
-```
-http://****/marketplace_examples/index.php
-```
+Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o colectie de exemple, nu o interfata web.  
+
+1. Gaseste urmatoarea instructiune in fisier si inlocuieste USERNAME (nume de utilizator) si PASSWORD (parola) cu cele pe care le detii       
+    ```
+    Auth::setUserDetails('USERNAME', 'PASSWORD');
+    ```
+2. Deschide urmatorul link in browser si viziteaza pagina fisierului modificat la punctul 1 (inlocuieste asteriscurile cu adresa serverului)
+    ```
+    http://****/marketplace_examples/index.php
+    ```

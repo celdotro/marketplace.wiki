@@ -78,6 +78,12 @@ More information about the project and its file structure: [https://github.com/c
 ### Method 2. Use a server  
 The file index.php lists an automatically generated contents of the project's main folders and files.  
 The response is not optimised for browser, because this is a collection of examples, not a web interface.
-```
-http://****/marketplace_examples/index.php
-```   
+
+1. Find the following instruction in the file and Replace the USERNAME and PASSWORD with your own    
+    ```
+    Auth::setUserDetails('USERNAME', 'PASSWORD');
+    ```
+2. Open the following link in the browser and choose the page that corresponds to the file modified in the 1st step (change the asterisks with the server's address)
+    ```
+    http://****/marketplace_examples/index.php
+    ```
