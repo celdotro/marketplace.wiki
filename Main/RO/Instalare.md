@@ -53,7 +53,7 @@ Auth::setUserDetails('USERNAME', 'PASSWORD');
 
 # marketplace_examples
 Exemple pentru folosirea API Wrapper-ului pentru CEL.ro Marketplace.  
-Se recomanda folosirea impreuna cu pagina de WIKI.  
+Se recomanda folosirea acestui proiect impreuna cu pagina de WIKI. Proiectul poate fi accesat la urmatoarea adresa: [https://github.com/celdotro/marketplace_examples](https://github.com/celdotro/marketplace_examples)    
 Mai multe informatii despre proiect si structura fisierelor: [https://github.com/celdotro/marketplace_examples#ro](https://github.com/celdotro/marketplace_examples#ro)
 
 ## Instalare

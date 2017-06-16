@@ -53,7 +53,7 @@ Auth::setUserDetails('USERNAME', 'PASSWORD');
 
 # marketplace_examples
 Examples for the CEL.ro Marketplace API wrapper.  
-It is recommended to use this alongside the WIKI.  
+It is recommended to use this project alongside the WIKI. The project can be found at this address: [https://github.com/celdotro/marketplace_examples](https://github.com/celdotro/marketplace_examples)     
 More information about the project and its file structure: [https://github.com/celdotro/marketplace_examples#en](https://github.com/celdotro/marketplace_examples#en)
 
 ## Installation
