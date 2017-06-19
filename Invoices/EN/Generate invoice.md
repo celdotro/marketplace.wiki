@@ -1,5 +1,6 @@
 # About
 * Generates a new invoice
+* If there are out of stock products, the invoice cannot be generated
 
 # Class
 celmarket\Invoices\InvoicesGenerate

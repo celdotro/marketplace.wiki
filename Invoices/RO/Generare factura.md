@@ -1,5 +1,6 @@
 # Despre
 * Permite generarea unei facturi
+* Daca exista produse fara stoc, factura nu va putea fi generata
 
 # Clasa
 celmarket\Invoices\InvoicesGenerate

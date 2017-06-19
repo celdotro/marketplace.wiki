@@ -1,7 +1,7 @@
 # Despre
 Facturile sunt emise pe baza unei comenzi.  
 
-In momentul in care a fost emisa o factura, datele comenzii nu pot fi modificate. Prin exceptie, statusul livrarii unui produs (status_livrare) poate fi modificat.
+In momentul in care a fost emisa o factura, datele comenzii nu pot fi modificate.
 
 ## API-ul permite urmatoarele operatiuni:
 * [Generare factura](https://github.com/celdotro/marketplace/wiki/Generare-factura)
