@@ -9,7 +9,6 @@ printInvoice
 
 # Parameters
 * order = order's id
-* skip_check = false -> checks the stock and only prints an invoice if all products are available, true -> prints an invoice directly without checking the products' stock
 
 # Response
 A PDF document encoded in base64
