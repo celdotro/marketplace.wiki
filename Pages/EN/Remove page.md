@@ -11,7 +11,8 @@ deletePage
 * id = page id
 
 # Response
-In case of success, the following text will be returned: "Pagina a fost stearsa";
+An object with the following attributes
+* message = in case of success, the following text will be returned: "Pagina a fost stearsa";
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Pages/3.deletePages.php](https://github.com/celdotro/marketplace_examples/blob/master/Pages/3.deletePages.php)

@@ -15,7 +15,8 @@ savePage
   * pg_n = page number
 
 # Response
-In case of success, the following text will be returned: "Pagina salvata";
+An object with the following attributes
+message = in case of success, the following text will be returned: "Pagina salvata";
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Pages/2.savePages.php](https://github.com/celdotro/marketplace_examples/blob/master/Pages/2.savePages.php)
