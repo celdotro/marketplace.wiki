@@ -26,7 +26,8 @@ updateProductsFromOrder
       * 5 = pregatit de livrare
 
 # Raspuns
-Mesajul: "S-a actualizat 1 produs" pentru 1 produs actualizat sau "S-au actualizat X produse", unde X reprezinta numarul de produse actualizate
+Un obiect cu urmatoarele atribute
+* numUpdated = numarul produselor actualizate
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/4.updateProductsFromOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/4.updateProductsFromOrder.php)
