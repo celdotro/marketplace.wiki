@@ -41,12 +41,25 @@ importProducts
     * image = poza
     * cand = data de la care este disponibil
     * pret_vechi = pretul vechi
+    * status = statusul produsului (1 daca nu e setat)
   2. *import rapid* (campurile scrise cu caractere aldine sunt obligatorii) -> array
     * **products_model** = modelul produsului
     * **pretf** = pret furnizor
     * **stoc** = valoarea stocului
 
 # Raspuns
+Un obiect cu urmatoarele atribute
+  * message = "Total updated: X", unde X este numarul total al produselor actualizate
+  * failed = un obiect cu toate erorile -> obiect
+    * short = erorile importului rapid -> array
+      * msg = mesajul de eroare
+      * line = linia erorii (indexul din array-ul trimis)
+      * products_model = modelul produsului
+    * full = erorile importului complet -> array
+      * msg = mesajul de eroare
+      * line = linia erorii (indexul din array-ul trimis)
+      * products_model = modelul produsului
+    
 In caz de succes, va fi afisat mesajul "Total updated: X", unde X este numarul total al produselor actualizate
 
 # Exemplu
