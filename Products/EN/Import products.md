@@ -42,7 +42,7 @@ importProducts
     * cand = date when it becomes available
     * pret_vechi = former price
     * status = product's status (1 if it's not specified)
-  2. *fast import* (fields written in bold characters are mandatory) -> array
+  2. *short import* (fields written in bold characters are mandatory) -> array
     * **products_model** = product's model
     * **pretf** = supplier's price
     * **stoc** = stock value
@@ -51,7 +51,7 @@ importProducts
 An object with the following attributes
   * message = "Total updated: X", where X represents the number of updated products
   * failed = an object that contains all errors -> object
-    * short = errors from fast import
+    * short = errors from short import
       * msg = error message
       * line = error line (index number from the array sent as parameter)
       * products_model = product's model
