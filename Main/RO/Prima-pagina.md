@@ -51,3 +51,4 @@ WIKI-ul este structurat pe 2 nivele:
   * [Adaugare bonus](https://github.com/celdotro/marketplace/wiki/Adauga-bonus)
   * [Listare bonus](https://github.com/celdotro/marketplace/wiki/Listeaza-bonus)
   * [Stergere bonus](https://github.com/celdotro/marketplace/wiki/Stergere-bonus)
+  * [Actualizare date](https://github.com/celdotro/marketplace/wiki/Actualizeaza-date-produs)

@@ -50,3 +50,4 @@ The WIKI has a 2 level structure:
   * [Add bonus](https://github.com/celdotro/marketplace/wiki/Add-bonus)
   * [Get bonus](https://github.com/celdotro/marketplace/wiki/List-bonus)
   * [Delete bonus](https://github.com/celdotro/marketplace/wiki/Delete-bonus)
+  * [Update data](https://github.com/celdotro/marketplace/wiki/Update-product-data)
