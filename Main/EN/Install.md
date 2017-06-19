@@ -75,6 +75,10 @@ More information about the project and its file structure: [https://github.com/c
     ```
     php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
     ```
+The file index.php lists an automatically generated contents of the project's main folders and files.
+```
+php index.php
+```
 ### Method 2. Use a server  
 The file index.php lists an automatically generated contents of the project's main folders and files.  
 The response is not optimised for browser, because this is a collection of examples, not a web interface.

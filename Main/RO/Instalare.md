@@ -75,6 +75,10 @@ Mai multe informatii despre proiect si structura fisierelor: [https://github.com
     ```
     php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
     ```
+Fisierul index.php contine un cuprins generat automat al directoarelor si fisierelor principale din proiect. Pentru accesare, rulati:
+```
+php index.php
+```
 ### Metoda 2. Foloseste un server
 Fisierul index.php contine un cuprins generat automat al directoarelor si fisierelor principale din proiect.  
 Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o colectie de exemple, nu o interfata web.  
