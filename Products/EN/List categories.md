@@ -18,5 +18,7 @@ An object with the following attributes
     * (object name) = category id
     * (object value) = category name
 
+*First category will have the name 'parent' by default*
+
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/1.getCategories.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/1.getCategories.php)

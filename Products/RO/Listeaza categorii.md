@@ -18,5 +18,7 @@ Un obiect cu urmatoarele atribute
     * (nume obiect) = id categorie
     * (valoare obiect) = denumire categorie
 
+*Prima categorie va avea implicit numele "parent"*
+
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/1.getCategories.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/1.getCategories.php)
