@@ -39,7 +39,6 @@ An object with the following attributes
   * moreavailable = 1 -> there are more products that haven't been returned, 0 -> there are no more products to be returned
   * data = products' data -> array
     * (array element) = product's data -> object
-      * products_id = product's id
       * id_furnizor = supplier's / affiliate's id (the API user) 
       * pretf = supplier's price
       * moneda = currency's name
@@ -51,7 +50,8 @@ An object with the following attributes
       * adaos = added value
       * products_model = product's model
       * principal = 1 -> is principal, 0 -> is not principal
-      * bonus = bonus value
+      * bonus = bonus products -> array
+        * (array element) = bonus product's model
       * stoc = stock value
       * cand = add date
       * pret_vechi = former price

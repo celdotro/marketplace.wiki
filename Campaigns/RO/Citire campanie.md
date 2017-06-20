@@ -39,7 +39,6 @@ Un obiect cu urmatoarele atribute
   * moreavailable = 1 -> mai sunt produse nelistate, 0 -> nu mai sunt produse nelistate
   * data = datele produselor -> array
     * (element din array) = datele produsului -> obiect
-      * products_id = id-ul produsului
       * id_furnizor = id-ul furnizorului / afiliatului (al celui care foloseste API-ul)
       * pretf = pret furnizor
       * moneda = denumirea monedei
@@ -51,7 +50,8 @@ Un obiect cu urmatoarele atribute
       * adaos = adaos comercial
       * products_model = modelul produslui
       * principal = 1 -> este principal, 0 -> nu este principal
-      * bonus = valoarea bonusului
+      * bonus = produsele bonus -> array
+        * (element din array) = modelul unui produs oferit ca bonus
       * stoc = valoarea stocului
       * cand = data adaugarii
       * pret_vechi = pretul vechi
