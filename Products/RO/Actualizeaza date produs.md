@@ -1,7 +1,7 @@
 # Despre
 * Actualizeaza datele unui produs
 * Nu se pot actualiza pretf si pretlei in acelasi timp
-* In baza de date trebuie sa apara tuplul (pretspecial, start, end), asa ca daca un camp exista, restul, care nu sunt stocate inca in baza de date, sunt obligatorii
+* (pretspecial, start, end) formeaza un tuplu, asadar, daca un camp exista, restul, care nu sunt stocate inca in baza de date, sunt obligatorii
 
 # Clasa
 celmarket\Products\ProductsUpdate

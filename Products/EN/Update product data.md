@@ -1,7 +1,7 @@
 # About
 * Updates a product's data
 * Can't update pretf and pretlei in the same time
-* The database must contain the tuple (pretspecial, start, end), therefore if a field is specified, the rest, that aren't yet stored in the database, are mandatory
+* (pretspecial, start, end) form a tuple, therefore if a field is specified, the rest, that aren't yet stored in the database, are mandatory
 
 # Class
 celmarket\Products\ProductsUpdate
