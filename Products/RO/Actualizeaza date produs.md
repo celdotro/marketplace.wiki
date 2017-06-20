@@ -40,3 +40,4 @@ Un obiect cu urmatoarele atribute
   * (element din array) = modelul produsului
 
 # Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/7.UpdateData.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/7.UpdateData.php)

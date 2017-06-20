@@ -39,3 +39,4 @@ An object with the following attributes
   * (array element) = product's model
 
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/7.UpdateData.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/7.UpdateData.php)
