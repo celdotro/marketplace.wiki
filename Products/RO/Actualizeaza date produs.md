@@ -14,7 +14,7 @@ saveProducts
   
 * array cu produsele sub forma unui sub-array -> array
   * (element din array) = produs -> array
-    * *model* = modelul produslui
+    * **model** = modelul produslui
     * pretf = pretul de furnizor (numai daca nu este specificat pretul in lei)
     * pretlei = pretul in lei (numai daca nu este specificat pretf)
     * moneda = numele monedei
