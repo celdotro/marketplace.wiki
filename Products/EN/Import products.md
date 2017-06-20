@@ -36,7 +36,8 @@ importProducts
     * import_code = import code
     * products_quantity = product's quantity
     * adaos = added value
-    * bonus = bonus value
+    * bonus = bonus products -> array
+      * (array element) = bonus product's model
     * recomandate = value of recommended field
     * image = picture
     * cand = date when it becomes available

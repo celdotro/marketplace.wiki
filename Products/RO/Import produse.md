@@ -36,7 +36,8 @@ importProducts
     * import_code = codul de import
     * products_quantity = cantitatea produsului
     * adaos = adaos comercial
-    * bonus = valoarea bonusului
+    * bonus = produsele bonus -> array
+      * (element din array) = modelul unui produs folosit ca bonus
     * recomandate = valoare recomandate
     * image = poza
     * cand = data de la care este disponibil
