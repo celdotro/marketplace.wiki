@@ -51,7 +51,9 @@ Un obiect cu urmatoarele atribute
       * products_model = modelul produslui
       * principal = 1 -> este principal, 0 -> nu este principal
       * bonus = produsele bonus -> array
-        * (element din array) = modelul unui produs oferit ca bonus
+        * (element din array) = modelul unui produs oferit ca bonus -> obiect
+          * products_name = numele produsului
+          * products_model = modelul produsului
       * stoc = valoarea stocului
       * cand = data adaugarii
       * pret_vechi = pretul vechi

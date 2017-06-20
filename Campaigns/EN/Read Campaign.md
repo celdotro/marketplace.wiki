@@ -51,7 +51,9 @@ An object with the following attributes
       * products_model = product's model
       * principal = 1 -> is principal, 0 -> is not principal
       * bonus = bonus products -> array
-        * (array element) = bonus product's model
+        * (array element) = bonus product -> object
+          * products_name = product's name
+          * products_model = product's model
       * stoc = stock value
       * cand = add date
       * pret_vechi = former price
