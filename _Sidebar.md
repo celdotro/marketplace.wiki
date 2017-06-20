@@ -35,4 +35,4 @@
   * Adaugare bonus [[RO](https://github.com/celdotro/marketplace/wiki/Adauga-bonus)] | Add bonus [[EN](https://github.com/celdotro/marketplace/wiki/Add-bonus)]
   * Listare bonus [[RO](https://github.com/celdotro/marketplace/wiki/Listeaza-bonus)] | Get bonus [[EN](https://github.com/celdotro/marketplace/wiki/List-bonus)]
   * Stergere bonus [[RO](https://github.com/celdotro/marketplace/wiki/Stergere-bonus)] | Delete bonus [[EN](https://github.com/celdotro/marketplace/wiki/Delete-bonus)]
-  * Actualizare date [[RO]](https://github.com/celdotro/marketplace/wiki/Actualizeaza-date-produs) | Update data [[EN](https://github.com/celdotro/marketplace/wiki/Update-product-data)]
+  * Actualizare date [[RO](https://github.com/celdotro/marketplace/wiki/Actualizeaza-date-produs)] | Update data [[EN](https://github.com/celdotro/marketplace/wiki/Update-product-data)]
