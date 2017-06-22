@@ -27,7 +27,7 @@
 * Pagini [[RO](https://github.com/celdotro/marketplace/wiki/Pagini-(ro))] | Pages [[EN](https://github.com/celdotro/marketplace/wiki/Pages-(en))]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/Listare-Pagini)] | List [[EN](https://github.com/celdotro/marketplace/wiki/List-pages)]
   * Salvare [[RO](https://github.com/celdotro/marketplace/wiki/Salvare-pagina)] | Save [[EN](https://github.com/celdotro/marketplace/wiki/Save-pages)]
-  * Stergere [[RO](https://github.com/celdotro/marketplace/wiki/Stergere-pagini) | Remove [[EN](https://github.com/celdotro/marketplace/wiki/Remove-page)]
+  * Stergere [[RO](https://github.com/celdotro/marketplace/wiki/Stergere-pagini)] | Remove [[EN](https://github.com/celdotro/marketplace/wiki/Remove-page)]
 * Produse [[RO](https://github.com/celdotro/marketplace/wiki/Produse-(ro))] | Products [[EN](https://github.com/celdotro/marketplace/wiki/Products-(en))]
   * Listare categorii [[RO](https://github.com/celdotro/marketplace/wiki/Listeaza-categorii)] | List categories [[EN](https://github.com/celdotro/marketplace/wiki/List-categories)]
   * Listare produse [[RO](https://github.com/celdotro/marketplace/wiki/Listeaza-produse)] | List products [[EN](https://github.com/celdotro/marketplace/wiki/List-products)]
