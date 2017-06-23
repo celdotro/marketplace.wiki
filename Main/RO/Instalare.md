@@ -15,7 +15,7 @@ Instalarea se poate face in 2 moduri: folosind pachetul de pe packagist si manua
 ### Metoda 1. Packagist (recomandata)
 #### Metoda 1.1.
 1. Creati un fisier denumit **composer.json** cu urmatorul continut
-    ```
+    ```json
     {  
         "require": {  
             "celdotro/marketplace": "*"
@@ -25,28 +25,28 @@ Instalarea se poate face in 2 moduri: folosind pachetul de pe packagist si manua
     }
     ```
 2. Rulati urmatoarea comanda
-    ```
+    ```shell
     composer install
     ```
 #### Metoda 1.2.
 Rulati urmatoarea comanda
-```
+```shell
 composer require celdotro/marketplace
 ```
 
 ### Metoda 2. Git clone
 1. Rulati urmatoarea comanda
-    ```
+    ```shell
     git clone https://github.com/celdotro/marketplace.git
     ```
 2. In folderul nou creat, rulati urmatoarea comanda
-    ```
+    ```shell
     composer install
     ```
 
 ## Configurare
 Pentru a folosi oricare dintre metodele API wrapper-ului, va trebui sa va autentificati in script-ul PHP folosind
-```
+```php
 use celmarket\Auth;
 Auth::setUserDetails('USERNAME', 'PASSWORD');
 ```
@@ -58,25 +58,25 @@ Mai multe informatii despre proiect si structura fisierelor: [https://github.com
 
 ## Instalare
 1. Cloneaza repository-ul git
-    ```
+    ```shell
     git clone https://github.com/celdotro/marketplace_examples.git
     ```
 2. In folderul nou creat, ruleaza urmatoarea comanda
-    ```
+    ```shell
     composer install
     ```
 ## Folosire
 ### Metoda 1. Ruleaza fiecare fisier manual (recomandata)
 1. Gaseste urmatoarea instructiune in fisier si inlocuieste USERNAME (nume de utilizator) si PASSWORD (parola) cu cele pe care le detii       
-    ```
+    ```php
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
 2. Ruleaza fisierul folosind interpretorul de PHP  
-    ```
+    ```shell
     php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
     ```
 Fisierul index.php contine un cuprins generat automat al directoarelor si fisierelor principale din proiect. Pentru accesare, rulati:
-```
+```shell
 php index.php
 ```
 ### Metoda 2. Foloseste un server
@@ -84,10 +84,10 @@ Fisierul index.php contine un cuprins generat automat al directoarelor si fisier
 Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o colectie de exemple, nu o interfata web.  
 
 1. Gaseste urmatoarea instructiune in fisier si inlocuieste USERNAME (nume de utilizator) si PASSWORD (parola) cu cele pe care le detii       
-    ```
+    ```php
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
 2. Deschide urmatorul link in browser si viziteaza pagina fisierului modificat la punctul 1 (inlocuieste asteriscurile cu adresa serverului)
-    ```
+    ```shell
     http://****/marketplace_examples/index.php
     ```
