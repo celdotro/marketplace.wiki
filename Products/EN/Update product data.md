@@ -11,7 +11,7 @@ saveProducts
 
 # Parameters
 *Fields written in bold are mandatory*  
-* array with products as sub-array -> array
+* products = array with products as sub-array -> array
   * (array element) = product -> array
     * **model** = product's model
     * pretf = supplier's price (only if pretlei wasn't supplied)

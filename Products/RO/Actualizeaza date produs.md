@@ -12,7 +12,7 @@ saveProducts
 # Parametri
 *Campurile scrise cu caractere aldine sunt obligatorii*  
   
-* array cu produsele sub forma unui sub-array -> array
+* products = array cu produsele sub forma unui sub-array -> array
   * (element din array) = produs -> array
     * **model** = modelul produslui
     * pretf = pretul de furnizor (numai daca nu este specificat pretul in lei)
