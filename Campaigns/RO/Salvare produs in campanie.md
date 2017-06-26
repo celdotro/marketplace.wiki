@@ -11,8 +11,6 @@ saveProduct
 * numecampanie = numele campaniei
 * model = modelul produslui
 * promo = pretul promotional
-* start = data de inceput
-* end = data de sfarsit
 
 # Raspuns
 Un obiect cu urmatoarele atribute
