@@ -11,6 +11,8 @@ saveProduct
 * numecampanie = campaign's name
 * model = product's model
 * promo = promotional price
+* start = starting date
+* end = end date
 
 # Response
 An object with the following attributes
