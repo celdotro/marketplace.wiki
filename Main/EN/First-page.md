@@ -1,3 +1,13 @@
+# CEL.ro: Marketplace
+[![Latest Stable Version](https://poser.pugx.org/celdotro/marketplace/v/stable?format=flat-square)](https://packagist.org/packages/celdotro/marketplace)
+[![Total Downloads](https://poser.pugx.org/celdotro/marketplace/downloads?format=flat-square)](https://packagist.org/packages/celdotro/marketplace)
+[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](https://raw.githubusercontent.com/celdotro/marketplace/master/LICENSE)
+[![Latest Unstable Version](https://poser.pugx.org/celdotro/marketplace/v/unstable?format=flat-square)](https://packagist.org/packages/celdotro/marketplace#dev-master)
+
+[![GitHub issues](https://img.shields.io/github/issues/celdotro/marketplace.svg?style=flat-square)](https://github.com/celdotro/marketplace/issues)
+[![GitHub stars](https://img.shields.io/github/stars/celdotro/marketplace.svg?style=flat-square)](https://github.com/celdotro/marketplace/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/celdotro/marketplace.svg?style=flat-square)](https://github.com/celdotro/marketplace/network)
+
 # About
 This WIKI provides clarifications for programmers that wish to implement CEL.ro's API Wrapper in order to connect their own applications to CEL Marketplace.  
 This WIKI contains general instructions about the wrapper's usage. In order to see examples implemented in PHP, please visit: [https://github.com/celdotro/marketplace_examples](https://github.com/celdotro/marketplace_examples)
