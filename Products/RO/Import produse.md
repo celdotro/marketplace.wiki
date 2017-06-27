@@ -47,6 +47,10 @@ importProducts
     * **products_model** = modelul produsului
     * **pretf** = pret furnizor
     * **stoc** = valoarea stocului
+    * hasTVA = daca parametrul 'pretf' are sau nu TVA-ul inclus 
+        * nu exista = __NU ARE__ inclus ~~TVA~~
+        * 0 = __NU ARE__ inclus ~~TVA~~
+        * 1 = __ARE__ inclus TVA
 
 # Raspuns
 Un obiect cu urmatoarele atribute

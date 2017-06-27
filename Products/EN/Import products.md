@@ -47,6 +47,10 @@ importProducts
     * **products_model** = product's model
     * **pretf** = supplier's price
     * **stoc** = stock value
+    * hasTVA = whether the field 'pretf' has the VAT included
+        * doesn't exist = __does not__ have ~~VAT~~ included
+        * 0 = __does not__ have the ~~VAT~~ included 
+        * 1 = __has__ the VAT included
 
 # Response
 An object with the following attributes
