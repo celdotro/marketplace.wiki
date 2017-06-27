@@ -4,7 +4,7 @@
   * The **detailed list** is used for products that haven't been added or for major changes in existing products (other changes than those allowed by the short list's parameters)
   * The **short list** is used for small changes in already approved products
 * If a product model is found in the unapproved or disapproved link, everything about it will be replaced
-* The parameter 'hasTVA' can be specified at a general level or at line level and represents the property of the field 'pretf' to include VAT. Even so, try not to mix both, because the price is considered to include VAT if one of them has the value of 1.
+* The parameter 'hasTVA' can be specified at a general level or at line level and represents the property of the field 'pretf' to include VAT. Try not to mix both, because the price is considered to include VAT if one of them has the value of 1.
 In order to better understand this parameter, please check:
   * the [parameters](https://github.com/celdotro/marketplace/wiki/Import-products#parameters) section
   * the line of code below in which it is evaluated whether the parameter 'pretf' includes VAT
