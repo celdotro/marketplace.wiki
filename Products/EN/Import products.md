@@ -4,6 +4,13 @@
   * The **detailed list** is used for products that haven't been added or for major changes in existing products (other changes than those allowed by the short list's parameters)
   * The **short list** is used for small changes in already approved products
 * If a product model is found in the unapproved or disapproved link, everything about it will be replaced
+* The parameter 'hasTVA' can be specified at a general level or at line level and represents the property of the field 'pretf' to include VAT. Even so, try not to mix both, because the price is considered to include VAT if one of them has the value of 1.
+In order to better understand this parameter, please check:
+  * the [parameters](https://github.com/celdotro/marketplace/wiki/Import-products#parameters) section
+  * the line of code below in which it is evaluated whether the parameter 'pretf' includes VAT
+     ```php
+     if ((!is_null($product['hasTVA']) && $product['hasTVA']) || (!is_null($params['hasTVA']) && $params['hasTVA']))
+     ```
 
 # Class
 celmarket\Products\ProductsInsert
@@ -14,43 +21,51 @@ importProducts
 # Parameters
 * (products) = list of imported products => there are 2 types -> array
   1. *full import* (fields written in bold characters are mandatory) -> array
-    * **products_name** = product's name
-    * **products_model** = product's model
-    * **moneda** = price's currency name
-      * USD = USA Dollar
-      * EUR = Euro
-      * RON = Romanian Leu
-      * lei = Romanian Leu
-    * **products_description** = product's description
-    * **garantie** = duration of warranty in months
-    * **categories_id** = category's DI
-    * **stoc** = stock value
-    * **pretf** = supplier's price
-    * products_url = product's url
-    * products_image = product's image
-    * charact = product's characteristics -> array
-      * (array element) = characteristic -> array
-        * (characteristic's ID) => characteristic's name
-    * products_weight = product's weight
-    * products_status = product's status
-    * import_code = import code
-    * products_quantity = product's quantity
-    * adaos = added value
-    * bonus = bonus products -> array
-      * (array element) = bonus product's model
-    * recomandate = value of recommended field
-    * image = picture
-    * cand = date when it becomes available
-    * pret_vechi = former price
-    * status = product's status (1 if it's not specified)
+     * **products_name** = product's name
+     * **products_model** = product's model
+     * **moneda** = price's currency name
+       * USD = USA Dollar
+       * EUR = Euro
+       * RON = Romanian Leu
+       * lei = Romanian Leu
+     * **products_description** = product's description
+     * **garantie** = duration of warranty in months
+     * **categories_id** = category's DI
+     * **stoc** = stock value
+     * **pretf** = supplier's price
+     * products_url = product's url
+     * products_image = product's image
+     * charact = product's characteristics -> array
+       * (array element) = characteristic -> array
+         * (characteristic's ID) => characteristic's name
+     * products_weight = product's weight
+     * products_status = product's status
+     * import_code = import code
+     * products_quantity = product's quantity
+     * adaos = added value
+     * bonus = bonus products -> array
+       * (array element) = bonus product's model
+     * recomandate = value of recommended field
+     * image = picture
+     * cand = date when it becomes available
+     * pret_vechi = former price
+     * status = product's status (1 if it's not specified)
+     * hasTVA = whether the field 'pretf' has the VAT included
+       * doesn't exist = __does not__ have ~~VAT~~ included
+       * 0 = __does not__ have the ~~VAT~~ included 
+       * 1 = __has__ the VAT included
   2. *short import* (fields written in bold characters are mandatory) -> array
-    * **products_model** = product's model
-    * **pretf** = supplier's price
-    * **stoc** = stock value
-    * hasTVA = whether the field 'pretf' has the VAT included
-        * doesn't exist = __does not__ have ~~VAT~~ included
-        * 0 = __does not__ have the ~~VAT~~ included 
-        * 1 = __has__ the VAT included
+     * **products_model** = product's model
+     * **pretf** = supplier's price
+     * **stoc** = stock value
+     * hasTVA = whether the field 'pretf' has the VAT included
+         * doesn't exist = __does not__ have ~~VAT~~ included
+         * 0 = __does not__ have the ~~VAT~~ included 
+         * 1 = __has__ the VAT included
+  3. *hasTVA* - this is an **optional** field that specifies at a general level whether the parameter 'pretf' includes the VAT (don't mix it with the line level parameter, try to stick to one of them because the field 'pretf' is considered to include VAT if one of these parameters has the value of 1 and this can lead to erroneous data import)
+     * doesn't exist = __does not__ have ~~VAT~~ included
+     * 0 = __does not__ have the ~~VAT~~ included 
+     * 1 = __has__ the VAT included
 
 # Response
 An object with the following attributes

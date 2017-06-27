@@ -4,6 +4,13 @@
   * **Forma detaliata** este folosita pentru produsele care nu au fost adaugate inca sau pentru care se fac schimbari majore (altele decat cele permise de parametrii formei scurte)
   * **Forma scurta** este pentru produsele deja aprobate
 * Daca modelul unui produs este gasit in lista de produse in curs de aprobare sau neaprobate, toate datele sale vor fi inlocuite
+* Parametrul 'hasTVA' poate fi specificat la nivel general sau la nivelul fiecarei linii si reprezinta proprietatea campului 'pretf' de a include TVA. Cu toate acestea, incercati sa folositi fie la nivel general, fie la nivelul fiecarei linii fara sa le amestecati, deoarece pretul este considerat ca incluzand TVA-ul daca unul dintre ei are valoarea 1.
+Pentru a intelege mai bine logica acestui parametru, aveti la dispozitie:
+  * sectiunea dedicata [parametrilor](https://github.com/celdotro/marketplace/wiki/Import-produse#parametri) 
+  * linia de cod de mai jos in care se evalueaza daca parametrul 'pretf' contine sau nu TVA 
+     ```php
+     if ((!is_null($product['hasTVA']) && $product['hasTVA']) || (!is_null($params['hasTVA']) && $params['hasTVA']))
+     ```
 
 # Clasa
 celmarket\Products\ProductsInsert
@@ -14,43 +21,51 @@ importProducts
 # Parametri
 * (products) = lista produselor importate => pot fi 2 tipuri -> array
   1. *import complet* (campurile scrise cu caractere aldine sunt obligatorii) -> array
-    * **products_name** = numele produsului
-    * **products_model** = modelul produsului
-    * **moneda** = denumirea monedei in care este exprimat pretul
-      * USD = Dolar SUA
-      * EUR = Euro
-      * RON = Leu romanesc
-      * lei = Leu romanesc
-    * **products_description** = descrierea produsului
-    * **garantie** = durata garantiei in luni
-    * **categories_id** = id-ul categoriei
-    * **stoc** = valoarea stocului
-    * **pretf** = pret furnizor
-    * products_url = adresa url a produslui
-    * products_image = imaginea produsului
-    * charact = caracteristici -> array
-      * (element din array) = caracteristica -> array
-        * (id caracteristica) => denumire caracteristica
-    * products_weight = greutatea produsului
-    * products_status = statusul produsului
-    * import_code = codul de import
-    * products_quantity = cantitatea produsului
-    * adaos = adaos comercial
-    * bonus = produsele bonus -> array
-      * (element din array) = modelul unui produs folosit ca bonus
-    * recomandate = valoare recomandate
-    * image = poza
-    * cand = data de la care este disponibil
-    * pret_vechi = pretul vechi
-    * status = statusul produsului (1 daca nu e setat)
+     * **products_name** = numele produsului
+     * **products_model** = modelul produsului
+     * **moneda** = denumirea monedei in care este exprimat pretul
+       * USD = Dolar SUA
+       * EUR = Euro
+       * RON = Leu romanesc
+       * lei = Leu romanesc
+     * **products_description** = descrierea produsului
+     * **garantie** = durata garantiei in luni
+     * **categories_id** = id-ul categoriei
+     * **stoc** = valoarea stocului
+     * **pretf** = pret furnizor
+     * products_url = adresa url a produslui
+     * products_image = imaginea produsului
+     * charact = caracteristici -> array
+       * (element din array) = caracteristica -> array
+         * (id caracteristica) => denumire caracteristica
+     * products_weight = greutatea produsului
+     * products_status = statusul produsului
+     * import_code = codul de import
+     * products_quantity = cantitatea produsului
+     * adaos = adaos comercial
+     * bonus = produsele bonus -> array
+       * (element din array) = modelul unui produs folosit ca bonus
+     * recomandate = valoare recomandate
+     * image = poza
+     * cand = data de la care este disponibil
+     * pret_vechi = pretul vechi
+     * status = statusul produsului (1 daca nu e setat)
+     * hasTVA = daca parametrul 'pretf' are sau nu TVA-ul inclus 
+         * nu exista = __nu are__ inclus ~~TVA~~
+         * 0 = __nu are__ inclus ~~TVA~~
+         * 1 = __are__ inclus TVA
   2. *import rapid* (campurile scrise cu caractere aldine sunt obligatorii) -> array
-    * **products_model** = modelul produsului
-    * **pretf** = pret furnizor
-    * **stoc** = valoarea stocului
-    * hasTVA = daca parametrul 'pretf' are sau nu TVA-ul inclus 
-        * nu exista = __nu are__ inclus ~~TVA~~
-        * 0 = __nu are__ inclus ~~TVA~~
-        * 1 = __are__ inclus TVA
+     * **products_model** = modelul produsului
+     * **pretf** = pret furnizor
+     * **stoc** = valoarea stocului
+     * hasTVA = daca parametrul 'pretf' are sau nu TVA-ul inclus 
+         * nu exista = __nu are__ inclus ~~TVA~~
+         * 0 = __nu are__ inclus ~~TVA~~
+         * 1 = __are__ inclus TVA
+  3. *hasTVA* = camp **optional** care specifica la nivel general proprietatea de a avea TVA (folositi fie la nivelul fiecarei linii, fie la nivelul produslui, deoarece daca le amestecati, se va considera ca 'pretf' are TVA inclus daca unul dintre acesti parametri are valoarea 1, lucru care poate duce la introducerea de date eronate)
+     * nu exista = __nu are__ inclus ~~TVA~~
+     * 0 = __nu are__ inclus ~~TVA~~
+     * 1 = __are__ inclus TVA
 
 # Raspuns
 Un obiect cu urmatoarele atribute
