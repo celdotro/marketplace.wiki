@@ -47,7 +47,7 @@ Un obiect cu urmatoarele atribute
     * garantie = durata garantiei in luni pentru persoanele fizice
     * garantie_pj = durata garantiei in luni pentru persoanele juridice
     * url = url-ul
-    * pretspecial = pret special pentru produs
+    * pret_promo = pret promotional pentru produs
     * products_description = descrierea produsului
       * descrierrea este encodata in base64
 * count = numarul total de produse care indeplinesc conditiile din filtru

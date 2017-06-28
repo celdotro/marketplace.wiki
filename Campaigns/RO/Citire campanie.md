@@ -64,7 +64,7 @@ Un obiect cu urmatoarele atribute
       * procesare_in = procesare
       * comType = tip
       * status = status-ul
-      * pretspecial = pret special pentru produs
+      * pret_promo = pret promotional pentru produs
       * products_name = numele produsului
       * products_status = statusul produsului
       * manufacturers_name = numele producatorului
@@ -98,7 +98,7 @@ Un obiect cu urmatoarele atribute
       * procesare_in = procesare
       * comType = tip
       * status = status-ul
-      * pretspecial = pret special pentru produs
+      * pret_promo = pret promotional pentru produs
       * products_name = numele produsului
       * products_status = statusul produsului
       * manufacturers_name = numele producatorului

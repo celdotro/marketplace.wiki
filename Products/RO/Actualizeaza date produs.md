@@ -1,7 +1,7 @@
 # Despre
 * Actualizeaza datele unui produs
 * Nu se pot actualiza pretf si pretlei in acelasi timp
-* (pretspecial, start, end) formeaza un tuplu, asadar, daca un camp exista, restul, care nu sunt stocate inca in baza de date, sunt obligatorii
+* (pret_promo, start, end) formeaza un tuplu, asadar, daca un camp exista, restul, care nu sunt stocate inca in baza de date, sunt obligatorii
 
 # Clasa
 celmarket\Products\ProductsUpdate
@@ -24,7 +24,7 @@ saveProducts
       * lei = Leu romanesc
     * status = statusul produsului
     * pret_vechi = pretul vechi
-    * pretspecial = pretul special (trebuie sa fie mai mare ca 0)
+    * pret_promo = pretul promotional (trebuie sa fie mai mare ca 0)
     * start = data de inceput a pretului special (mai mica decat end)
     * end = data de sfarsit a pretului special (mai mare ca start)
 

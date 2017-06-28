@@ -64,7 +64,7 @@ An object with the following attributes
       * procesare_in = processing
       * comType = type
       * status = status
-      * pretspecial = product's special price
+      * pret_promo = product's promotional price
       * products_name = product's name
       * products_status = product's status
       * manufacturers_name = manufacturer's name
@@ -98,7 +98,7 @@ An object with the following attributes
       * procesare_in = processing
       * comType = type
       * status = status
-      * pretspecial = product's special price
+      * pret_promo = product's promotional price
       * products_name = product's name
       * products_status = product's status
       * manufacturers_name = manufacturer's name

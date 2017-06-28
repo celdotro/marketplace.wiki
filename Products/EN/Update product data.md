@@ -1,7 +1,7 @@
 # About
 * Updates a product's data
 * Can't update pretf and pretlei in the same time
-* (pretspecial, start, end) form a tuple, therefore if a field is specified, the rest, that aren't yet stored in the database, are mandatory
+* (pret_promo, start, end) form a tuple, therefore if a field is specified, the rest, that aren't yet stored in the database, are mandatory
 
 # Class
 celmarket\Products\ProductsUpdate
@@ -23,7 +23,7 @@ saveProducts
       * lei = Romanian Leu
     * status = product's status
     * pret_vechi = old price
-    * pretspecial = special price (must be greater than 0)
+    * pret_promo = promotional price (must be greater than 0)
     * start = start date for special price (must be smaller than end)
     * end = end date for special price (must be greater than start)
 

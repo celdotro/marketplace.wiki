@@ -45,7 +45,7 @@ An object with the following attributes
   * garantie = duration of warranty in months for persons
   * garantie_pj = duration of warranty in months for companies
   * url = url value
-  * pretspecial = product's special price
+  * pret_promo = product's promotional price
   * products_description = products' description
     * the description is encoded in base64
 * count = total number of products whose names fit the filter'so pattern
