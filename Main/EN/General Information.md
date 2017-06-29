@@ -14,8 +14,8 @@ A singleton for authentication with built-in token generation and regeneration m
 > Link: [https://github.com/celdotro/marketplace/blob/master/src/Auth.php](https://github.com/celdotro/marketplace/blob/master/src/Auth.php)
 
 ## Dispatcher
-This is the main part of the API wrapper.  
-* TIMEOUT constant = connection timeout
+This is the main part of the API wrapper.
+* getGuzzleClient = enforces the use of a single connection
 * whitelistMethod = check if method is correct, otherwise don't contact the API unnecessarily
 * send ($method, $action, $data) = main function that does the following
   1. Validates method, action and data, then builds URL based on method and action

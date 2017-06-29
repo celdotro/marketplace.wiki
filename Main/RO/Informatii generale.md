@@ -14,8 +14,8 @@ Un singleton folosit pentru autentificare cu metode predefinite pentru generarea
 > Link: [https://github.com/celdotro/marketplace/blob/master/src/Auth.php](https://github.com/celdotro/marketplace/blob/master/src/Auth.php)
 
 ## Dispatcher
-Aceasta este partea principala a wrapper-ului.  
-* constanta TIMEOUT = timeout-ul conexiunii
+Aceasta este partea principala a wrapper-ului.
+* getGuzzleClient = impune folosirea unei singure conexiuni
 * whitelistMethod = verifica daca o metoda este corecta, altfel nu mai contacteaza API-ul in mod inutil  
 * send ($method, $action, $data) = functia principala care face urmatoarele
   1. Valideaza metoda, actiunea si datele, apoi construieste un URL bazat pe metoda si actiune
