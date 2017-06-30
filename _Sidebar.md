@@ -38,3 +38,4 @@
   * Actualizare date [[RO](https://github.com/celdotro/marketplace/wiki/Actualizeaza-date-produs)] | Update data [[EN](https://github.com/celdotro/marketplace/wiki/Update-product-data)]
 * Administrare [[RO](https://github.com/celdotro/marketplace/wiki/Administrare)] | Administrative information [[EN](https://github.com/celdotro/marketplace/wiki/Administrative-information)]
   * Date plati facturi [[RO](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)] | Invoices payment data [[EN](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)]
+  * Date plati pentru o factura [[RO](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)] | Detailed payment data for an invoice [[EN](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)]

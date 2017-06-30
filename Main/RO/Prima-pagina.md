@@ -64,3 +64,4 @@ WIKI-ul este structurat pe 2 nivele:
   * [Actualizare date](https://github.com/celdotro/marketplace/wiki/Actualizeaza-date-produs)
 * [Administrare](https://github.com/celdotro/marketplace/wiki/Administrare)
   * [Date plati facturi](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)
+  * [Date plati pentru o factura](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)
