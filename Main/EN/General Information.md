@@ -5,7 +5,7 @@ It contains 3 main scripts: Auth.php, Config.php, and Dispatcher.php. Alongside 
 # Access information and use methods
 In this section relevant information about the site, the API and the connection to the marketplace are presented. Please read this section in order to avoid misunderstandings.
 ## Marketplace access
-* In order to prevent unauthorized access and limit its consequences in case it occurs, each client has a **single connection** limit to the marketplace. It is your choice to use this connection by accessing the site or by connecting to the API. This means that the API and the site can **not** be used simultaneously.  
+* In order to prevent unauthorized access and limit its consequences in case it occurs, each client is granted a **single connection** limit to the marketplace. It is your choice to use this connection by accessing the site or by connecting to the API. This means that the API and the site can **not** be used simultaneously.  
 * In case a person uses the marketplace and another one authenticates with the same account, the first person will be **disconnected**. This is easy to notice if you're using the site.
 * By using the information presented above, in the event that a third party gains **unauthorized access** to your account, you'll have to change the password and authenticate using the new password in order to render it impossible for the party to reconnect to your account by using the same access token.  
 ## Methods to use the marketplace
