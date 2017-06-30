@@ -36,7 +36,7 @@
   * [Listare bonus](https://github.com/celdotro/marketplace/wiki/Listeaza-bonus)
   * [Stergere bonus](https://github.com/celdotro/marketplace/wiki/Stergere-bonus)
   * [Actualizare date](https://github.com/celdotro/marketplace/wiki/Actualizeaza-date-produs)
-* [Administrare](https://github.com/celdotro/marketplace/wiki/Administrare)
+* [Informatii administrative](https://github.com/celdotro/marketplace/wiki/Informatii-administrative)
   * [Date plati facturi](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)
   * [Date plati pentru o factura](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)
   
