@@ -37,4 +37,4 @@ An object with the following attributes
     * affiliate = affiliate's name
 
 # Example
-> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/1.getPayments.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/1.getPayments.php)
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/1.getInvoicesData.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/1.getInvoicesData.php)

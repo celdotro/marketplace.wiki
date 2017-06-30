@@ -38,4 +38,4 @@ Un obiect cu urmatoarele atribute
     * affiliate = denumirea afiliatului
 
 # Exemplu
-> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/1.getPayments.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/1.getPayments.php)
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/1.getInvoicesData.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/1.getInvoicesData.php)
