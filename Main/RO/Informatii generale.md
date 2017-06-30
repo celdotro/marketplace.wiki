@@ -6,7 +6,7 @@ Contine 3 script-uri principale: Auth.php, Config.php si Dispatcher.php. Pe lang
 Mai jos sunt trecute informatiile relevante despre site, API si conexiunea la marketplace. Va rugam sa cititi aceasta rubrica pentru a evita eventualele neintelegeri.
 ## Accesul la marketplace
 * Pentru a preveni accesul neautorizat si a limita consecintele acestuia in cazul in care se produce, fiecare client primeste **o singura conexiune** la marketplace. Fie ca aceasta se face prin site-ul nostru, fie ca se face prin API este alegerea dumneavoastra. Cu toate acestea **nu** pot fi folosite concomitent cele doua.  
-* In cazul in care o persoana foloseste marketplace-ul, iar o alta persoana se autentifica pe acelasi cont, prima persoana va fi **deautentificata**. Acest lucru este cel mai usor de observat daca folositi site-ul.    
+* In cazul in care o persoana foloseste marketplace-ul, iar o alta persoana se autentifica pe acelasi cont, prima persoana va fi **deautentificata**. Acest lucru este cel mai usor de observat daca utilizati site-ul.    
 * Folosind informatia de mai sus, in cazul in care un tert obtine **acces neautorizat** la contul dumneavoastra, va trebui sa schimbati parola si sa va autentificati cu noua parola pentru a face imposibila conectarea sa cu acelasi token de acces.
 ## Modalitati de folosire a marketplace-ului
 ### Site
