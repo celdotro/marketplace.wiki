@@ -3,7 +3,7 @@ CEL.ro's API Wrapper uses the namespace "celmarket".
 It contains 3 main scripts: Auth.php, Config.php, and Dispatcher.php. Alongside these, there are specific scripts for each action and method grouped in different folders.
 
 # Access information and use methods
-Below are written relevant information about the site, the API and the connection to the marketplace. Please read this section in order to avoid misunderstandings.
+In this section relevant information about the site, the API and the connection to the marketplace are presented. Please read this section in order to avoid misunderstandings.
 ## Marketplace access
 * In order to prevent unauthorized access and limit its consequences in case it occurs, each client has a **single connection** limit to the marketplace. It is your choice to use this connection by accessing the site or by connecting to the API. This means that the API and the site can **not** be used simultaneously.  
 * In case a person uses the marketplace and another one authenticates with the same account, the first person will be **disconnected**. This is easy to notice if you're using the site.
