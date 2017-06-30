@@ -36,6 +36,8 @@
   * [Listare bonus](https://github.com/celdotro/marketplace/wiki/Listeaza-bonus)
   * [Stergere bonus](https://github.com/celdotro/marketplace/wiki/Stergere-bonus)
   * [Actualizare date](https://github.com/celdotro/marketplace/wiki/Actualizeaza-date-produs)
+* [Administrare](https://github.com/celdotro/marketplace/wiki/Administrare)
+  * [Date plati facturi](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)
   
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -75,3 +77,5 @@
   * [Get bonus](https://github.com/celdotro/marketplace/wiki/List-bonus)
   * [Delete bonus](https://github.com/celdotro/marketplace/wiki/Delete-bonus)
   * [Update data](https://github.com/celdotro/marketplace/wiki/Update-product-data)
+* [Administrative information](https://github.com/celdotro/marketplace/wiki/Administrative-information)
+  * [Invoices payment data](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)
