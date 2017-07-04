@@ -18,9 +18,8 @@ Instalarea se poate face in 2 moduri: folosind pachetul de pe packagist si manua
     ```json
     {  
         "require": {  
-            "celdotro/marketplace": "*"
+            "celdotro/marketplace": "~1.0"
         },
-        "minimum-stability": "dev",
         "prefer-stable": true
     }
     ```

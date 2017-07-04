@@ -18,9 +18,8 @@ The API wrapper can be installed in 2 ways: by using the packagist package and m
     ```json
     {  
         "require": {  
-            "celdotro/marketplace": "*"
+            "celdotro/marketplace": "~1.0"
         },
-        "minimum-stability": "dev",
         "prefer-stable": true
     }
     ```
