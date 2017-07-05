@@ -48,6 +48,9 @@ An object with the following attributes
   * pret_promo = product's promotional price
   * products_description = products' description
     * the description is encoded in base64
+  * link = product's link
+    * begins with **test.cel.ro** if a test user is being used
+    * begins with **www.cel.ro** if it's in production environment
 * count = total number of products whose names fit the filter'so pattern
 
 # Example

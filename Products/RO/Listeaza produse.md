@@ -50,6 +50,9 @@ Un obiect cu urmatoarele atribute
     * pret_promo = pret promotional pentru produs
     * products_description = descrierea produsului
       * descrierrea este encodata in base64
+    * link = link-ul catre produs
+      * incepe cu **test.cel.ro** daca se foloseste un utilizator de test
+      * incepe cu **www.cel.ro** daca este live
 * count = numarul total de produse care indeplinesc conditiile din filtru
 
 # Exemplu
