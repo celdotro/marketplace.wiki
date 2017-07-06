@@ -15,6 +15,10 @@ In this section relevant information about the site, the API and the connection 
 ### API
 * The API's **advantage** is the ability to send data directly from your system. Also, by using the API on a server that you own, can make it possible to manage employees' access so that they can share the same authentication token. On a more general note, the API wrapper's main reason to exist is so that you can integrate it into your own software in order to facilitate the automation of processes and also to allow your employees to use the same token. 
 * Its **disadvantage** is that it needs a programmer to write a software that will connect your business's processes and databases to the marketplace.
+### Test
+* In order to make the testing process easier, at every 5th minute of the current hour (server time) all products imported through a testing account will be automatically approved/rejected. The approval rule is the following:
+  * price <= 5000 = approve
+  * price > 5000 = reject
 
 # Project's structure
 ## Namespaces and classes
