@@ -64,3 +64,4 @@ The WIKI has a 2 level structure:
 * [Administrative information](https://github.com/celdotro/marketplace/wiki/Administrative-information)
   * [Invoices payment data](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)
   * [Detailed payments for an invoice](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)
+  * [Import history](https://github.com/celdotro/marketplace/wiki/Import-history)

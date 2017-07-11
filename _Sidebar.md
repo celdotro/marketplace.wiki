@@ -39,3 +39,4 @@
 * Informatii administrative [[RO](https://github.com/celdotro/marketplace/wiki/Informatii-administrative)] | Administrative information [[EN](https://github.com/celdotro/marketplace/wiki/Administrative-information)]
   * Date plati facturi [[RO](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)] | Invoices payment data [[EN](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)]
   * Date plati pentru o factura [[RO](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)] | Detailed payment data for an invoice [[EN](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)]
+  * Istoric importuri [[RO](https://github.com/celdotro/marketplace/wiki/Istoric-importuri)] | Import history [[EN](https://github.com/celdotro/marketplace/wiki/Import-history)]
