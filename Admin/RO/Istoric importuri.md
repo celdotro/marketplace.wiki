@@ -8,9 +8,9 @@ celmarket\Admin\History
 getImportHistory
 
 # Parametri
-(campurile scrise cu caractere aldine sunt obligatorii)
-* **date_start** = data de inceput
-* **date_stop** = data de sfarsit
+(toti parametrii sunt optionali)
+* date_start = data de inceput
+* date_stop = data de sfarsit
 * import_type = tipul importului
 * page = numarul paginii (implicit 0)
 

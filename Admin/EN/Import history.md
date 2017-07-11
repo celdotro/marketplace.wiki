@@ -8,9 +8,9 @@ celmarket\Admin\History
 getImportHistory
 
 # Parameters
-(fields written in bold characters are mandatory)
-* **date_start** = start date
-* **date_stop** = end date
+(all parameters are optional)
+* date_start = start date
+* date_stop = end date
 * import_type = import type
 * page = page number (default 0)
 
