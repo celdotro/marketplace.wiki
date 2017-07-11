@@ -25,3 +25,4 @@ Un obiect cu urmatoarele atribute
 * total = numarul total de importuri
 
 # Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/3.getImportHistory.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/3.getImportHistory.php)

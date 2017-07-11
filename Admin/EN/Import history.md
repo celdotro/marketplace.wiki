@@ -25,3 +25,4 @@ An object with the following attributes
 * total = total number of imports
 
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/3.getImportHistory.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/3.getImportHistory.php)
