@@ -17,3 +17,4 @@ Un obiect cu urmatoarele atribute
   * charact_name = numele caracteristicii
 
 # Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/8.getCategoryCharacteristics.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/8.getCategoryCharacteristics.php)

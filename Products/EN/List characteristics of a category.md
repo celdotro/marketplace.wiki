@@ -16,4 +16,5 @@ An object with the following attributes
   * charact_id = characteristic's ID
   * charact_name = characteristic's name
 
-# Example   
+# Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/8.getCategoryCharacteristics.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/8.getCategoryCharacteristics.php)
