@@ -11,3 +11,4 @@ After import, a product will be submitted for approval.
 * [Get bonus](https://github.com/celdotro/marketplace/wiki/List-bonus)
 * [Delete bonus](https://github.com/celdotro/marketplace/wiki/Delete-bonus)
 * [Update data](https://github.com/celdotro/marketplace/wiki/Update-product-data)
+* [List characteristics of a category](https://github.com/celdotro/marketplace/wiki/List-characteristics-of-a-category)

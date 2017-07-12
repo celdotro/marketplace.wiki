@@ -16,4 +16,4 @@ An object with the following attributes
   * charact_id = characteristic's ID
   * charact_name = characteristic's name
 
-# Example
+# Example   

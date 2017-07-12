@@ -40,6 +40,7 @@
   * [Date plati facturi](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)
   * [Date plati pentru o factura](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)
   * [Istoric importuri](https://github.com/celdotro/marketplace/wiki/Istoric-importuri)
+  * [Listeaza caracteristicile unei categorii](https://github.com/celdotro/marketplace/wiki/Listeaza-caracteristicile-unei-categorii)
   
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -79,6 +80,7 @@
   * [Get bonus](https://github.com/celdotro/marketplace/wiki/List-bonus)
   * [Delete bonus](https://github.com/celdotro/marketplace/wiki/Delete-bonus)
   * [Update data](https://github.com/celdotro/marketplace/wiki/Update-product-data)
+  * [List characteristics of a category](https://github.com/celdotro/marketplace/wiki/List-characteristics-of-a-category)
 * [Administrative information](https://github.com/celdotro/marketplace/wiki/Administrative-information)
   * [Invoices payment data](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)
   * [Detailed payments for an invoice](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)
