@@ -20,7 +20,7 @@ importProducts
 
 # Parameters
 * (products) = list of imported products => there are 2 types -> array
-  1. *full import* (fields written in bold characters are mandatory) -> array
+  1. *full import* (fields written in bold characters are mandatory and those written in italics follow a rule that will be described in the same row) -> array
      * **products_name** = product's name
      * **products_model** = product's model
      * **moneda** = price's currency name
@@ -31,8 +31,8 @@ importProducts
      * **products_description** = product's description
      * **garantie** = duration of warranty in months
      * **categories_id** = category's DI
-     * **stoc** = stock value
-     * **pretf** = supplier's price
+     * *stoc* = stock value (at least 1 of 'stoc' or 'pretf' have to be specified)
+     * *pretf* = supplier's price (at least 1 of 'stoc' or 'pretf' have to be specified)
      * products_url = product's url
      * products_image = product's image
      * charact = product's characteristics -> array
@@ -56,8 +56,8 @@ importProducts
        * 1 = __has__ the VAT included
   2. *short import* (fields written in bold characters are mandatory) -> array
      * **products_model** = product's model
-     * **pretf** = supplier's price
-     * **stoc** = stock value
+     * *pretf* = supplier's price (at least 1 of 'stoc' or 'pretf' have to be specified)
+     * *stoc* = stock value (at least 1 of 'stoc' or 'pretf' have to be specified)
      * hasTVA = whether the field 'pretf' has the VAT included
          * doesn't exist = __does not__ have ~~VAT~~ included
          * 0 = __does not__ have the ~~VAT~~ included 
@@ -79,6 +79,8 @@ An object with the following attributes
       * msg = error message
       * line = error line (index number from the array sent as parameter)
       * products_model = product's model
+  * rejected = a list of those products that don't have the minimum necessary data to be included in either category -> array
+    * (array element) = an array with all the specified fields
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/3.importProducts.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/3.importProducts.php)

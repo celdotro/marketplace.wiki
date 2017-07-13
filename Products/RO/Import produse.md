@@ -20,7 +20,7 @@ importProducts
 
 # Parametri
 * (products) = lista produselor importate => pot fi 2 tipuri -> array
-  1. *import complet* (campurile scrise cu caractere aldine sunt obligatorii) -> array
+  1. *import complet* (campurile scrise cu caractere aldine sunt obligatorii iar cele scrise cu caractere cursive urmeaza o regula care va fi specificata in acelasi rand) -> array
      * **products_name** = numele produsului
      * **products_model** = modelul produsului
      * **moneda** = denumirea monedei in care este exprimat pretul
@@ -31,8 +31,8 @@ importProducts
      * **products_description** = descrierea produsului
      * **garantie** = durata garantiei in luni
      * **categories_id** = id-ul categoriei
-     * **stoc** = valoarea stocului
-     * **pretf** = pret furnizor
+     * *stoc* = valoarea stocului (cel putin 1 dintre campurile "stoc" si "pretf" trebuie specificat)
+     * *pretf* = pret furnizor (cel putin 1 dintre campurile "stoc" si "pretf" trebuie specificat)
      * products_url = adresa url a produslui
      * products_image = imaginea produsului
      * charact = caracteristici -> array
@@ -56,8 +56,8 @@ importProducts
          * 1 = __are__ inclus TVA
   2. *import rapid* (campurile scrise cu caractere aldine sunt obligatorii) -> array
      * **products_model** = modelul produsului
-     * **pretf** = pret furnizor
-     * **stoc** = valoarea stocului
+     * *pretf* = pret furnizor (cel putin 1 dintre campurile "stoc" si "pretf" trebuie specificat)
+     * *stoc* = valoarea stocului (cel putin 1 dintre campurile "stoc" si "pretf" trebuie specificat)
      * hasTVA = daca parametrul 'pretf' are sau nu TVA-ul inclus 
          * nu exista = __nu are__ inclus ~~TVA~~
          * 0 = __nu are__ inclus ~~TVA~~
@@ -79,6 +79,8 @@ Un obiect cu urmatoarele atribute
       * msg = mesajul de eroare
       * line = linia erorii (indexul din array-ul trimis)
       * products_model = modelul produsului
+  * rejected = un array cu toate produsele care nu au putut fi incadrate nici in importul complet, nici in cel rapid -> array
+    * (element din array) = un array cu datele care au fost specificate
     
 In caz de succes, va fi afisat mesajul "Total updated: X", unde X este numarul total al produselor actualizate
 
