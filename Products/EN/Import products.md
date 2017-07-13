@@ -23,16 +23,18 @@ importProducts
   1. *full import* (fields written in bold characters are mandatory and those written in italics follow a rule that will be described in the same row) -> array
      * **products_name** = product's name
      * **products_model** = product's model
-     * **moneda** = price's currency name
-       * USD = USA Dollar
-       * EUR = Euro
-       * RON = Romanian Leu
-       * lei = Romanian Leu
-     * **products_description** = product's description
-     * **garantie** = duration of warranty in months
+     * **manufacturers_name** = manufacturer's name
      * **categories_id** = category's DI
-     * *stoc* = stock value (at least 1 of 'stoc' or 'pretf' have to be specified)
-     * *pretf* = supplier's price (at least 1 of 'stoc' or 'pretf' have to be specified)
+     * **stoc** = stock value (at least 1 of 'stoc' or 'pretf' have to be specified)
+     * **pretf** = supplier's price (at least 1 of 'stoc' or 'pretf' have to be specified)
+     * **image** = picture
+     * products_description = product's description
+     * moneda = price's currency name
+            * USD = USA Dollar
+            * EUR = Euro
+            * RON = Romanian Leu
+            * lei = Romanian Leu
+     * garantie = duration of warranty in months
      * products_url = product's url
      * products_image = product's image
      * charact = product's characteristics -> array
@@ -46,7 +48,6 @@ importProducts
      * bonus = bonus products -> array
        * (array element) = bonus product's model
      * recomandate = value of recommended field
-     * image = picture
      * cand = date when it becomes available
      * pret_vechi = former price
      * status = product's status (1 if it's not specified)

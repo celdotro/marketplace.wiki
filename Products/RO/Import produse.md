@@ -23,16 +23,18 @@ importProducts
   1. *import complet* (campurile scrise cu caractere aldine sunt obligatorii iar cele scrise cu caractere cursive urmeaza o regula care va fi specificata in acelasi rand) -> array
      * **products_name** = numele produsului
      * **products_model** = modelul produsului
-     * **moneda** = denumirea monedei in care este exprimat pretul
-       * USD = Dolar SUA
-       * EUR = Euro
-       * RON = Leu romanesc
-       * lei = Leu romanesc
-     * **products_description** = descrierea produsului
-     * **garantie** = durata garantiei in luni
+     * **manufacturers_name** = numele producatorului
      * **categories_id** = id-ul categoriei
-     * *stoc* = valoarea stocului (cel putin 1 dintre campurile "stoc" si "pretf" trebuie specificat)
-     * *pretf* = pret furnizor (cel putin 1 dintre campurile "stoc" si "pretf" trebuie specificat)
+     * **stoc** = valoarea stocului
+     * **pretf** = pret furnizor
+     
+     * products_description = descrierea produsului
+     * moneda = denumirea monedei in care este exprimat pretul
+            * USD = Dolar SUA
+            * EUR = Euro
+            * RON = Leu romanesc
+            * lei = Leu romanesc
+     * garantie = durata garantiei in luni
      * products_url = adresa url a produslui
      * products_image = imaginea produsului
      * charact = caracteristici -> array
