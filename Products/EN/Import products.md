@@ -28,6 +28,7 @@ importProducts
      * **stoc** = stock value (at least 1 of 'stoc' or 'pretf' have to be specified)
      * **pretf** = supplier's price (at least 1 of 'stoc' or 'pretf' have to be specified)
      * **image** = picture
+     
      * products_description = product's description
      * moneda = price's currency name
             * USD = USA Dollar
@@ -39,7 +40,7 @@ importProducts
      * products_image = product's image
      * charact = product's characteristics -> array
        * (array element) = characteristic -> array
-         * (characteristic's ID) => characteristic's name
+         * (characteristic's name) => characteristic's value
      * products_weight = product's weight
      * products_status = product's status
      * import_code = import code

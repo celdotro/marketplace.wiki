@@ -39,7 +39,7 @@ importProducts
      * products_image = imaginea produsului
      * charact = caracteristici -> array
        * (element din array) = caracteristica -> array
-         * (id caracteristica) => denumire caracteristica
+         * (nume caracteristica) => valoare caracteristica
      * products_weight = greutatea produsului
      * products_status = statusul produsului
      * import_code = codul de import
