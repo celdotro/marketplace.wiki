@@ -16,12 +16,14 @@ getImportHistory
 
 # Response
 An object with the following attributes
-* (array element) = data about an import
-  * data_import = import's date
-  * tip_import = import's type
-  * fisier = imported file
-  * status = import's status
-  * rezultate_import = import's results
+* imports = array containing the history of imports
+    * (array element) = data about an import
+      * id = import's ID
+      * data_import = import's date
+      * tip_import = import's type
+      * fisier = imported file
+      * status = import's status
+      * rezultate_import = import's results
 * total = total number of imports
 
 # Example

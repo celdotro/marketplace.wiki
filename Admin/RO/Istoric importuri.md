@@ -16,12 +16,14 @@ getImportHistory
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* (element din array) = date despre un import
-  * data_import = data importului
-  * tip_import = tipul importului
-  * fisier = fisierul importat
-  * status = statusul importului
-  * rezultate_import = rezultatele importului
+* imports = array care contine istoricul importurilor 
+    * (element din array) = date despre un import
+      * id = ID-ul importului
+      * data_import = data importului
+      * tip_import = tipul importului
+      * fisier = fisierul importat
+      * status = statusul importului
+      * rezultate_import = rezultatele importului
 * total = numarul total de importuri
 
 # Exemplu
