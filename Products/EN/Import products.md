@@ -73,18 +73,11 @@ importProducts
 An object with the following attributes
   * message = "Total updated: X", where X represents the number of updated products
   * failed = an object that contains all errors -> object
-    * short = errors from short import
+    * line = error line (index number from the array of processed products or -1 if essential data is missing and the product cannot be processed)
+    * products_model = product's model
+    * columns = columns with errors -> array
       * msg = error message
-      * line = error line (index number from the array sent as parameter)
       * column = name of the column where the error occured
-      * products_model = product's model
-    * full = errors from full import -> array
-      * msg = error message
-      * line = error line (index number from the array sent as parameter)
-      * column = name of the column where the error occured
-      * products_model = product's model
-  * rejected = a list of those products that don't have the minimum necessary data to be included in either category -> array
-    * (array element) = an array with all the specified fields
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/3.importProducts.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/3.importProducts.php)

@@ -73,18 +73,11 @@ importProducts
 Un obiect cu urmatoarele atribute
   * message = "Total updated: X", unde X este numarul total al produselor actualizate
   * failed = un obiect cu toate erorile -> obiect
-    * short = erorile importului rapid -> array
+    * line = linia erorii (indexul din array-ul cu produse prelucrate sau -1 daca lipsesc datele esentiale si nu poate fi prelucrat)
+    * products_model = modelul produsului
+    * columns = coloanele cu probleme -> array
       * msg = mesajul de eroare
-      * line = linia erorii (indexul din array-ul trimis)
       * column = numele coloanei unde a avut loc eroarea
-      * products_model = modelul produsului
-    * full = erorile importului complet -> array
-      * msg = mesajul de eroare
-      * line = linia erorii (indexul din array-ul trimis)
-      * column = numele coloanei unde a avut loc eroarea
-      * products_model = modelul produsului
-  * rejected = un array cu toate produsele care nu au putut fi incadrate nici in importul complet, nici in cel rapid -> array
-    * (element din array) = un array cu datele care au fost specificate
     
 In caz de succes, va fi afisat mesajul "Total updated: X", unde X este numarul total al produselor actualizate
 
