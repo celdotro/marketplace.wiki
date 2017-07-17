@@ -76,10 +76,12 @@ An object with the following attributes
     * short = errors from short import
       * msg = error message
       * line = error line (index number from the array sent as parameter)
+      * column = name of the column where the error occured
       * products_model = product's model
     * full = errors from full import -> array
       * msg = error message
       * line = error line (index number from the array sent as parameter)
+      * column = name of the column where the error occured
       * products_model = product's model
   * rejected = a list of those products that don't have the minimum necessary data to be included in either category -> array
     * (array element) = an array with all the specified fields

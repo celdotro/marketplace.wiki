@@ -76,10 +76,12 @@ Un obiect cu urmatoarele atribute
     * short = erorile importului rapid -> array
       * msg = mesajul de eroare
       * line = linia erorii (indexul din array-ul trimis)
+      * column = numele coloanei unde a avut loc eroarea
       * products_model = modelul produsului
     * full = erorile importului complet -> array
       * msg = mesajul de eroare
       * line = linia erorii (indexul din array-ul trimis)
+      * column = numele coloanei unde a avut loc eroarea
       * products_model = modelul produsului
   * rejected = un array cu toate produsele care nu au putut fi incadrate nici in importul complet, nici in cel rapid -> array
     * (element din array) = un array cu datele care au fost specificate
