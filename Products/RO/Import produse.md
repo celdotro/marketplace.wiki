@@ -27,6 +27,7 @@ importProducts
      * **categories_id** = id-ul categoriei
      * **stoc** = valoarea stocului
      * **pretf** = pret furnizor
+     * **products_image** = imaginea produsului
      
      * products_description = descrierea produsului
      * moneda = denumirea monedei in care este exprimat pretul
