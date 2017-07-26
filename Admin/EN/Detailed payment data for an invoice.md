@@ -2,7 +2,7 @@
 Returns data about payments done by Corsar Online to an affiliate for a specific invoice and order
 
 # Class
-celmarket\Admin\Payments
+celmarket\Admin\AdminPayments
 
 # Method
 showPayments

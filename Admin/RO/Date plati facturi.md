@@ -3,7 +3,7 @@
 * Datele sunt grupate pe pagini
 
 # Clasa
-celmarket\Admin\Payments
+celmarket\Admin\AdminPayments
 
 # Metoda
 getInvoicesData

@@ -2,7 +2,7 @@
 * Returneaza date despre istoricul importurilor
 
 # Clasa
-celmarket\Admin\History
+celmarket\Admin\AdminHistory
 
 # Metoda
 getImportHistory

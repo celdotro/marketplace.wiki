@@ -2,7 +2,7 @@
 Returneaza date despre platile efectuate de Corsar Online catre afiliat pentru o anumita factura si comanda
 
 # Clasa
-celmarket\Admin\Payments
+celmarket\Admin\AdminPayments
 
 # Metoda
 showPayments

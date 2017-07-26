@@ -2,7 +2,7 @@
 Returns data about the payments done in an affiliate's account for each invoice
 
 # Class
-celmarket\Admin\Payments
+celmarket\Admin\AdminPayments
 
 # Method
 getInvoicesData

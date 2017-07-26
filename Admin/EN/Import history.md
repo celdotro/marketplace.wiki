@@ -2,7 +2,7 @@
 * Returns data about import history
 
 # Class
-celmarket\Admin\History
+celmarket\Admin\AdminHistory
 
 # Method
 getImportHistory
