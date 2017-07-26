@@ -41,6 +41,10 @@
   * [Date plati pentru o factura](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)
   * [Istoric importuri](https://github.com/celdotro/marketplace/wiki/Istoric-importuri)
   * [Listeaza caracteristicile unei categorii](https://github.com/celdotro/marketplace/wiki/Listeaza-caracteristicile-unei-categorii)
+  * [Adaugare adresa](https://github.com/celdotro/marketplace/wiki/Adaugare-adresa)
+  * [Editare adresa](https://github.com/celdotro/marketplace/wiki/Editare-adresa)
+  * [Listare adrese](https://github.com/celdotro/marketplace/wiki/Listare-adrese)
+  * [Stergere adresa](https://github.com/celdotro/marketplace/wiki/Stergere-adresa)
   
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -85,3 +89,7 @@
   * [Invoices payment data](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)
   * [Detailed payments for an invoice](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)
   * [Import history](https://github.com/celdotro/marketplace/wiki/Import-history)
+  * [Add address](https://github.com/celdotro/marketplace/wiki/Add-address)
+  * [Edit address](https://github.com/celdotro/marketplace/wiki/Edit-address)
+  * [List addresses](https://github.com/celdotro/marketplace/wiki/List-addresses)
+  * [Delete address](https://github.com/celdotro/marketplace/wiki/Delete-address)

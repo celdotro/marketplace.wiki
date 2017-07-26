@@ -5,3 +5,7 @@ Informatii generale despre interactiunea afiliatului cu Corsar Online.
 * [Date plati facturi](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)
 * [Date plati pentru o factura](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)
 * [Istoric importuri](https://github.com/celdotro/marketplace/wiki/Istoric-importuri)
+* [Adaugare adresa](https://github.com/celdotro/marketplace/wiki/Adaugare-adresa)
+* [Editare adresa](https://github.com/celdotro/marketplace/wiki/Editare-adresa)
+* [Listare adrese](https://github.com/celdotro/marketplace/wiki/Listare-adrese)
+* [Stergere adresa](https://github.com/celdotro/marketplace/wiki/Stergere-adresa)

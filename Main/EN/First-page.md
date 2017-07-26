@@ -66,3 +66,7 @@ The WIKI has a 2 level structure:
   * [Invoices payment data](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)
   * [Detailed payments for an invoice](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)
   * [Import history](https://github.com/celdotro/marketplace/wiki/Import-history)
+  * [Add address](https://github.com/celdotro/marketplace/wiki/Add-address)
+  * [Edit address](https://github.com/celdotro/marketplace/wiki/Edit-address)
+  * [List addresses](https://github.com/celdotro/marketplace/wiki/List-addresses)
+  * [Delete address](https://github.com/celdotro/marketplace/wiki/Delete-address)
