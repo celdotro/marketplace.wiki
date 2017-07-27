@@ -10,6 +10,7 @@ setAwb
 
 # Parametri
 * cmd = ID-ul comenzii
+* idAdresaRidicare = ID-ul adresei de ridicare a produselor de catre curier (optional - in caz ca nu este specificat, se va folosi cel implicit)
 
 # Raspuns
 Un obiect cu urmatoarele atribute

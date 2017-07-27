@@ -10,6 +10,7 @@ setAwb
 
 # Parameters
 * cmd = order's ID
+* idAdresaRidicare = pickup address' ID (optional - in case this isn't specified, the default ID will be used)
 
 # Response
 An object with the following attributes
