@@ -49,6 +49,7 @@ Un obiect cu urmatoarele atribute
     * valoarecomanda = valoarea comenzii
     * mod_livrare = modul de livrare
     * orders_id = id-ul comenzii
+    * id_adresa_afiliat = ID-ul adresei de ridicare a comenzii de catre curier
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/2.listOrders.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/2.listOrders.php)

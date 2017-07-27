@@ -49,6 +49,7 @@ An object with the following attributes
     * valoarecomanda = order's value
     * mod_livrare = delivery method
     * orders_id = order's id
+    * id_adresa_afiliat = pick-up address' ID
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/2.listOrders.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/2.listOrders.php)
