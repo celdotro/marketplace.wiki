@@ -1,6 +1,7 @@
 # Despre
 * Actualizeaza adresa unui punct de ridicare pentru curieri
 * Adresa va fi procesata prin intermediul API-ului de la Google Maps. Pentru a obtine rezultate relevante, va trebui sa introduceti cat mai multe detalii despre adresa.
+* Daca exista comenzi nelivrate la adresa, atunci aceasta nu va fi modificata
 
 # Clasa
 celmarket\Admin\AdminAddress

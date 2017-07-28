@@ -1,6 +1,7 @@
 # About
 * Updates address information of a pick-up point
 * The address will be checked against Google Maps and the response will be stored in the database. In order to store relevant data, provide as many details as possible.
+* If there are undelivered orders on the address, then it won't be modified
 
 # Class
 celmarket\Admin\AdminAddress

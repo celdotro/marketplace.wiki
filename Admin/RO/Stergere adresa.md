@@ -1,5 +1,6 @@
 # Despre
 * Stergerea adresei unui punct de ridicare pentru curieri
+* * Daca exista comenzi nelivrate la adresa, atunci aceasta nu va fi stearsa
 
 # Clasa
 celmarket\Admin\AdminAddress

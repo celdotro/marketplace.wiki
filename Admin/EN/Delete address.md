@@ -1,5 +1,6 @@
 # About
 * Delete a pick-up point's address
+* If there are undelivered orders on the address, then it won't be deleted
 
 # Class
 celmarket\Admin\AdminAddress
