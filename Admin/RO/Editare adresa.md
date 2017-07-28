@@ -1,5 +1,6 @@
 # Despre
 * Actualizeaza adresa unui punct de ridicare pentru curieri
+* Adresa va fi procesata prin intermediul API-ului de la Google Maps. Pentru a obtine rezultate relevante, va trebui sa introduceti cat mai multe detalii despre adresa.
 
 # Clasa
 celmarket\Admin\AdminAddress
@@ -13,7 +14,7 @@ editAddress
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* updated = actualizarea a avut loc cu succes
+* address = adresa obtinuta prin intermediul API-ului de la Google Maps
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/5.editAddress.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/5.editAddress.php)

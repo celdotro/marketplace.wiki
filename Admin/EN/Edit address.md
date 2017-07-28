@@ -1,5 +1,6 @@
 # About
 * Updates address information of a pick-up point
+* The address will be checked against Google Maps and the response will be stored in the database. In order to store relevant data, provide as many details as possible.
 
 # Class
 celmarket\Admin\AdminAddress
@@ -13,7 +14,7 @@ editAddress
 
 # Response
 An object with the following attributes
-* updated = the update was successful
+* address = address provided by Google Maps API
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/5.editAddress.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/5.editAddress.php)
