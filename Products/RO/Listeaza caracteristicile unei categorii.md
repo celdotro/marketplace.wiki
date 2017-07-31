@@ -15,6 +15,7 @@ Un obiect cu urmatoarele atribute
 * (element din array) = datele unei caracteristici
   * charact_id = id-ul caracteristicii
   * charact_name = numele caracteristicii
+  * priority = prioritatea caracteristicii
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/8.getCategoryCharacteristics.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/8.getCategoryCharacteristics.php)
