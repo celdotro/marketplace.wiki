@@ -16,6 +16,8 @@ Un obiect cu urmatoarele atribute
   * charact_id = id-ul caracteristicii
   * charact_name = numele caracteristicii
   * priority = prioritatea caracteristicii
+  * charact_value = valorile acceptate ale caracteristicii -> array daca exista, null daca este permisa orice valoare
+    * (element din array) = valoare permisa
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/8.getCategoryCharacteristics.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/8.getCategoryCharacteristics.php)
