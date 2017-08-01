@@ -40,7 +40,8 @@ importProducts
      * products_image = imaginea produsului
      * charact = caracteristici -> array
        * (element din array) = caracteristica -> array
-         * (nume caracteristica) => valoare caracteristica
+         * (nume caracteristica) => valori caracteristica -> array
+           * (element din array) => valoare caracteristica (pentru caracteristicile cu valori predefinite nu se vor accepta valori invalide - lista cu valorile valide poate fi consultata prin intermediul: [https://github.com/celdotro/marketplace/wiki/Listeaza-caracteristicile-unei-categorii](https://github.com/celdotro/marketplace/wiki/Listeaza-caracteristicile-unei-categorii) )
      * products_weight = greutatea produsului
      * products_status = statusul produsului
      * import_code = codul de import
