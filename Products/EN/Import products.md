@@ -40,7 +40,7 @@ importProducts
      * charact = product's characteristics -> array
        * (array element) = characteristic -> array
          * (characteristic's name) => characteristic's values -> array
-           * (array element) => a value of a characteristic (for characteristics with a predefined set of values no invalid characteristic will be allowed - in order to look up the list of valid values use the method described here: [https://github.com/celdotro/marketplace/wiki/List-characteristics-of-a-category](https://github.com/celdotro/marketplace/wiki/List-characteristics-of-a-category) )
+           * (array element) => a value of a characteristic (new characteristics are automatically added) 
      * products_weight = product's weight
      * products_status = product's status
      * import_code = import code
