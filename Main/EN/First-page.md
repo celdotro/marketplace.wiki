@@ -62,6 +62,7 @@ The WIKI has a 2 level structure:
   * [Delete bonus](https://github.com/celdotro/marketplace/wiki/Delete-bonus)
   * [Update data](https://github.com/celdotro/marketplace/wiki/Update-product-data)
   * [List characteristics of a category](https://github.com/celdotro/marketplace/wiki/List-characteristics-of-a-category)
+  * [Add new values to a characteristic](https://github.com/celdotro/marketplace/wiki/Add-new-values-to-a-characteristic)
 * [Administrative information](https://github.com/celdotro/marketplace/wiki/Administrative-information)
   * [Invoices payment data](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)
   * [Detailed payments for an invoice](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)
