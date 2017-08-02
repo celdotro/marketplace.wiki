@@ -19,3 +19,4 @@ Un obiect cu urmatoarele atribute
   * 1 = adaugarea a fost efectuata cu succes
   
 # Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/9.addValuesToCharacteristic.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/9.addValuesToCharacteristic.php)

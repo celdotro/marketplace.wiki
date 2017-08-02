@@ -19,3 +19,4 @@ An object with the following attributes
   * 1 = successfully added
   
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/9.addValuesToCharacteristic.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/9.addValuesToCharacteristic.php)
