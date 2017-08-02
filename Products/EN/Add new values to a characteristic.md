@@ -1,21 +1,21 @@
-# Despre
-* Adauga noi valori in lista unei caracteristici
+# About
+* Add new values to a characteristic's list
 
-# Clasa
+# Class
 celmarket\Products\ProductsInsert
 
-# Metoda
+# Method
 addValuesToCharacteristic
 
-# Parametri
-* categID = ID-ul categoriei
-* charactID = ID-ul caracteristicii
-* charactValues = valorile caracteristicii -> array
-  * (element din array) = o valoare noua a unei caracteristici
+# Parameters
+* categID = category's ID
+* charactID = characteristic's ID
+* charactValues = characteristic's values -> array
+  * (array element) = a new value for the characteristic
 
-# Raspuns
-Un obiect cu urmatoarele atribute
+# Response
+An object with the following attributes
 * success
-  * 1 = adaugarea a fost efectuata cu succes
+  * 1 = successfully added
   
-# Exemplu
+# Example
