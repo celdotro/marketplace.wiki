@@ -4,7 +4,7 @@
 * An order can't be cancelled if an invoice was generated
 
 # Class
-celmarket\Orders\OrdersCancel
+celmarket\Orders\OrdersStatus
 
 # Method
 cancelOrder
