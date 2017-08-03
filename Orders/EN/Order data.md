@@ -41,7 +41,6 @@ An object with the following attributes
   * (array element) = product's data -> object
     * id_prod_com = order id of a product (unique id for all orders)
     * id_comanda = order's id
-    * id_produs = product's id (product's unique id can be used in more than 1 order)
     * product_name = product's name
     * furnizor = supplier's / affiliate's name (the API user)
     * disp_furnizor = supplier dispositions
@@ -80,6 +79,7 @@ An object with the following attributes
       * 0 = unverified
       * 4 = out of stock
       * 5 = prepared for delivery
+    * products_model = products' model
   * comments = client's comments
   * nr_factura = invoice number
   * awb = AWB's details -> object

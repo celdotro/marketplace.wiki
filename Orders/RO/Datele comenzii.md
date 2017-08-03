@@ -41,7 +41,6 @@ Un obiect cu urmatoarele atribute
   * (element din array) = date ale unui produs -> obiect
     * id_prod_com = id-ul de comanda al produsului (id unic indiferent de comanda)
     * id_comanda = id-ul comenzii
-    * id_produs = id-ul produsului (id unic al produsului, dar se poate gasi in mai multe comenzi)
     * product_name = numele produsului
     * furnizor = numele furnizorului / afiliatului (al celui care foloseste API-ul)
     * disp_furnizor = dispozitii furnizor
@@ -77,6 +76,7 @@ Un obiect cu urmatoarele atribute
       * 0 = nu se doreste deschdierea coletului
       * 1 = se doreste deschiderea coletului
     * status_livrare = statusul livrarii
+    * products_model = modelul produsului
   * comments = comentariile clientului
   * nr_factura = numarul facturii
   * awb = detaliile AWB-ului -> obiect
