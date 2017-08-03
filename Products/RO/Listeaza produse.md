@@ -24,7 +24,6 @@ Un obiect cu urmatoarele atribute
 * moreavailable = mai sunt produse neafisate
 * data = produsele -> array
   * (element din array) = datele unui produs
-    * products_id = id-ul produsului
     * pretf = pret furnizor
     * products_model = modelul produslui
     * bonus = valoarea bonusului -> array
