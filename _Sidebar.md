@@ -27,6 +27,7 @@
   * Adaugarea de noi produse in comanda [[RO](https://github.com/celdotro/marketplace/wiki/Adaugarea-de-noi-produse-in-comanda)] | Add products to order [[EN](https://github.com/celdotro/marketplace/wiki/Add-products-to-order)] 
   * Stergerea unui model de produs din comanda [[RO](https://github.com/celdotro/marketplace/wiki/Stergerea-unui-model-de-produs-din-comanda)] | Remove product model from order [[EN](https://github.com/celdotro/marketplace/wiki/Remove-product-model-from-order)]
   * Confirmare comanda [[RO](https://github.com/celdotro/marketplace/wiki/Confirmare-comanda)] | Confirm order [[EN](https://github.com/celdotro/marketplace/wiki/Confirm-order)]
+  * Listare statusuri anulare [[RO](https://github.com/celdotro/marketplace/wiki/Listare-statusuri-anulare)] | List cancelling statuses [[EN](https://github.com/celdotro/marketplace/wiki/List-order-cancelling-statuses)]
 * Pagini [[RO](https://github.com/celdotro/marketplace/wiki/Pagini-(ro))] | Pages [[EN](https://github.com/celdotro/marketplace/wiki/Pages-(en))]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/Listare-Pagini)] | List [[EN](https://github.com/celdotro/marketplace/wiki/List-pages)]
   * Salvare [[RO](https://github.com/celdotro/marketplace/wiki/Salvare-pagina)] | Save [[EN](https://github.com/celdotro/marketplace/wiki/Save-pages)]
