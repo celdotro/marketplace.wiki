@@ -55,6 +55,7 @@ Actiunile sunt sub-namespace-uri si directoare din structura proiectului care co
 4. Orders (ro.: comenzi)
 5. Pages (ro.: pagini)
 6. Products (ro.: produse)
+7. Admin (informatii administrative)
 
 #### Metode
 De obicei metodele contin  

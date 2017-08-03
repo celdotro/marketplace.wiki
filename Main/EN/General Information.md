@@ -55,6 +55,7 @@ Actions are sub-namespaces and folders in the project's structure that contain m
 4. Orders
 5. Pages
 6. Products
+7. Admin (administrative information)
 
 #### Methods
 Usually methods contain:
