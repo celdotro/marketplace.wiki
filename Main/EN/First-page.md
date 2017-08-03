@@ -50,6 +50,7 @@ The WIKI has a 2 level structure:
   * [Summary](https://github.com/celdotro/marketplace/wiki/Orders-summary)
   * [Set AWB data](https://github.com/celdotro/marketplace/wiki/Set-AWB-Info)
   * [Add products to order](https://github.com/celdotro/marketplace/wiki/Add-products-to-order)
+  * [Remove product model from order](https://github.com/celdotro/marketplace/wiki/Remove-product-model-from-order)
 * [Pages](https://github.com/celdotro/marketplace/wiki/Pages-(en))
   * [List](https://github.com/celdotro/marketplace/wiki/List-pages)
   * [Save](https://github.com/celdotro/marketplace/wiki/Save-pages)
