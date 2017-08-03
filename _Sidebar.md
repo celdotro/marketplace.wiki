@@ -24,6 +24,7 @@
   * Anulare [[RO](https://github.com/celdotro/marketplace/wiki/Anularea-comenzii)] | Cancel [[EN](https://github.com/celdotro/marketplace/wiki/Cancel-Order)]
   * Sumar [[RO](https://github.com/celdotro/marketplace/wiki/Sumar-comenzi)] | Summary [[EN](https://github.com/celdotro/marketplace/wiki/Orders-summary)]
   * Setare date AWB [[RO](https://github.com/celdotro/marketplace/wiki/Setare-date-AWB)] | Set AWB data [[EN](https://github.com/celdotro/marketplace/wiki/Set-AWB-Info)]
+  * Adaugarea de noi produse in comanda [[RO](https://github.com/celdotro/marketplace/wiki/Adaugarea-de-noi-produse-in-comanda)] | Add products to order [[EN](https://github.com/celdotro/marketplace/wiki/Add-products-to-order)] 
 * Pagini [[RO](https://github.com/celdotro/marketplace/wiki/Pagini-(ro))] | Pages [[EN](https://github.com/celdotro/marketplace/wiki/Pages-(en))]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/Listare-Pagini)] | List [[EN](https://github.com/celdotro/marketplace/wiki/List-pages)]
   * Salvare [[RO](https://github.com/celdotro/marketplace/wiki/Salvare-pagina)] | Save [[EN](https://github.com/celdotro/marketplace/wiki/Save-pages)]

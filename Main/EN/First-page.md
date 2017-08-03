@@ -49,6 +49,7 @@ The WIKI has a 2 level structure:
   * [Cancel](https://github.com/celdotro/marketplace/wiki/Cancel-Order)
   * [Summary](https://github.com/celdotro/marketplace/wiki/Orders-summary)
   * [Set AWB data](https://github.com/celdotro/marketplace/wiki/Set-AWB-Info)
+  * [Add products to order](https://github.com/celdotro/marketplace/wiki/Add-products-to-order)
 * [Pages](https://github.com/celdotro/marketplace/wiki/Pages-(en))
   * [List](https://github.com/celdotro/marketplace/wiki/List-pages)
   * [Save](https://github.com/celdotro/marketplace/wiki/Save-pages)
