@@ -11,6 +11,7 @@ setAwbInfo
 # Parameters
 * cmd = order's id
 * courier = courier's name
+* idAdresaRidicare = pick-up address' ID
 * plic = if the order is delivered by envelope
   * 0 / null / missing = the order is not delivered by envelope
   * 1 = delivered by envelope

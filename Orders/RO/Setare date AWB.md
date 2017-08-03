@@ -11,6 +11,7 @@ setAwbInfo
 # Parametri
 * cmd = id-ul comenzii
 * courier = curierul
+* idAdresaRidicare = ID-ul adresei de ridicare
 * plic = daca este sau nu trimisa prin plic
   * 0 / null / lipsa = nu este trimisa prin plic
   * 1 = este trimisa prin plic
