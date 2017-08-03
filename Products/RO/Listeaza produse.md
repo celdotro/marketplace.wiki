@@ -13,6 +13,9 @@ listProducts
 * limit = numarul de produse din lista
 * search = cautare in functie de nume
   * sirul de caractere va fi impartit in cuvinte si se vor cauta produsele care le contin in ordinea in care apar in sir
+* bypassLimit = precizeaza daca se doreste inlaturarea limitarii numarului de produse returnate (timpul de raspuns poate creste considerabil)
+  * true = incalca limitarea numarului de rezultate returnate
+  * false = nu incalca limitarea numarului de rezultate returnate 
 
 # Raspuns
 Un obiect cu urmatoarele atribute

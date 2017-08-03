@@ -13,6 +13,9 @@ listProducts
 * limit = maximum number of products
 * search = name based search
   * the string will be split into words and the products that contain the words in the specified order in their names will be returned
+* bypassLimit = specify if the limit of maximum listed products should by bypassed (can have a negative impact on response time)
+  * true = bypass limit
+  * false = don't bypass limit
 
 # Response
 An object with the following attributes
