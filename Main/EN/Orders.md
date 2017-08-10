@@ -8,3 +8,7 @@ Orders are automatically imported, contain one or more products and represent th
   * [Cancel](https://github.com/celdotro/marketplace/wiki/Cancel-Order)
   * [Summary](https://github.com/celdotro/marketplace/wiki/Orders-summary)
   * [Set AWB data](https://github.com/celdotro/marketplace/wiki/Set-AWB-Info)
+  * [Add products to order](https://github.com/celdotro/marketplace/wiki/Add-products-to-order)
+  * [Remove product model from order](https://github.com/celdotro/marketplace/wiki/Remove-product-model-from-order)
+  * [Confirm order](https://github.com/celdotro/marketplace/wiki/Confirm-order)
+  * [List cancelling statuses](https://github.com/celdotro/marketplace/wiki/List-order-cancelling-statuses)

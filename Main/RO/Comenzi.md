@@ -8,3 +8,7 @@ Comenzile sunt preluate automat, contin unul sau mai multe produse si pe baza lo
   * [Anulare](https://github.com/celdotro/marketplace/wiki/Anularea-comenzii)
   * [Sumar](https://github.com/celdotro/marketplace/wiki/Sumar-comenzi)
   * [Setare date AWB](https://github.com/celdotro/marketplace/wiki/Setare-date-AWB)
+  * [Adaugarea de noi produse in comanda](https://github.com/celdotro/marketplace/wiki/Adaugarea-de-noi-produse-in-comanda)
+  * [Stergerea unui model de produs din comanda](https://github.com/celdotro/marketplace/wiki/Stergerea-unui-model-de-produs-din-comanda)
+  * [Confirmare comanda](https://github.com/celdotro/marketplace/wiki/Confirmare-comanda)
+  * [Listare statusuri anulare](https://github.com/celdotro/marketplace/wiki/Listare-statusuri-anulare)
