@@ -54,6 +54,11 @@ An object with the following attributes
   * link = product's link
     * begins with **test.cel.ro** if a test user is being used
     * begins with **www.cel.ro** if it's in production environment
+  * charact = product's characteristics -> array
+    * (array element) = characteristic
+      * (key) = characteristic's name
+      * (value) = characteristic's values -> array
+        * (array element) = a specific value of a characteristic
 * count = total number of products whose names fit the filter'so pattern
 
 # Example

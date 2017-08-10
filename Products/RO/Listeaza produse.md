@@ -55,6 +55,11 @@ Un obiect cu urmatoarele atribute
     * link = link-ul catre produs
       * incepe cu **test.cel.ro** daca se foloseste un utilizator de test
       * incepe cu **www.cel.ro** daca este live
+    * charact = caracteristicile produsului -> array
+      * (element din array) = caracteristica
+        * (cheie) = denumirea caracteristicii
+        * (valoare) = valorile caracteristicii -> array
+          * (element din array) = o valoare a unei caracteristici
 * count = numarul total de produse care indeplinesc conditiile din filtru
 
 # Exemplu
