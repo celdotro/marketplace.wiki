@@ -20,7 +20,7 @@ importProducts
 
 # Parametri
 * (products) = lista produselor importate => pot fi 2 tipuri -> array
-  1. *import complet* (campurile scrise cu caractere aldine sunt obligatorii iar cele scrise cu caractere cursive urmeaza o regula care va fi specificata in acelasi rand) -> array
+  1. *import complet* (campurile scrise cu caractere aldine sunt obligatorii iar pentru cele scrise cu caractere cursive urmeaza o regula care va fi specificata in acelasi rand) -> array
      * **products_name** = numele produsului
      * **products_model** = modelul produsului
      * **manufacturers_name** = numele producatorului
