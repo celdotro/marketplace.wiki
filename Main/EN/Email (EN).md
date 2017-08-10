@@ -10,3 +10,7 @@ According to their **contents**, emails can be split into 2 categories:
   2. Customized by the affiliate 
 
 ## The API implements the following actions:
+* [Predefined email list for orders](https://github.com/celdotro/marketplace/wiki/Predefined-email-list-for-orders)
+* [Get client emails for an order](https://github.com/celdotro/marketplace/wiki/Get-client-emails-for-an-order)
+* [Send predefined order email](https://github.com/celdotro/marketplace/wiki/Send-predefined-order-email)
+* [Send custom order email](https://github.com/celdotro/marketplace/wiki/Send-custom-order-email)

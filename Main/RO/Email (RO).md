@@ -10,3 +10,7 @@ Din punct de vedere al **continutului** exista 2 categorii de email-uri:
   2. Personalizate de catre afiliat  
 
 ## API-ul permite urmatoarele operatiuni:
+* [Listare email-uri predefinite pentru comenzi](https://github.com/celdotro/marketplace/wiki/Listare-email-uri-predefinite-pentru-comenzi)
+* [Preia email-urile unui client pentru o comanda](https://github.com/celdotro/marketplace/wiki/Preia-email-urile-unui-client-pentru-o-comanda)
+* [Trimite email aferent comenzii](https://github.com/celdotro/marketplace/wiki/Trimitere-email-aferent-comenzii)
+* [Trimite email personalizat aferent comenzii](https://github.com/celdotro/marketplace/wiki/Trimitere-email-personalizat-aferent-comenzii)
