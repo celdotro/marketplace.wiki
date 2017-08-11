@@ -58,6 +58,7 @@ importProducts
          * nu exista = __nu are__ inclus ~~TVA~~
          * 0 = __nu are__ inclus ~~TVA~~
          * 1 = __are__ inclus TVA
+     * type = insert => import de tip insert
   2. *import rapid* (campurile scrise cu caractere aldine sunt obligatorii) -> array
      * **products_model** = modelul produsului
      * *pretf* = pret furnizor (cel putin 1 dintre campurile "stoc" si "pretf" trebuie specificat)
@@ -66,6 +67,7 @@ importProducts
          * nu exista = __nu are__ inclus ~~TVA~~
          * 0 = __nu are__ inclus ~~TVA~~
          * 1 = __are__ inclus TVA
+     * type = update => import de tip update
   3. *hasTVA* = camp **optional** care specifica la nivel general proprietatea de a avea TVA (folositi fie la nivelul fiecarei linii, fie la nivelul produslui, deoarece daca le amestecati, se va considera ca 'pretf' are TVA inclus daca unul dintre acesti parametri are valoarea 1, lucru care poate duce la introducerea de date eronate)
      * nu exista = __nu are__ inclus ~~TVA~~
      * 0 = __nu are__ inclus ~~TVA~~
