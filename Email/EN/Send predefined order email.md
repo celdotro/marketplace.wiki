@@ -13,7 +13,8 @@ sendOrderEmail
 
 # Response
 An object with the following attributes
-* success = 1 => the operation was successful
+* subject = email's subject
+* body = email's body
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/3.sendOrderEmail.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/3.sendOrderEmail.php)

@@ -13,7 +13,8 @@ sendOrderEmail
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* success = 1 => operatiunea a fost executata cu succes
+* subject = subiectul email-ului
+* body = continutul email-ului
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/3.sendOrderEmail.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/3.sendOrderEmail.php)
