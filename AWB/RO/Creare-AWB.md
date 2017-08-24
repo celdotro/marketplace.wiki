@@ -14,8 +14,10 @@ setAwb
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* success
-  * 1 = succes
+* awb = numarul AWB-ului
+* email = datele email-ului -> array
+  * subject = subiectul email-ului
+  * body = continutul email-ului
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/AWB/1.setAwb.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/1.setAwb.php)

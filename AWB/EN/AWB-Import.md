@@ -14,8 +14,10 @@ setAwb
 
 # Response
 An object with the following attributes
-* success
-  * 1 = success
+* awb = AWB's number
+* email = email's data -> array
+  * subject = email's subject
+  * body = email's body
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/AWB/1.setAwb.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/1.setAwb.php)
