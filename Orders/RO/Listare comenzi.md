@@ -10,6 +10,7 @@ listOrders
 # Parametri
 * start = pozitia de pornire a listei de comenzi returnate
 * limit = numarul maxim de comenzi returnate
+  * 0 = fara limita => parametrul "start" devine inutil
 * filters = filtrele aplicate listarii -> array
   * date = filtru aplicat datei -> array
     * from = data de inceput

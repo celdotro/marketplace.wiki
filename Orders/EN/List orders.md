@@ -10,6 +10,7 @@ listOrders
 # Parameters
 * start = start position for the list
 * limit = maximum number of returned values
+  * 0 = no limit => the "start" parameter is rendered useless
 * filters = list filters -> array
   * date = date filter -> array
     * from = starting date
