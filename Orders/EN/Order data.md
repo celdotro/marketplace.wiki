@@ -34,7 +34,6 @@ An object with the following attributes
 * sambata = delivery on Saturday
 * customers = customer's data -> object
   * name = customer's name
-  * customers_email_address = customer's email address
   * customers_telephone = customer's telephone
   * customer_company = personal / company name of the client
 * products = products informations -> array

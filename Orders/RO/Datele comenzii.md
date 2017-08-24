@@ -34,7 +34,6 @@ Un obiect cu urmatoarele atribute
 * sambata = livrare sambata
 * customers = datele clientului -> obiect
   * name = nume client
-  * customers_email_address = adresa de email a clientului
   * customers_telephone = telefonul clientului
   * customer_company = numele persoanei juridice / fizice a clientului
 * products = informatii referitoare la produse -> array
