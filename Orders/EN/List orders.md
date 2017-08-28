@@ -32,7 +32,6 @@ listOrders
     * null, 0 or empty string will render the filter not applicable
   * order_status = order's status
     * null, 0, **99** or empty string will render the filter not applicable
-* stauts = (optional) if added, it will only retrieve information for the specified status, otherwise it will retrieve for all statuses
 
 # Response
 An object with the following attributes

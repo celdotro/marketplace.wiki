@@ -32,7 +32,6 @@ listOrders
     * null, 0 sau sirul vid duc la neaplicarea filtrului
   * order_status = starea comenzii
     * null, 0, **99** sau sirul vid duc la neaplicarea filtrului
-* status = (optional) daca este specificat, va lista informatii pentru toate statusul specificat, altfel va lista informatii despre toate statusuruile
 
 # Raspuns
 Un obiect cu urmatoarele atribute
