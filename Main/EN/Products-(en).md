@@ -12,3 +12,5 @@ After import, a product will be submitted for approval.
 * [Delete bonus](https://github.com/celdotro/marketplace/wiki/Delete-bonus)
 * [Update data](https://github.com/celdotro/marketplace/wiki/Update-product-data)
 * [List characteristics of a category](https://github.com/celdotro/marketplace/wiki/List-characteristics-of-a-category)
+* [List filters](https://github.com/celdotro/marketplace/wiki/List-filters)
+* [List mandatory characteristics of a category](https://github.com/celdotro/marketplace/wiki/List-mandatory-charactersitics-for-a-category)

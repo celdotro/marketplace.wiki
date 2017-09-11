@@ -12,3 +12,5 @@ Dupa import, un produs va trece prin procesul de aprobare.
 * [Stergere bonus](https://github.com/celdotro/marketplace/wiki/Stergere-bonus)
 * [Actualizare date](https://github.com/celdotro/marketplace/wiki/Actualizeaza-date-produs)
 * [Listeaza caracteristicile unei categorii](https://github.com/celdotro/marketplace/wiki/Listeaza-caracteristicile-unei-categorii)
+* [Listeaza filtre](github.com/celdotro/marketplace/wiki/Listeaza-filtre)
+* [Listeaza caracteristicile obligatorii ale unei categorii](https://github.com/celdotro/marketplace/wiki/Listeaza-caracteristicile-obligatorii-ale-unei-categorii)
