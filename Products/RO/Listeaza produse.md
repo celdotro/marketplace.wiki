@@ -1,6 +1,6 @@
 # Despre
 * Returneaza datele aferente produselor al caror nume respecta un anumit tipar. Lista este limitata cu start si limit, dar contine si un camp cu numarul total de astfel de produse.
-* Indiferent de limita aleasa, vor fi afisate maxim 10 produse pe apel.
+* Indiferent de limita aleasa, vor fi afisate maxim 50 produse pe apel.
 
 # Clasa
 celmarket\Products\ProductsList
@@ -13,6 +13,15 @@ listProducts
 * limit = numarul de produse din lista
 * search = cautare in functie de nume
   * sirul de caractere va fi impartit in cuvinte si se vor cauta produsele care le contin in ordinea in care apar in sir
+* forceCount = returneaza numarul total de randuri indiferent de celelalte conditii
+* filters = array cu filtre ce vor fi aplicate produselor -> array
+  * keyword = filtreaza produsele in functie de denumire - folosit pentru compatibilitate - daca parametrul "search" contine o valoare valida, atunci acest camp va fi suprascris
+  * manufacturer = array cu numele producatorilor -> array
+    * (element din array) = numele unui producator
+  * status = array cu statusurile dorite -> array
+    * (element din array) = status (valorile posibile sunt 0 si 1)
+  * categories_id = array cu ID-urile categoriilor -> array
+    * (element din array) = ID-ul unei categorii
 
 # Raspuns
 Un obiect cu urmatoarele atribute
@@ -57,6 +66,15 @@ Un obiect cu urmatoarele atribute
         * (cheie) = denumirea caracteristicii
         * (valoare) = valorile caracteristicii -> array
           * (element din array) = o valoare a unei caracteristici
+    * weight = greutatea produsului
+    * main_image = imaginea principala
+    * manufacturer = denumirea producatorului
+    * categs = categoriile din care produsul face parte -> array
+      * (element din array) = categorie
+        * (cheie) = ID-ul categoriei
+        * (valoare) = denumirea categoriei
+    * secondary_images = imagini secundare -> array
+      * (element din array) = calea catre o imagine secundara
 * count = numarul total de produse care indeplinesc conditiile din filtru
 
 # Exemplu

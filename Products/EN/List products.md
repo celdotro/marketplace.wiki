@@ -1,6 +1,6 @@
 # About
 * Returns data for products whose name fit a pattern. The list is limited by a start and limit pair of values, but also contains a field for the total number of products that fit the filter's pattern.
-* No matter what limit is chosen, the maximum number of products that are returned for a call is 10.
+* No matter what limit is chosen, the maximum number of products that are returned for a call is 50.
 
 # Class
 celmarket\Products\ProductsList
@@ -13,6 +13,15 @@ listProducts
 * limit = maximum number of products
 * search = name based search
   * the string will be split into words and the products that contain the words in the specified order in their names will be returned
+* forceCount = return the total number of rows no matter what conditions are used
+* filters = array containing product filters -> array
+  * keyword = search product by name - only used for compatibility, if the parameter "search" has a valid value, it will replace this parameter
+  * manufacturer = array containing manufacturer names -> array
+    * (array element) = name of a manufacturer
+  * status = array containing statuses -> array
+    * (array element) = status (the only possible values are 0 and 1)
+  * categories_id = array containing the IDs of categories -> array
+    * (array element) = categoriy's ID
 
 # Response
 An object with the following attributes
@@ -56,7 +65,16 @@ An object with the following attributes
       * (key) = characteristic's name
       * (value) = characteristic's values -> array
         * (array element) = a specific value of a characteristic
-* count = total number of products whose names fit the filter'so pattern
+  * weight = product's weight
+  * main_image = product's main image
+  * manufacturer = manufacturer's name
+  * categs = categories from which the product belongs
+    * (array element) = category
+      * (key) = category's ID
+      * (value) = category's name
+  * secondary_images = secondary images -> array
+    * (array element) = path of secondary image
+* count = total number of products whose names fit the filter'so pattern (optional)
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/2.listProducts.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/2.listProducts.php)
