@@ -1,5 +1,5 @@
 # About
-Get the list of statuses for orders
+Retrieves the list of statuses for orders
 
 # Class
 celmarket\Orders\OrdersStatus
