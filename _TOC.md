@@ -61,6 +61,7 @@
   * [Listare adrese](https://github.com/celdotro/marketplace/wiki/Listare-adrese)
   * [Stergere adresa](https://github.com/celdotro/marketplace/wiki/Stergere-adresa)
   * [Actualizeaza informatiile contului](https://github.com/celdotro/marketplace/wiki/Actualizare-informatii-cont)
+  * [Listeaza informatiile contului](https://github.com/celdotro/marketplace/wiki/Listeaza-informatiile-contului)
   
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -125,3 +126,4 @@
   * [List addresses](https://github.com/celdotro/marketplace/wiki/List-addresses)
   * [Delete address](https://github.com/celdotro/marketplace/wiki/Delete-address)
   * [Update account information](https://github.com/celdotro/marketplace/wiki/Update-account-information)
+  * [List account information](https://github.com/celdotro/marketplace/wiki/List-account-information)

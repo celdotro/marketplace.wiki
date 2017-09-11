@@ -86,3 +86,4 @@ The WIKI has a 2 level structure:
   * [List addresses](https://github.com/celdotro/marketplace/wiki/List-addresses)
   * [Delete address](https://github.com/celdotro/marketplace/wiki/Delete-address)
   * [Update account information](https://github.com/celdotro/marketplace/wiki/Update-account-information)
+  * [List account information](https://github.com/celdotro/marketplace/wiki/List-account-information)

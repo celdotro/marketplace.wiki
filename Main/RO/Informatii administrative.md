@@ -10,3 +10,4 @@ Informatii generale despre interactiunea afiliatului cu Corsar Online.
 * [Listare adrese](https://github.com/celdotro/marketplace/wiki/Listare-adrese)
 * [Stergere adresa](https://github.com/celdotro/marketplace/wiki/Stergere-adresa)
 * [Actualizeaza informatiile contului](https://github.com/celdotro/marketplace/wiki/Actualizare-informatii-cont)
+* [Listeaza informatiile contului](https://github.com/celdotro/marketplace/wiki/Listeaza-informatiile-contului)
