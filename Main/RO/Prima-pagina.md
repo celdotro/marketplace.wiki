@@ -86,3 +86,4 @@ WIKI-ul este structurat pe 2 nivele:
   * [Editare adresa](https://github.com/celdotro/marketplace/wiki/Editare-adresa)
   * [Listare adrese](https://github.com/celdotro/marketplace/wiki/Listare-adrese)
   * [Stergere adresa](https://github.com/celdotro/marketplace/wiki/Stergere-adresa)
+  * [Actualizeaza informatiile contului](https://github.com/celdotro/marketplace/wiki/Actualizare-informatii-cont)
