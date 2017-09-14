@@ -1,5 +1,5 @@
 # About
-List all live products from a category.
+List all live products from a category.  
 The maximum number of retrieved results is 50.
 
 # Class
