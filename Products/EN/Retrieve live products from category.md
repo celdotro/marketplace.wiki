@@ -22,7 +22,7 @@ An object with the following attributes
     * product_name = product's name
     * pret_f = price of the product's main supplier
     * manufacturers_name = manufacturer's name
-* products_count = total number of filtered products (optional) 
+* products_count = total number of filtered products (optional - listed only when the retrieved list starts from 0) 
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/12.getLiveProductsFromCategory.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/12.getLiveProductsFromCategory.php)

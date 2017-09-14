@@ -22,7 +22,7 @@ Un obiect cu urmatoarele atribute
         * products_name = numele produsului
         * pret_f = pretul practicat de furnizorul principal
         * manufacturers_name = numele producatorului
-* product_count = numaul de produse (optional)
+* product_count = numarul de produse (optional - listat numai daca se incepe de la 0)
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/12.getLiveProductsFromCategory.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/12.getLiveProductsFromCategory.php)
