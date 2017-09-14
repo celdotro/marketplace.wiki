@@ -14,3 +14,4 @@ Din punct de vedere al **continutului** exista 2 categorii de email-uri:
 * [Preia email-urile unui client pentru o comanda](https://github.com/celdotro/marketplace/wiki/Preia-email-urile-unui-client-pentru-o-comanda)
 * [Trimite email aferent comenzii](https://github.com/celdotro/marketplace/wiki/Trimitere-email-aferent-comenzii)
 * [Trimite email personalizat aferent comenzii](https://github.com/celdotro/marketplace/wiki/Trimitere-email-personalizat-aferent-comenzii)
+* [Trimitere raport bug](https://github.com/celdotro/marketplace/wiki/Trimitere-raport-bug)
