@@ -82,7 +82,7 @@ php index.php
 Fisierul index.php contine un cuprins generat automat al directoarelor si fisierelor principale din proiect.  
 Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o colectie de exemple, nu o interfata web.  
 
-1. Gaseste urmatoarea instructiune in fisier si inlocuieste USERNAME (nume de utilizator) si PASSWORD (parola) cu cele pe care le detii       
+1. Gaseste urmatoarea instructiune in fisierul "api_include.php" si inlocuieste USERNAME (nume de utilizator) si PASSWORD (parola) cu cele pe care le detii       
     ```php
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```

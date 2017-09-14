@@ -82,7 +82,7 @@ php index.php
 The file index.php lists an automatically generated contents of the project's main folders and files.  
 The response is not optimised for browser, because this is a collection of examples, not a web interface.
 
-1. Find the following instruction in the file and replace the USERNAME and PASSWORD with your own    
+1. Find the following instruction in the file "api_include.php" and replace the USERNAME and PASSWORD with your own    
     ```php
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
