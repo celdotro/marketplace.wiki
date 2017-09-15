@@ -73,6 +73,7 @@ The WIKI has a 2 level structure:
   * [List mandatory characteristics of a category](https://github.com/celdotro/marketplace/wiki/List-mandatory-charactersitics-for-a-category)
   * [Check payment for order](https://github.com/celdotro/marketplace/wiki/Check-payment-for-order)
   * [Retrieve live products from category](https://github.com/celdotro/marketplace/wiki/Retrieve-live-products-from-category)
+  * [Add offer to existing product](https://github.com/celdotro/marketplace/wiki/Add-offer-to-existing-product)
 * [Email](https://github.com/celdotro/marketplace/wiki/Email-(EN))
   * [Predefined email list for orders](https://github.com/celdotro/marketplace/wiki/Predefined-email-list-for-orders)
   * [Get client emails for an order](https://github.com/celdotro/marketplace/wiki/Get-client-emails-for-an-order)
