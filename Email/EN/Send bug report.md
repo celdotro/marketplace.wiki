@@ -9,7 +9,7 @@ sendBugReport
 
 # Parameters
 * message = affiliate's message
-* debug = debug information
+* debug = debug information -> array (custom structure)
 
 # Response
 An object with the following attributes

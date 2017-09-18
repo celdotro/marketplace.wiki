@@ -9,7 +9,7 @@ sendBugReport
 
 # Parametri
 * message = mesajul transmis de catre afiliat
-* debug = parametrii de debug 
+* debug = parametrii de debug -> array (structura personalizata)
 
 # Raspuns
 Un obiect cu urmatoarele atribute
