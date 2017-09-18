@@ -13,6 +13,7 @@ getLiveProductsFromCategory
 * **category** = categoria selectata
 * start = pozitia de inceput
 * limit = limita maxima
+* keyword = parte a numelui produsului
 
 # Raspuns
 Un obiect cu urmatoarele atribute

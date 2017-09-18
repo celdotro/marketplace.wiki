@@ -13,6 +13,7 @@ getLiveProductsFromCategory
 * **category** = category's ID
 * start = start boundary
 * limit = maximum number of returned products
+* keyword = part of product's name
 
 # Response
 An object with the following attributes
