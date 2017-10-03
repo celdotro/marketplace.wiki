@@ -74,6 +74,7 @@ An object with the following attributes
       * (value) = category's name
   * secondary_images = secondary images -> array
     * (array element) = path of secondary image
+  * principal = whether the affiliate is principal for the product (1) or not (0)
 * count = total number of products whose names fit the filter'so pattern (optional)
 
 # Example

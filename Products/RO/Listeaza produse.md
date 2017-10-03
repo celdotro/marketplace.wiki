@@ -75,6 +75,7 @@ Un obiect cu urmatoarele atribute
         * (valoare) = denumirea categoriei
     * secondary_images = imagini secundare -> array
       * (element din array) = calea catre o imagine secundara
+    * principal = specifica daca afiliatul este principal (1) sau nu (0)
 * count = numarul total de produse care indeplinesc conditiile din filtru
 
 # Exemplu
