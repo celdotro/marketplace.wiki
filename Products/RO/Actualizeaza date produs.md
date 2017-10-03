@@ -27,6 +27,8 @@ saveProducts
     * pret_promo = pretul promotional (trebuie sa fie mai mare ca 0)
     * start = data de inceput a pretului special (mai mica decat end)
     * end = data de sfarsit a pretului special (mai mare ca start)
+    * garantie = durata garantiei pentru persoanele fizice in luni
+    * garantie_pj = durata garantiei pentru persoanele juridice in luni
 
 # Raspuns
 Un obiect cu urmatoarele atribute

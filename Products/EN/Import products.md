@@ -36,13 +36,14 @@ importProducts
             * RON = Romanian Leu
             * lei = Romanian Leu
      * garantie = duration of warranty in months
+     * garantie_pj = duration of warranty for companies in months
      * products_url = product's url
      * charact = product's characteristics -> array
        * (array element) = characteristic -> array
          * (characteristic's name) => characteristic's values -> array
            * (array element) => a value of a characteristic (new characteristics are automatically added) 
      * products_weight = product's weight
-     * products_status = product's status
+     * status = product's status
      * import_code = import code
      * products_quantity = product's quantity
      * adaos = added value

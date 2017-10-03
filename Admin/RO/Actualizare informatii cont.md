@@ -1,5 +1,5 @@
 # Despre
-Actualizeaza urmatoarele date aferente afiliatului: CIF, IBAN si numar de telefon
+Actualizeaza urmatoarele date aferente afiliatului: CIF, IBAN, numar de telefon si parola
 
 # Clasa
 celmarket\Admin\AdminAccount
@@ -12,6 +12,7 @@ updateAccountInformation
 * cif = codul de identificare fiscala / codul unuic de inregistrare
 * iban = Numarul de Cont Bancar International (IBAN)
 * telephone = numarul de telefon
+* parola = parola afiliatului
 
 # Raspuns
 Un obiect cu urmatoarele atribute

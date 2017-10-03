@@ -1,5 +1,5 @@
 # About
-Updates the following data of an affiliate: CIF, IBAN, and phone number
+Updates the following data of an affiliate: CIF, IBAN, phone number, and password
 
 # Class
 celmarket\Admin\AdminAccount
@@ -12,6 +12,7 @@ updateAccountInformation
 * cif = fiscal identification code / unique identification number
 * iban = International Bank Account Number (IBAN)
 * phone number = affiliate's phone number
+* password = affiliate's password
 
 # Response
 An object with the following attributes

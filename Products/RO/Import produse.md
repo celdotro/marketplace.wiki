@@ -35,7 +35,8 @@ importProducts
             * EUR = Euro
             * RON = Leu romanesc
             * lei = Leu romanesc
-     * garantie = durata garantiei in luni
+     * garantie = durata garantiei pentru persoanele fizice in luni
+     * garantie_pj = durata garantiei pentru persoanele juridice in luni
      * products_url = adresa url a produslui
      * products_image = imaginea produsului
      * charact = caracteristici -> array
@@ -43,7 +44,7 @@ importProducts
          * (nume caracteristica) => valori caracteristica -> array
            * (element din array) => valoare caracteristica (noile valori sunt adaugate automat)
      * products_weight = greutatea produsului
-     * products_status = statusul produsului
+     * status = statusul produsului
      * import_code = codul de import
      * products_quantity = cantitatea produsului
      * adaos = adaos comercial

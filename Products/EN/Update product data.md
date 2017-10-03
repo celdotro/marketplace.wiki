@@ -26,6 +26,8 @@ saveProducts
     * pret_promo = promotional price (must be greater than 0)
     * start = start date for special price (must be smaller than end)
     * end = end date for special price (must be greater than start)
+    * garantie = duration of warranty in months
+    * garantie_pj = duration of warranty for companies in months
 
 # Response
 An object with the following attributes
