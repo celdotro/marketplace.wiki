@@ -14,8 +14,8 @@ getBillableProducts
 Un obiect cu urmatoarele atribute
 * (atribut) = produs facturabil -> array
   * products_model = modelul produsului
-  * pret = pretul fara TVA
-  * pret_tva = pretul cu TVA
+  * pv = pretul de vanzare (fara TVA)
+  * pi = pretul de intrare
   * cantitate = cantitatea de facturat
   * categorie = denumirea categoriei produsului
 
