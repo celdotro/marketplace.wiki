@@ -12,3 +12,4 @@ General information about the affiliate's interaction with Corsar Online.
 * [Update account information](https://github.com/celdotro/marketplace/wiki/Update-account-information)
 * [List account information](https://github.com/celdotro/marketplace/wiki/List-account-information)
 * [List billable products](https://github.com/celdotro/marketplace/wiki/List-billable-products)
+* [Bill products](https://github.com/celdotro/marketplace/wiki/Bill-products)
