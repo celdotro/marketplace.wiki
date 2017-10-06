@@ -25,7 +25,7 @@ Mai jos sunt trecute informatiile relevante despre site, API si conexiunea la ma
 Namespace-ul de baza: **celmarket**
 
 ### Config
-Contine constante cu datele server-ului de API.
+Contine constante cu datele server-ului de API, precum si o metoda care permite schimbarea adresei catre serverul de demo.
 > Link: [https://github.com/celdotro/marketplace/blob/master/src/Config.php](https://github.com/celdotro/marketplace/blob/master/src/Config.php)
 
 ### Auth

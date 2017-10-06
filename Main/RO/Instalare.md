@@ -86,7 +86,11 @@ Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o col
     ```php
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
-2. Deschide urmatorul link in browser si viziteaza pagina fisierului modificat la punctul 1 (inlocuieste asteriscurile cu adresa serverului)
+2. Decide daca doresti sa folosesti serverul demo sau cel live. Daca vrei sa folosesti server-ul live, comenteaza linia de cod:
+   ```php
+   celmarket\Config::setDemo();
+   ```
+3. Deschide urmatorul link in browser si viziteaza pagina fisierului modificat la punctul 1 (inlocuieste asteriscurile cu adresa serverului)
     ```shell
     http://****/marketplace_examples/index.php
     ```

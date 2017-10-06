@@ -25,7 +25,7 @@ In this section relevant information about the site, the API and the connection 
 Main namespace: **celmarket**
 
 ### Config
-Contains constants pointing to the server's IP.  
+Contains constants pointing to the server's address and a method to easily switch to the demo server.
 > Link: [https://github.com/celdotro/marketplace/blob/master/src/Config.php](https://github.com/celdotro/marketplace/blob/master/src/Config.php)
 
 ### Auth
@@ -43,7 +43,7 @@ This is the main part of the API wrapper.
      1. Data received via the 3rd parameter as the request's body
      2. Token used for bearer type authorization header
   4. Processes the response in order to throw relevant exception messages or return the correctly formed response
->Link: [https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php](https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php)
+> Link: [https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php](https://github.com/celdotro/marketplace/blob/master/src/Dispatcher.php)
 
 ### Action and method namespaces
 Actions are sub-namespaces and folders in the project's structure that contain multiple files, each one describing a class that groups relevant methods.    

@@ -86,6 +86,10 @@ The response is not optimised for browser, because this is a collection of examp
     ```php
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
+2. Decide whether to use the live or demo server. If the live server is chosen, then comment out the line containing:
+   ```php
+   celmarket\Config::setDemo();
+   ```
 2. Open the following link in the browser and choose the page that corresponds to the file modified in the 1st step (change the asterisks with the server's address)
     ```
     http://****/marketplace_examples/index.php
