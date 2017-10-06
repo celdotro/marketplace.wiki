@@ -1,0 +1,25 @@
+# About
+Bills available products
+* **WARNING**: If more there is an attempt to bill more than the available quantity for any product, the operation will fail
+* **WARNING**: Discounts will be billed in full
+
+# Class
+celmarket\Admin\AdminReports
+
+# Method
+billProducts
+
+# Parameters
+* (array) = products to bill
+  * (array element) = product
+    * products_model = product's model
+    * pv = sales price
+    * pi = entry price
+    * cantitate = billed quantity
+
+# Response
+An object with the following attributes
+* success = 1 - operation was successful
+
+# Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/11.billProducts.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/11.billProducts.php)
