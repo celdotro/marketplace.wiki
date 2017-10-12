@@ -15,6 +15,10 @@ Un obiect cu urmatoarele atribute
 * IBAN = codul IBAN
 * CIF = codul CIF / CUI
 * telefon = numarul de telefon
+* bank = denumirea bancii (daca banca se afla in lista implicita de banci, atunci ea va fi extrasa automat din IBAN)
+* fullName = denumirea completa a firmei (includeti SC, SA, SRL etc.)
+* hqAddress = adresa sediului
+* description = descrierea firmei
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/9.getAccountInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/9.getAccountInformation.php)
