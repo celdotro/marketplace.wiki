@@ -32,6 +32,8 @@ An object with the following attributes
 * kg = number of kilograms
   * -1 = envelope
 * sambata = delivery on Saturday
+* id_adresa_afiliat = affiliate's address ID
+* source = order's originating site
 * customers = customer's data -> object
   * name = customer's name
   * customers_telephone = customer's telephone

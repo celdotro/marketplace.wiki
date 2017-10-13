@@ -32,6 +32,8 @@ Un obiect cu urmatoarele atribute
 * kg = numar de kilograme
   * -1 = se livreaza sub forma unui plic
 * sambata = livrare sambata
+* id_adresa_afiliat = ID-ul adresei afiliatului
+* source = site-ul de origine al comenzii
 * customers = datele clientului -> obiect
   * name = nume client
   * customers_telephone = telefonul clientului
