@@ -44,7 +44,6 @@ Un obiect cu urmatoarele atribute
     * list = lista cu comenzi -> array
       * (element din array) = comanda care indeplineste conditiile din filtru -> obiect
         * customer_company = numele persoanei juridice / fizice a clientului
-        * customers_telephone = telefonul clientului
         * data = data comenzii
         * ora = ora comenzii
         * mod_plata = modul de plata

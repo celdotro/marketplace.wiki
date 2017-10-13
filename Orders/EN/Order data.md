@@ -36,7 +36,6 @@ An object with the following attributes
 * source = order's originating site
 * customers = customer's data -> object
   * name = customer's name
-  * customers_telephone = customer's telephone
   * customer_company = personal / company name of the client
 * products = products informations -> array
   * (array element) = product's data -> object

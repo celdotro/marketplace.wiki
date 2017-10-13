@@ -36,7 +36,6 @@ Un obiect cu urmatoarele atribute
 * source = site-ul de origine al comenzii
 * customers = datele clientului -> obiect
   * name = nume client
-  * customers_telephone = telefonul clientului
   * customer_company = numele persoanei juridice / fizice a clientului
 * products = informatii referitoare la produse -> array
   * (element din array) = date ale unui produs -> obiect

@@ -44,7 +44,6 @@ An object with the following attributes
     * list = orders list -> array
       * (array element) = an order that fits the filter conditions -> object
         * customer_company = company / personal name of the client
-        * customers_telephone = client's phone
         * data = order date
         * ora = order hour
         * mod_plata = payment method
