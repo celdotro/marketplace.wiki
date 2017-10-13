@@ -16,6 +16,8 @@ billProducts
     * pv = sales price
     * pi = entry price
     * cantitate = billed quantity
+    * sr = invoice's series
+    * nr = invoice's number
 
 # Response
 An object with the following attributes

@@ -16,6 +16,8 @@ billProducts
     * pv = pretul de vanzare
     * pi = pretul de intrare
     * cantitate = cantitatea de facturat
+    * sr = seria facturii
+    * nr = numarul facturii
 
 # Raspuns
 Un obiect cu urmatoarele atribute
