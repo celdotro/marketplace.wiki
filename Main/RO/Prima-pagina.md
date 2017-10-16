@@ -81,6 +81,8 @@ WIKI-ul este structurat pe 2 nivele:
     * [Trimite email aferent comenzii](https://github.com/celdotro/marketplace/wiki/Trimitere-email-aferent-comenzii)
     * [Trimite email personalizat aferent comenzii](https://github.com/celdotro/marketplace/wiki/Trimitere-email-personalizat-aferent-comenzii)
     * [Trimitere raport bug](https://github.com/celdotro/marketplace/wiki/Trimitere-raport-bug)
+    * [Preia email-urile pentru produse](https://github.com/celdotro/marketplace/wiki/Preia-email-urile-despre-produse)
+    * [Raspunde email-ului unui produs](https://github.com/celdotro/marketplace/wiki/Raspunde-email-ului-unui-produs)
 * [Informatii administrative](https://github.com/celdotro/marketplace/wiki/Informatii-administrative)
   * [Date plati facturi](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)
   * [Date plati pentru o factura](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)

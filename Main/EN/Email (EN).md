@@ -15,3 +15,5 @@ According to their **contents**, emails can be split into 2 categories:
 * [Send predefined order email](https://github.com/celdotro/marketplace/wiki/Send-predefined-order-email)
 * [Send custom order email](https://github.com/celdotro/marketplace/wiki/Send-custom-order-email)
 * [Send bug report](https://github.com/celdotro/marketplace/wiki/Send-bug-report)
+* [Retrieve products emails](https://github.com/celdotro/marketplace/wiki/Retrieve-products-emails)
+* [Answer a specific email for a product](https://github.com/celdotro/marketplace/wiki/Answer-a-specific-email-for-a-product)
