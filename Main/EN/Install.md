@@ -94,3 +94,11 @@ The response is not optimised for browser, because this is a collection of examp
     ```
     http://****/marketplace_examples/index.php
     ```
+    
+# marketplace.wiki
+In order to clone this wiki, use:
+    ```shell
+    https://github.com/celdotro/marketplace.wiki
+    ```
+You can read the files as they are or with a Markdown interpreter.
+It is recommended though to not clone it and read it directly from github.

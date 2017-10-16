@@ -91,6 +91,14 @@ Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o col
    celmarket\Config::setDemo();
    ```
 3. Deschide urmatorul link in browser si viziteaza pagina fisierului modificat la punctul 1 (inlocuieste asteriscurile cu adresa serverului)
-    ```shell
+    ```
     http://****/marketplace_examples/index.php
     ```
+    
+# marketplace.wiki
+Pentru a clona acest wiki, folositi:
+    ```shell
+    https://github.com/celdotro/marketplace.wiki
+    ```
+Puteti citi fiserele asa cum sunt sau cu ajutorul unui interpretor de Markdown. 
+Cu toate acestea, este recomandat sa nu clonati acest wiki, ci sa-l cititi direct de pe github. 

@@ -15,7 +15,7 @@ Mai jos sunt trecute informatiile relevante despre site, API si conexiunea la ma
 ### API
 * **Avantajul** API-ului este de a putea primi date direct din sistemul dumneavoastra. De asemenea, folosind API-ul pe un server detinut de dumneavoastra, puteti gestiona accesul angajatilor, astfel incat se va putea partaja acelasi token de autentificare. Motivul principal pentru care a fost scris API wrapper-ul este ca acesta sa fie integrat in software-ul dumneavoastra astfel incat procesele sa poata fi automatizate, dar si pentru ca mai multi angajati sa-l poata folosi in acelasi timp. 
 * **Dezavantajul** API-ului este acela de a fi nevoie de o persoana cu cunostinte de programare pentru a putea face legatura dintre datele si procesele firmei dumneavoastra si marketplace.
-### Testare
+### Demo
 * Pentru a usura procesul de testare, in fiecare minut (conform timpului masurat de server) se vor aproba/respinge automat toate produsele introduse prin intermediul unui cont de test. Regula de aprobare este urmatoarea:
   * pret <= 5000 = aproba
   * pret > 5000 = respinge
