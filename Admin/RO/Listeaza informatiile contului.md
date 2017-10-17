@@ -19,6 +19,10 @@ Un obiect cu urmatoarele atribute
 * fullName = denumirea completa a firmei (includeti SC, SA, SRL etc.)
 * hqAddress = adresa sediului
 * description = descrierea firmei
+* commission_categories = comisionul fiecarei categorii -> array
+  * name = numele categoriei
+  * commission = comisionul categoriei
+  * children = copiii categoriei -> array
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/9.getAccountInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/9.getAccountInformation.php)
