@@ -15,3 +15,4 @@ Comenzile sunt preluate automat, contin unul sau mai multe produse si pe baza lo
   * [Verifica plata pentru comanda](https://github.com/celdotro/marketplace/wiki/Verifica-plata-pentru-comanda)
   * [Reactiveaza comanda](https://github.com/celdotro/marketplace/wiki/Reactiveaza-comanda)
   * [Preluare lista statusuri pentru comenzi](https://github.com/celdotro/marketplace/wiki/Preluare-lista-de-statusuri-pentru-comenzi)
+  * [Actualizare SN](https://github.com/celdotro/marketplace/wiki/Actualizare-SN)

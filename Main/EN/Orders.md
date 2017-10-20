@@ -15,3 +15,4 @@ Orders are automatically imported, contain one or more products and represent th
   * [Check payment for order](https://github.com/celdotro/marketplace/wiki/Check-payment-for-order)
   * [Reactivate order](https://github.com/celdotro/marketplace/wiki/Reactivate-order)
   * [Retrieve list of statuses for orders](https://github.com/celdotro/marketplace/wiki/Get-status-list-for-orders)
+  * [Update SN](https://github.com/celdotro/marketplace/wiki/Update-SN)
