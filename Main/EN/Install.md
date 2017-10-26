@@ -74,6 +74,10 @@ More information about the project and its file structure: [https://github.com/c
     ```shell
     php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
     ```
+3. Decide whether to use the live or demo server. If the live server is chosen, then comment out the line containing:
+   ```php
+   celmarket\Config::setDemo();
+   ```
 The file index.php lists an automatically generated contents of the project's main folders and files.
 ```
 php index.php
@@ -90,7 +94,7 @@ The response is not optimised for browser, because this is a collection of examp
    ```php
    celmarket\Config::setDemo();
    ```
-2. Open the following link in the browser and choose the page that corresponds to the file modified in the 1st step (change the asterisks with the server's address)
+3. Open the following link in the browser and choose the page that corresponds to the file modified in the 1st step (change the asterisks with the server's address)
     ```
     http://****/marketplace_examples/index.php
     ```

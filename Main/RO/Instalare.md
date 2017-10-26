@@ -74,6 +74,10 @@ Mai multe informatii despre proiect si structura fisierelor: [https://github.com
     ```shell
     php /PATH_TO_PROJECT/Orders/1.getOrdersSummary.php
     ```
+3. Decide daca doresti sa folosesti serverul demo sau cel live. Daca vrei sa folosesti server-ul live, comenteaza linia de cod:
+   ```php
+   celmarket\Config::setDemo();
+   ```
 Fisierul index.php contine un cuprins generat automat al directoarelor si fisierelor principale din proiect. Pentru accesare, rulati:
 ```shell
 php index.php
