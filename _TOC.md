@@ -71,6 +71,7 @@
   * [Listeaza informatiile contului](https://github.com/celdotro/marketplace/wiki/Listeaza-informatiile-contului)
   * [Listeaza produsele facturabile](https://github.com/celdotro/marketplace/wiki/Listeaza-produsele-facturabile)
   * [Factureaza produse](https://github.com/celdotro/marketplace/wiki/Factureaza-produse)
+  * [Preia cererile de service](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-service)
   
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -144,3 +145,4 @@
   * [List account information](https://github.com/celdotro/marketplace/wiki/List-account-information)
   * [List billable products](https://github.com/celdotro/marketplace/wiki/List-billable-products)
   * [Bill products](https://github.com/celdotro/marketplace/wiki/Bill-products)
+  * [Retrieve service requests](https://github.com/celdotro/marketplace/wiki/Retrieve-service-requests)

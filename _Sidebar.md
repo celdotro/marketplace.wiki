@@ -69,4 +69,5 @@
   * Actualizeaza informatiile contului [[RO](https://github.com/celdotro/marketplace/wiki/Actualizare-informatii-cont)] | Update account information [[EN](https://github.com/celdotro/marketplace/wiki/Update-account-information)]
   * Listeaza informatiile contului [[RO](https://github.com/celdotro/marketplace/wiki/Listeaza-informatiile-contului)] | List account information [[EN](https://github.com/celdotro/marketplace/wiki/List-account-information)]
   * Listeaza produsele facturabile [[RO](https://github.com/celdotro/marketplace/wiki/Listeaza-produsele-facturabile)] | List billable products [[EN](https://github.com/celdotro/marketplace/wiki/List-billable-products)]
-  * Factureaza produse [[RO](https://github.com/celdotro/marketplace/wiki/Factureaza-produse)] | Bill products [[EN](https://github.com/celdotro/marketplace/wiki/Bill-products)] 
+  * Factureaza produse [[RO](https://github.com/celdotro/marketplace/wiki/Factureaza-produse)] | Bill products [[EN](https://github.com/celdotro/marketplace/wiki/Bill-products)]
+  * Preia cererile de service [[RO](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-service)] | Retrieve service requests [[EN](https://github.com/celdotro/marketplace/wiki/Retrieve-service-requests)] 

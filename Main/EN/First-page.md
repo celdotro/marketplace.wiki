@@ -95,3 +95,4 @@ The WIKI has a 2 level structure:
   * [List account information](https://github.com/celdotro/marketplace/wiki/List-account-information)
   * [List billable products](https://github.com/celdotro/marketplace/wiki/List-billable-products)
   * [Bill products](https://github.com/celdotro/marketplace/wiki/Bill-products)
+  * [Retrieve service requests](https://github.com/celdotro/marketplace/wiki/Retrieve-service-requests)

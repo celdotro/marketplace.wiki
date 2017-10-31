@@ -13,3 +13,4 @@ Informatii generale despre interactiunea afiliatului cu Corsar Online.
 * [Listeaza informatiile contului](https://github.com/celdotro/marketplace/wiki/Listeaza-informatiile-contului)
 * [Listeaza produsele facturabile](https://github.com/celdotro/marketplace/wiki/Listeaza-produsele-facturabile)
 * [Factureaza produse](https://github.com/celdotro/marketplace/wiki/Factureaza-produse)
+* [Preia cererile de service](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-service)
