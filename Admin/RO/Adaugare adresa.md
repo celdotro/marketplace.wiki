@@ -15,6 +15,7 @@ addAddress
 Un obiect cu urmatoarele atribute
 * id = ID-ul noii adrese
 * address = adresa obtinuta prin intermediul API-ului de la Google Maps
+* courier = curierul folosit
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/4.addAddress.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/4.addAddress.php)

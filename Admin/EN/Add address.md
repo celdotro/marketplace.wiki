@@ -15,6 +15,7 @@ addAddress
 An object with the following attributes
 * id = ID number of the new address
 * address = address provided by Google Maps API
+* courier = used courier
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/4.addAddress.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/4.addAddress.php)
