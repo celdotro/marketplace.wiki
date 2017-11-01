@@ -13,7 +13,6 @@ addAddress
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* id = ID-ul noii adrese
 * address = adresa obtinuta prin intermediul API-ului de la Google Maps
 * courier = curierul folosit
 

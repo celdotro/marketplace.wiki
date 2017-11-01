@@ -13,7 +13,6 @@ addAddress
 
 # Response
 An object with the following attributes
-* id = ID number of the new address
 * address = address provided by Google Maps API
 * courier = used courier
 
