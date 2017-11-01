@@ -12,6 +12,7 @@ editAddress
 # Parameters
 * id = ID of the address to be edited
 * address = new pick-up address
+* courier = new courier
 
 # Response
 An object with the following attributes
