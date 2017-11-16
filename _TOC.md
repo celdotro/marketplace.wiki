@@ -71,6 +71,9 @@
   * [Listeaza produsele facturabile](https://github.com/celdotro/marketplace/wiki/Listeaza-produsele-facturabile)
   * [Factureaza produse](https://github.com/celdotro/marketplace/wiki/Factureaza-produse)
   * [Preia cererile de service](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-service)
+  * [Preia taxa de transport](https://github.com/celdotro/marketplace/wiki/Preia-taxa-de-transport)
+  * [Actualizeaza taxa de transport](https://github.com/celdotro/marketplace/wiki/Actualizeaza-taxa-de-transport)
+  * [Actualizare in grup a taxelor de transport](https://github.com/celdotro/marketplace/wiki/Actualizare-in-grup-a-taxelor-de-transport)
   
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -144,3 +147,6 @@
   * [List billable products](https://github.com/celdotro/marketplace/wiki/List-billable-products)
   * [Bill products](https://github.com/celdotro/marketplace/wiki/Bill-products)
   * [Retrieve service requests](https://github.com/celdotro/marketplace/wiki/Retrieve-service-requests)
+  * [Retrieve transport tax](https://github.com/celdotro/marketplace/wiki/Get-transport-tax)
+  * [Update transport tax](https://github.com/celdotro/marketplace/wiki/Update-transport-tax)
+  * [Bulk update transport taxes](https://github.com/celdotro/marketplace/wiki/Bulk-update-transport-taxes)

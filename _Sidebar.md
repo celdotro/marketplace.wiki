@@ -70,4 +70,7 @@
   * Listeaza informatiile contului [[RO](https://github.com/celdotro/marketplace/wiki/Listeaza-informatiile-contului)] | List account information [[EN](https://github.com/celdotro/marketplace/wiki/List-account-information)]
   * Listeaza produsele facturabile [[RO](https://github.com/celdotro/marketplace/wiki/Listeaza-produsele-facturabile)] | List billable products [[EN](https://github.com/celdotro/marketplace/wiki/List-billable-products)]
   * Factureaza produse [[RO](https://github.com/celdotro/marketplace/wiki/Factureaza-produse)] | Bill products [[EN](https://github.com/celdotro/marketplace/wiki/Bill-products)]
-  * Preia cererile de service [[RO](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-service)] | Retrieve service requests [[EN](https://github.com/celdotro/marketplace/wiki/Retrieve-service-requests)] 
+  * Preia cererile de service [[RO](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-service)] | Retrieve service requests [[EN](https://github.com/celdotro/marketplace/wiki/Retrieve-service-requests)]
+  * Preia taxa de transport [[RO](https://github.com/celdotro/marketplace/wiki/Preia-taxa-de-transport)] | Retrieve transport tax[[EN](https://github.com/celdotro/marketplace/wiki/Get-transport-tax)]
+  * Actualizeaza taxa de transport [[RO](https://github.com/celdotro/marketplace/wiki/Actualizeaza-taxa-de-transport)] | Update transport tax[[EN](https://github.com/celdotro/marketplace/wiki/Update-transport-tax)]
+  * Actualizare in grup a taxelor de transport [[RO](https://github.com/celdotro/marketplace/wiki/Actualizare-in-grup-a-taxelor-de-transport)] | Bulk update transport taxes [[EN](https://github.com/celdotro/marketplace/wiki/Bulk-update-transport-taxes)]
