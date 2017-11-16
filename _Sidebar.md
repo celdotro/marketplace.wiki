@@ -14,7 +14,7 @@
   * Eliminare produs din campanie [[RO](https://github.com/celdotro/marketplace/wiki/Eliminare-produs-din-campanie)] | Remove product from campaign [[EN](https://github.com/celdotro/marketplace/wiki/Remove-Product-from-Campaign)]
   * Listare campanii active [[RO](https://github.com/celdotro/marketplace/wiki/Listare-campanii-active)] | List active campaigns [[EN](https://github.com/celdotro/marketplace/wiki/List-Active-Campaigns)]
 * Facturi [[RO](https://github.com/celdotro/marketplace/wiki/Facturi-(ro))] | Invoices [[EN](https://github.com/celdotro/marketplace/wiki/Invoices-(en))]
-  * Generare factura [[RO](https://github.com/celdotro/marketplace/wiki/Generare-factura)] | Generate invoice [[EN](https://github.com/celdotro/marketplace/wiki/Generate-invoice)]
+  * Adaugare factura [[RO](https://github.com/celdotro/marketplace/wiki/Adaugare-factura)] | Add invoice [[EN](https://github.com/celdotro/marketplace/wiki/Add-invoice)]
   * Printare factura [[RO](https://github.com/celdotro/marketplace/wiki/Printare-factura)] | Print invoice [[EN](https://github.com/celdotro/marketplace/wiki/Print-Invoice)]
   * Stergere factura [[RO](https://github.com/celdotro/marketplace/wiki/Stergere-factura)] | Remove invoice [[EN](https://github.com/celdotro/marketplace/wiki/Remove-Invoice)]
 * Comenzi [[RO](https://github.com/celdotro/marketplace/wiki/Comenzi)] | Orders [[EN](https://github.com/celdotro/marketplace/wiki/Orders)]
