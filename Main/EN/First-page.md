@@ -98,3 +98,5 @@ The WIKI has a 2 level structure:
   * [Retrieve transport tax](https://github.com/celdotro/marketplace/wiki/Get-transport-tax)
   * [Update transport tax](https://github.com/celdotro/marketplace/wiki/Update-transport-tax)
   * [Bulk update transport taxes](https://github.com/celdotro/marketplace/wiki/Bulk-update-transport-taxes)
+  * [Update delivery information](https://github.com/celdotro/marketplace/wiki/Update-delivery-information)
+  * [Get delivery information](https://github.com/celdotro/marketplace/wiki/Get-delivery-information)

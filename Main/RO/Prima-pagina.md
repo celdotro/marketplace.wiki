@@ -99,3 +99,5 @@ WIKI-ul este structurat pe 2 nivele:
   * [Preia taxa de transport](https://github.com/celdotro/marketplace/wiki/Preia-taxa-de-transport)
   * [Actualizeaza taxa de transport](https://github.com/celdotro/marketplace/wiki/Actualizeaza-taxa-de-transport)
   * [Actualizare in grup a taxelor de transport](https://github.com/celdotro/marketplace/wiki/Actualizare-in-grup-a-taxelor-de-transport)
+  * [Actualizeaza informatiile livrarii](https://github.com/celdotro/marketplace/wiki/Actualizeaza-informatiile-livrarii)
+  * [Preia informatii despre livrare](https://github.com/celdotro/marketplace/wiki/Preia-informatii-despre-livrare)
