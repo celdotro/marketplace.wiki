@@ -10,7 +10,7 @@ updateTransportTax
 # Parameters
 * id = category's ID
 * newValue = new tax value
-* newLimit = new tax limit 
+* impusa = tax is used without regard to the minimum sum
 
 # Response
 An object with the following attributes

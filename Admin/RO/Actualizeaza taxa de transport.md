@@ -10,7 +10,7 @@ AdminInformation
 # Parametri
 * id = ID-ul categoriei
 * newValue = noua valoare a taxei
-* newLimit = noua limita a taxei
+* impusa = taxa este impusa indiferent de cantitate
 
 # Raspuns
 Un obiect cu urmatoarele atribute
