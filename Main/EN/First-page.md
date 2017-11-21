@@ -59,6 +59,7 @@ The WIKI has a 2 level structure:
   * [List](https://github.com/celdotro/marketplace/wiki/List-pages)
   * [Save](https://github.com/celdotro/marketplace/wiki/Save-pages)
   * [Remove](https://github.com/celdotro/marketplace/wiki/Remove-page)
+  * [Status](https://github.com/celdotro/marketplace/wiki/AWB-Status)
 * [Products](https://github.com/celdotro/marketplace/wiki/Products-(en))
   * [List categories](https://github.com/celdotro/marketplace/wiki/List-categories)
   * [List products](https://github.com/celdotro/marketplace/wiki/List-products)

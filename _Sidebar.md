@@ -5,6 +5,7 @@
   * Adaugare [[RO](https://github.com/celdotro/marketplace/wiki/Creare-AWB)] | Import [[EN](https://github.com/celdotro/marketplace/wiki/AWB-Import)]
   * Stergere [[RO](https://github.com/celdotro/marketplace/wiki/Stergere-AWB)] | Delete [[EN](https://github.com/celdotro/marketplace/wiki/AWB-Delete)]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/Listare-AWB)] | Print [[EN](https://github.com/celdotro/marketplace/wiki/AWB-Print)]
+  * Status  [[RO](https://github.com/celdotro/marketplace/wiki/Status-AWB)] | Status [[EN](https://github.com/celdotro/marketplace/wiki/AWB-Status)]
 * Campanii [[RO](https://github.com/celdotro/marketplace/wiki/Campanii-(ro))] | Campaigns [[EN](https://github.com/celdotro/marketplace/wiki/Campaigns-(en))]
   * Adaugare campanie [[RO](https://github.com/celdotro/marketplace/wiki/Adaugare-campanie)] | Add campaign [[EN](https://github.com/celdotro/marketplace/wiki/Add-Campaign)]
   * Salvare campanie [[RO](https://github.com/celdotro/marketplace/wiki/Salvare-campanie)] | Save campaign [[EN](https://github.com/celdotro/marketplace/wiki/Save-Campaign)]

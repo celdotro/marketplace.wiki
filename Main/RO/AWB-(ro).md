@@ -5,3 +5,4 @@ AWB-urile (air waybill) sunt folosite de curieri pentru a tine evidenta coletelo
 * [Adaugare](https://github.com/celdotro/marketplace/wiki/Creare-AWB)
 * [Stergere](https://github.com/celdotro/marketplace/wiki/Stergere-AWB)
 * [Listare](https://github.com/celdotro/marketplace/wiki/Listare-AWB)
+* [Status](https://github.com/celdotro/marketplace/wiki/Status-AWB)
