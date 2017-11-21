@@ -19,3 +19,4 @@ Informatii generale despre interactiunea afiliatului cu Corsar Online.
 * [Actualizare in grup a taxelor de transport](https://github.com/celdotro/marketplace/wiki/Actualizare-in-grup-a-taxelor-de-transport)
 * [Actualizeaza informatiile livrarii](https://github.com/celdotro/marketplace/wiki/Actualizeaza-informatiile-livrarii)
 * [Preia informatii despre livrare](https://github.com/celdotro/marketplace/wiki/Preia-informatii-despre-livrare)
+* [Seteaza gata de livrare](https://github.com/celdotro/marketplace/wiki/Seteaza-gata-de-livrare)

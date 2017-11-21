@@ -76,6 +76,7 @@
   * [Actualizare in grup a taxelor de transport](https://github.com/celdotro/marketplace/wiki/Actualizare-in-grup-a-taxelor-de-transport)
   * [Actualizeaza informatiile livrarii](https://github.com/celdotro/marketplace/wiki/Actualizeaza-informatiile-livrarii)
   * [Preia informatii despre livrare](https://github.com/celdotro/marketplace/wiki/Preia-informatii-despre-livrare)
+  * [Seteaza gata de livrare](https://github.com/celdotro/marketplace/wiki/Seteaza-gata-de-livrare)
 
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -154,3 +155,4 @@
   * [Bulk update transport taxes](https://github.com/celdotro/marketplace/wiki/Bulk-update-transport-taxes)
   * [Update delivery information](https://github.com/celdotro/marketplace/wiki/Update-delivery-information)
   * [Get delivery information](https://github.com/celdotro/marketplace/wiki/Get-delivery-information)
+  * [Set as ready for delivery](https://github.com/celdotro/marketplace/wiki/Set-order-as-ready-for-delivery)

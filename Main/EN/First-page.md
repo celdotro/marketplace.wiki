@@ -100,3 +100,4 @@ The WIKI has a 2 level structure:
   * [Bulk update transport taxes](https://github.com/celdotro/marketplace/wiki/Bulk-update-transport-taxes)
   * [Update delivery information](https://github.com/celdotro/marketplace/wiki/Update-delivery-information)
   * [Get delivery information](https://github.com/celdotro/marketplace/wiki/Get-delivery-information)
+  * [Set as ready for delivery](https://github.com/celdotro/marketplace/wiki/Set-order-as-ready-for-delivery)
