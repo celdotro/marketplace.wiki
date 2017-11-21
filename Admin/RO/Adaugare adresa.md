@@ -10,6 +10,9 @@ addAddress
 
 # Parametri
 * address = noua adresa
+* id_curier = ID-ul curierului (optional)
+  * 0 = FAN Courier
+  * 1 = NemoExpress
 
 # Raspuns
 Un obiect cu urmatoarele atribute

@@ -10,6 +10,9 @@ addAddress
 
 # Parameters
 * address = new pick-up address
+* id_curier = courier's ID (optional)
+  * 0 = FAN Courier
+  * 1 = NemoExpress
 
 # Response
 An object with the following attributes

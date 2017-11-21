@@ -12,7 +12,7 @@ editAddress
 # Parametri
 * id = ID-ul adresei ce va fi editata
 * address = noua adresa
-* courier = noul curier
+* id_curier = noul ID al curierului
 
 # Raspuns
 Un obiect cu urmatoarele atribute
