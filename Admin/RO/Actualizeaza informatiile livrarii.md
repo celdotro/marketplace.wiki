@@ -1,9 +1,5 @@
 # Despre
-<<<<<<< HEAD
 Actualizeaza informatiile referitoare la taxele percepute pentru livrare
-=======
-Actualizeaza informatiil referitoare la taxele percepute pentru livrare
->>>>>>> 2eb78a16b6cb9e0988e7407e9e1708d5625d26a4
 
 # Clasa
 celmarket\Admin\AdminInformation
