@@ -1,0 +1,25 @@
+# Despre
+* Preia produsele live pe categorii
+
+# Clasa
+celmarket\Products\ProductsList
+
+# Metoda
+getLiveProductsCategory
+
+# Parametri
+* (niciun parametru)
+
+# Raspuns
+Un obiect cu urmatoarele atribute
+* categories = arborele de categorii => array
+   * (element din array) = categorie de prim nivel
+      * cheie = nume
+      * valoare = subcategorii => obiect
+         * nume = ID-ul categoriei
+         * valoare = denumirea categoriei
+* exception = categorii exceptionale => array
+   * (element din array) = categorie
+
+# Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/14.getLiveProductsCategory.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/14.getLiveProductsCategory.php)

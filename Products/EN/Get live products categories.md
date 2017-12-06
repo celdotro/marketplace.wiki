@@ -1,0 +1,25 @@
+# About
+* Get live products for each category
+
+# Class
+celmarket\Products\ProductsList
+
+# Method
+getLiveProductsCategory
+
+# Parameters
+* (none)
+
+# Response
+An object with the following attributes
+* categories = categories tree => array
+   * (array element) = first level category
+      * key = name
+      * value = sub-categories => object
+         * name = category's ID
+         * value = category's name
+* exception = exception categories => array
+   * (array element) = category
+
+# Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/14.getLiveProductsCategory.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/14.getLiveProductsCategory.php)
