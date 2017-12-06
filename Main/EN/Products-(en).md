@@ -16,3 +16,4 @@ After import, a product will be submitted for approval.
 * [List mandatory characteristics of a category](https://github.com/celdotro/marketplace/wiki/List-mandatory-charactersitics-for-a-category)
 * [Retrieve live products from category](https://github.com/celdotro/marketplace/wiki/Retrieve-live-products-from-category)
 * [Add offer to existing product](https://github.com/celdotro/marketplace/wiki/Add-offer-to-existing-product)
+* [Get live products categories](https://github.com/celdotro/marketplace/wiki/Get-live-products-categories)

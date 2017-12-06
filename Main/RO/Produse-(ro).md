@@ -16,3 +16,4 @@ Dupa import, un produs va trece prin procesul de aprobare.
 * [Listeaza caracteristicile obligatorii ale unei categorii](https://github.com/celdotro/marketplace/wiki/Listeaza-caracteristicile-obligatorii-ale-unei-categorii)
 * [Preluare produse live din categorie](https://github.com/celdotro/marketplace/wiki/Preluare-produse-live-din-categorie)
 * [Adauga o noua oferta unui produs existent](https://github.com/celdotro/marketplace/wiki/Adauga-o-noua-oferta-unui-produs-existent)
+* [Preia produsele live pe categorii](https://github.com/celdotro/marketplace/wiki/Preia-produsele-live-pe-categorii)
