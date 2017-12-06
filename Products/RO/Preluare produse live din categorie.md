@@ -1,6 +1,7 @@
 # Despre
-Listeaza produsele live dintr-o categorie precizata prin parametru.  
-Numarul maxim de produse preluate este 50.
+* Listeaza produsele live dintr-o categorie precizata prin parametru
+* Produsele apartin Corsar Online sau altor afiliatia
+* Numarul maxim de produse preluate este 50
 
 # Clasa
 celmarket\Products\ProductsList

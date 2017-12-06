@@ -1,6 +1,7 @@
 # About
-List all live products from a category.  
-The maximum number of retrieved results is 50.
+* List all live products from a category
+* Products belong to Corsar Online or other affiliates
+* The maximum number of retrieved results is 50
 
 # Class
 celmarket\Products\ProductsList
