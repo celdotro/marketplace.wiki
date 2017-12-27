@@ -1,0 +1,18 @@
+# About
+* Marks all notifications as read
+
+# Class
+celmarket\Admin\AdminAccount
+
+# Method
+markAllAsSeen
+
+# Parameters
+* (none)
+
+# Response
+An object with the following attributes
+* success = 1 - operation was successfully executed
+
+# Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/22.markAllAsSeen.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/22.markAllAsSeen.php)
