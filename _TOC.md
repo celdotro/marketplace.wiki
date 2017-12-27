@@ -79,6 +79,10 @@
   * [Actualizeaza informatiile livrarii](https://github.com/celdotro/marketplace/wiki/Actualizeaza-informatiile-livrarii)
   * [Preia informatii despre livrare](https://github.com/celdotro/marketplace/wiki/Preia-informatii-despre-livrare)
   * [Seteaza gata de livrare](https://github.com/celdotro/marketplace/wiki/Seteaza-gata-de-livrare)
+  * [Preia notificarile](https://github.com/celdotro/marketplace/wiki/Preia-notificari)
+  * [Marcheaza notificare drept citita](https://github.com/celdotro/marketplace/wiki/Marcheaza-drept-citita)
+  * [Preia date despre afiliat](https://github.com/celdotro/marketplace/wiki/Preia-date-despre-afiliat)
+  * [Marcheaza toate notificarile drept citite](https://github.com/celdotro/marketplace/wiki/Marcheaza-toate-ca-fiind-citite)
 
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -160,3 +164,7 @@
   * [Update delivery information](https://github.com/celdotro/marketplace/wiki/Update-delivery-information)
   * [Get delivery information](https://github.com/celdotro/marketplace/wiki/Get-delivery-information)
   * [Set as ready for delivery](https://github.com/celdotro/marketplace/wiki/Set-order-as-ready-for-delivery)
+  * [Get notifications](https://github.com/celdotro/marketplace/wiki/Get-notifications)
+  * [Mark as seen](https://github.com/celdotro/marketplace/wiki/Mark-as-seen)
+  * [Get affiliate's data](https://github.com/celdotro/marketplace/wiki/Get-affiliate-data)
+  * [Mark all as read](https://github.com/celdotro/marketplace/wiki/Mark-all-as-read)

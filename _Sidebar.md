@@ -79,3 +79,7 @@
   * Actualizeaza informatiile livrarii [[RO](https://github.com/celdotro/marketplace/wiki/Actualizeaza-informatiile-livrarii)] | Update delivery information [[EN](https://github.com/celdotro/marketplace/wiki/Update-delivery-information)]
   * Preia informatii despre livrare [[RO](https://github.com/celdotro/marketplace/wiki/Preia-informatii-despre-livrare)] | Get delivery information [[EN](https://github.com/celdotro/marketplace/wiki/Get-delivery-information)]
   * Seteaza gata de livrare [[RO](https://github.com/celdotro/marketplace/wiki/Seteaza-gata-de-livrare)] | Set as ready for delivery [[EN](https://github.com/celdotro/marketplace/wiki/Set-order-as-ready-for-delivery)]
+  * Preia notificarile [[RO](https://github.com/celdotro/marketplace/wiki/Preia-notificari)] | Get notifications [[EN](https://github.com/celdotro/marketplace/wiki/Get-notifications)]
+  * Marcheaza notificare drept citita [[RO](https://github.com/celdotro/marketplace/wiki/Marcheaza-drept-citita)] | Mark as seen [[EN](https://github.com/celdotro/marketplace/wiki/Mark-as-seen)]
+  * Preia date despre afiliat [[RO](https://github.com/celdotro/marketplace/wiki/Preia-date-despre-afiliat)] | Get affiliate's data [[EN](https://github.com/celdotro/marketplace/wiki/Get-affiliate-data)]
+  * Marcheaza toate notificarile drept citite [[RO](https://github.com/celdotro/marketplace/wiki/Marcheaza-toate-ca-fiind-citite)] | Mark all as read [[EN](https://github.com/celdotro/marketplace/wiki/Mark-all-as-read)]

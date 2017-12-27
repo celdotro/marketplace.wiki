@@ -20,3 +20,7 @@ Informatii generale despre interactiunea afiliatului cu Corsar Online.
 * [Actualizeaza informatiile livrarii](https://github.com/celdotro/marketplace/wiki/Actualizeaza-informatiile-livrarii)
 * [Preia informatii despre livrare](https://github.com/celdotro/marketplace/wiki/Preia-informatii-despre-livrare)
 * [Seteaza gata de livrare](https://github.com/celdotro/marketplace/wiki/Seteaza-gata-de-livrare)
+* [Preia notificarile](https://github.com/celdotro/marketplace/wiki/Preia-notificari)
+* [Marcheaza notificare drept citita](https://github.com/celdotro/marketplace/wiki/Marcheaza-drept-citita)
+* [Preia date despre afiliat](https://github.com/celdotro/marketplace/wiki/Preia-date-despre-afiliat)
+* [Marcheaza toate notificarile drept citite](https://github.com/celdotro/marketplace/wiki/Marcheaza-toate-ca-fiind-citite)

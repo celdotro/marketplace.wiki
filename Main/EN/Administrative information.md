@@ -20,3 +20,7 @@ General information about the affiliate's interaction with Corsar Online.
 * [Update delivery information](https://github.com/celdotro/marketplace/wiki/Update-delivery-information)
 * [Get delivery information](https://github.com/celdotro/marketplace/wiki/Get-delivery-information)
 * [Set as ready for delivery](https://github.com/celdotro/marketplace/wiki/Set-order-as-ready-for-delivery)
+* [Get notifications](https://github.com/celdotro/marketplace/wiki/Get-notifications)
+* [Mark as seen](https://github.com/celdotro/marketplace/wiki/Mark-as-seen)
+* [Get affiliate's data](https://github.com/celdotro/marketplace/wiki/Get-affiliate-data)
+* [Mark all as read](https://github.com/celdotro/marketplace/wiki/Mark-all-as-read)
