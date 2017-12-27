@@ -1,0 +1,18 @@
+# About
+* Retrieves miscellaneous data about an affiliate
+
+# Class
+celmarket\Admin\AdminAccount
+
+# Method
+getAffiliateData
+
+# Parameters
+* (none)
+
+# Response
+An object with the following attributes
+* nume_furnizor = affiliate's name
+
+# Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/21.GetAffiliateData.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/21.GetAffiliateData.php)
