@@ -85,6 +85,7 @@ An object with the following attributes
   * awb = AWB's details -> object
     * num = AWB's number
     * status = AWB's status
+* observations = order's observations
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)

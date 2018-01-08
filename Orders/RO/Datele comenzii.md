@@ -85,6 +85,7 @@ Un obiect cu urmatoarele atribute
       * 0 = neverificat
       * 4 = lipsa stoc
       * 5 = pregatit de livrare
+* observations = observatiile comenzii
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)
