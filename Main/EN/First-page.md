@@ -55,6 +55,7 @@ The WIKI has a 2 level structure:
   * [Reactivate order](https://github.com/celdotro/marketplace/wiki/Reactivate-order)
   * [Retrieve list of statuses for orders](https://github.com/celdotro/marketplace/wiki/Get-status-list-for-orders)
   * [Update SN](https://github.com/celdotro/marketplace/wiki/Update-SN)
+  * [Add order observations](https://github.com/celdotro/marketplace/wiki/Add-Order-Observations)
 * [Pages](https://github.com/celdotro/marketplace/wiki/Pages-(en))
   * [List](https://github.com/celdotro/marketplace/wiki/List-pages)
   * [Save](https://github.com/celdotro/marketplace/wiki/Save-pages)

@@ -33,6 +33,7 @@
   * Reactiveaza comanda [[RO](https://github.com/celdotro/marketplace/wiki/Reactiveaza-comanda)] | Reactivate order [[EN](https://github.com/celdotro/marketplace/wiki/Reactivate-order)]
   * Preluare lista statusuri pentru comenzi [[RO](https://github.com/celdotro/marketplace/wiki/Preluare-lista-de-statusuri-pentru-comenzi)] | Retrieve list of statuses for orders [[EN](https://github.com/celdotro/marketplace/wiki/Get-status-list-for-orders)]
   * Actualizare SN [[RO](https://github.com/celdotro/marketplace/wiki/Actualizare-SN)] | Update SN [[EN](https://github.com/celdotro/marketplace/wiki/Update-SN)]
+  * Adauga observatiile comenzii[[RO](https://github.com/celdotro/marketplace/wiki/Adauga-observatii-comanda)] | Add order observations [[EN](https://github.com/celdotro/marketplace/wiki/Add-Order-Observations)]
 * Pagini [[RO](https://github.com/celdotro/marketplace/wiki/Pagini-(ro))] | Pages [[EN](https://github.com/celdotro/marketplace/wiki/Pages-(en))]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/Listare-Pagini)] | List [[EN](https://github.com/celdotro/marketplace/wiki/List-pages)]
   * Salvare [[RO](https://github.com/celdotro/marketplace/wiki/Salvare-pagina)] | Save [[EN](https://github.com/celdotro/marketplace/wiki/Save-pages)]
