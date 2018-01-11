@@ -16,6 +16,7 @@ updateDeliveryInformation
   * -1 = coletul nu se deschide
   * 0 = deschiderea coletului este gratuita
   * \> 0 = taxa perceputa
+* baza = pretul de baza pentru transport
 
 # Raspuns
 Un obiect cu urmatoarele atribute

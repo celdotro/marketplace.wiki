@@ -16,6 +16,7 @@ updateDeliveryInformation
   * -1 = no package opening
   * 0 = free package opening
   * \> 0 = tax amount
+* baza = base transport price
 
 # Response
 An object with the following attributes

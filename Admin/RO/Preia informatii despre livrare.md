@@ -20,6 +20,7 @@ Un obiect cu urmatoarele atribute
   * -1 = nu se deschide coletul
   * 0 = deschiderea coletului este gratuita
   * \> 0 = taxa perceputa
+* baza = pretul de baza pentru transport
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/17.getDeliveryInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/17.getDeliveryInformation.php)

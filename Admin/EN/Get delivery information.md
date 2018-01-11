@@ -20,6 +20,7 @@ An object with the following attributes
   * -1 = no package opening
   * 0 = free package opening
   * \> 0 = tax amount
+* baza = base price for transport
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/17.getDeliveryInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/17.getDeliveryInformation.php)
