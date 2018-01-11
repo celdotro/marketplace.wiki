@@ -5,5 +5,4 @@ After an invoice was generated, the order's information cannot be modified.
 In momentul in care a fost emisa o factura, datele comenzii nu pot fi modificate.
 
 ## The API implements the following actions:
-* [Add invoice](https://github.com/celdotro/marketplace/wiki/Add-invoice)
 * [Remove invoice](https://github.com/celdotro/marketplace/wiki/Remove-Invoice)

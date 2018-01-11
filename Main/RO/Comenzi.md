@@ -16,4 +16,5 @@ Comenzile sunt preluate automat, contin unul sau mai multe produse si pe baza lo
   * [Reactiveaza comanda](https://github.com/celdotro/marketplace/wiki/Reactiveaza-comanda)
   * [Preluare lista statusuri pentru comenzi](https://github.com/celdotro/marketplace/wiki/Preluare-lista-de-statusuri-pentru-comenzi)
   * [Actualizare SN](https://github.com/celdotro/marketplace/wiki/Actualizare-SN)
+  * [Import factura](https://github.com/celdotro/marketplace/wiki/Import-factura)
   * [Adauga observatiile comenzii](https://github.com/celdotro/marketplace/wiki/Adauga-observatii-comanda)
