@@ -1,5 +1,5 @@
 # Despre
-* Permite generarea unei facturi
+* Permite importul unei facturi
 * Daca exista produse fara stoc, factura nu va putea fi generata
 
 # Clasa
