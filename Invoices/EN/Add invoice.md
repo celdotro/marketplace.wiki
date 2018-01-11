@@ -3,7 +3,7 @@
 * If there are out of stock products, the invoice cannot be generated
 
 # Class
-celmarket\Orders\OrderUpdate
+celmarket\Invoices\InvoicesData
 
 # Method
 importInvoice

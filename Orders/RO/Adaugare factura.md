@@ -3,7 +3,7 @@
 * Daca exista produse fara stoc, factura nu va putea fi generata
 
 # Clasa
-celmarket\Invoices\InvoicesData
+celmarket\Orders\OrderUpdate
 
 # Metoda
 generateInvoice
