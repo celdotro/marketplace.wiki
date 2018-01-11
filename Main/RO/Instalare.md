@@ -18,7 +18,7 @@ Instalarea se poate face in 2 moduri: folosind pachetul de pe packagist si manua
     ```json
     {  
         "require": {  
-            "celdotro/marketplace": "~1.0"
+            "celdotro/marketplace": "~1.1"
         },
         "prefer-stable": true
     }
@@ -101,8 +101,8 @@ Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o col
     
 # marketplace.wiki
 Pentru a clona acest wiki, folositi:
-    ```shell
-    https://github.com/celdotro/marketplace.wiki
-    ```
+   ```shell
+    git clone https://github.com/celdotro/marketplace.wiki
+   ```
 Puteti citi fiserele asa cum sunt sau cu ajutorul unui interpretor de Markdown. 
 Cu toate acestea, este recomandat sa nu clonati acest wiki, ci sa-l cititi direct de pe github. 
