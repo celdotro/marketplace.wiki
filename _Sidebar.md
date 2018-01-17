@@ -86,3 +86,4 @@
   * Adauga curier [[RO](https://github.com/celdotro/marketplace/wiki/Adauga-curier)] | Add courier [[EN](https://github.com/celdotro/marketplace/wiki/Add-courier)]
   * Preia date despre afiliat [[RO](https://github.com/celdotro/marketplace/wiki/Preia-date-despre-afiliat)] | Get affiliate's data [[EN](https://github.com/celdotro/marketplace/wiki/Get-affiliate-data)]
   * Marcheaza toate notificarile drept citite [[RO](https://github.com/celdotro/marketplace/wiki/Marcheaza-toate-ca-fiind-citite)] | Mark all as read [[EN](https://github.com/celdotro/marketplace/wiki/Mark-all-as-read)]
+  * Preia lista curieri [[RO](https://github.com/celdotro/marketplace/wiki/Preia-lista-curieri)] | Get couriers [[EN](https://github.com/celdotro/marketplace/wiki/Get-couriers)]

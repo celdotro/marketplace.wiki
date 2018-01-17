@@ -25,3 +25,4 @@ General information about the affiliate's interaction with Corsar Online.
 * [Mark as seen](https://github.com/celdotro/marketplace/wiki/Mark-as-seen)
 * [Get affiliate's data](https://github.com/celdotro/marketplace/wiki/Get-affiliate-data)
 * [Mark all as read](https://github.com/celdotro/marketplace/wiki/Mark-all-as-read)
+* [Get couriers](https://github.com/celdotro/marketplace/wiki/Get-couriers)

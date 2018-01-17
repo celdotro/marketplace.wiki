@@ -109,3 +109,4 @@ The WIKI has a 2 level structure:
   * [Mark as seen](https://github.com/celdotro/marketplace/wiki/Mark-as-seen)
   * [Get affiliate's data](https://github.com/celdotro/marketplace/wiki/Get-affiliate-data)
   * [Mark all as read](https://github.com/celdotro/marketplace/wiki/Mark-all-as-read)
+  * [Get couriers](https://github.com/celdotro/marketplace/wiki/Get-couriers)
