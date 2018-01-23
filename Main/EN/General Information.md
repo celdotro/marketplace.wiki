@@ -5,15 +5,13 @@ It contains 3 main scripts: Auth.php, Config.php, and Dispatcher.php. Alongside 
 # Access information and use methods
 In this section relevant information about the site, the API and the connection to the marketplace are presented. Please read this section in order to avoid misunderstandings.
 ## Marketplace access
-* In order to prevent unauthorized access and limit its consequences in case it occurs, each client is granted a **single connection** to the marketplace. You can choose to use this connection either by accessing the site or by connecting to the API. This means that the API and the site can **not** be used simultaneously.  
-* In case one person uses the marketplace and another one authenticates with the same account, the first person will be **disconnected**. This is easy to notice if you're using the site.
-* By using the information presented above, in the event that a third party gains **unauthorized access** to your account, you'll have to change the password and authenticate using the new password in order to render it impossible for the party to reconnect to your account by using the same access token.  
+* In order to prevent unauthorized access and limit its consequences in case it occurs, each client is granted **10 simultaneous connections** to the marketplace. You can choose to use them either by accessing the site or by connecting to the API.  
 ## Methods to use the marketplace
 ### Site
 * The site's **advantage** is that it provides you with a complete set of tools in order to manage your marketplace page.    
 * Its **disadvantage** is the fact that you'll have to manually process data or upload them in standard format files where it's applicable.
 ### API
-* The API's **advantage** is the ability to send data directly from your system. Also, by using the API on a server that you own, can make it possible to manage employees' access so that they can share the same authentication token. On a more general note, the API wrapper's main reason to exist is so that you can integrate it into your own software in order to facilitate the automation of processes and also to allow your employees to use the same token. 
+* The API's **advantage** is the ability to send data directly from your system. Also, by using the API on a server that you own, can make it possible to manage employees' access so that they can share the same authentication token. On a more general note, the API wrapper's main reason to exist is so that you can integrate it into your own software in order to facilitate the automation of processes. 
 * Its **disadvantage** is that it needs a programmer to write a software that will connect your business's processes and databases to the marketplace.
 ### Demo
 * In order to make the testing process easier, every minute (server time) all products imported through a testing account will be automatically approved/rejected. The approval rule is the following:
