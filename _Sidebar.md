@@ -62,6 +62,7 @@
   * Trimitere raport bug [[RO](https://github.com/celdotro/marketplace/wiki/Trimitere-raport-bug)] | Send bug report [[EN](https://github.com/celdotro/marketplace/wiki/Send-bug-report)]
   * Preia email-urile pentru produse [[RO](https://github.com/celdotro/marketplace/wiki/Preia-email-urile-despre-produse)] | Retrieve products emails [[EN](https://github.com/celdotro/marketplace/wiki/Retrieve-products-emails)]
   * Raspunde email-ului unui produs [[RO](https://github.com/celdotro/marketplace/wiki/Raspunde-email-ului-unui-produs)] | Answer a specific email for a product [[EN](https://github.com/celdotro/marketplace/wiki/Answer-a-specific-email-for-a-product)]
+  * Preia cererile de service [[RO](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-service)] | Get service requests[[EN](https://github.com/celdotro/marketplace/wiki/Get-service-requests)]
 * Informatii administrative [[RO](https://github.com/celdotro/marketplace/wiki/Informatii-administrative)] | Administrative information [[EN](https://github.com/celdotro/marketplace/wiki/Administrative-information)]
   * Date plati facturi [[RO](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)] | Invoices payment data [[EN](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)]
   * Date plati pentru o factura [[RO](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)] | Detailed payment data for an invoice [[EN](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)]

@@ -17,3 +17,4 @@ Din punct de vedere al **continutului** exista 2 categorii de email-uri:
 * [Trimitere raport bug](https://github.com/celdotro/marketplace/wiki/Trimitere-raport-bug)
 * [Preia email-urile pentru produse](https://github.com/celdotro/marketplace/wiki/Preia-email-urile-despre-produse)
 * [Raspunde email-ului unui produs](https://github.com/celdotro/marketplace/wiki/Raspunde-email-ului-unui-produs)
+* [Preia cererile de service](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-service)
