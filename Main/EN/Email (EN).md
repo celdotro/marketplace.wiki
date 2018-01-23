@@ -19,3 +19,4 @@ According to their **contents**, emails can be split into 2 categories:
 * [Answer a specific email for a product](https://github.com/celdotro/marketplace/wiki/Answer-a-specific-email-for-a-product)
 * [Get service requests](https://github.com/celdotro/marketplace/wiki/Get-service-requests)
 * [Answer service request](https://github.com/celdotro/marketplace/wiki/Answer-service-request)
+* [Get return requests](https://github.com/celdotro/marketplace/wiki/Get-return-requests)
