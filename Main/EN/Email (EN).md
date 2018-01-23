@@ -18,3 +18,4 @@ According to their **contents**, emails can be split into 2 categories:
 * [Retrieve products emails](https://github.com/celdotro/marketplace/wiki/Retrieve-products-emails)
 * [Answer a specific email for a product](https://github.com/celdotro/marketplace/wiki/Answer-a-specific-email-for-a-product)
 * [Get service requests](https://github.com/celdotro/marketplace/wiki/Get-service-requests)
+* [Answer service request](https://github.com/celdotro/marketplace/wiki/Answer-service-request)

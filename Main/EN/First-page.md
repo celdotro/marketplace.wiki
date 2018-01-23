@@ -86,6 +86,7 @@ The WIKI has a 2 level structure:
   * [Retrieve products emails](https://github.com/celdotro/marketplace/wiki/Retrieve-products-emails)
   * [Answer a specific email for a product](https://github.com/celdotro/marketplace/wiki/Answer-a-specific-email-for-a-product)
   * [Get service requests](https://github.com/celdotro/marketplace/wiki/Get-service-requests)
+  * [Answer service request](https://github.com/celdotro/marketplace/wiki/Answer-service-request)
 * [Administrative information](https://github.com/celdotro/marketplace/wiki/Administrative-information)
   * [Invoices payment data](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)
   * [Detailed payments for an invoice](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)
