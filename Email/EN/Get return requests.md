@@ -1,5 +1,5 @@
 # About
-* Get return requests for the current affilaite
+* Get return requests for the current affiliate
 
 # Class
 celmarket\Email\EmailCommunication
