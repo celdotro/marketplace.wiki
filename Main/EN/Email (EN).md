@@ -20,3 +20,4 @@ According to their **contents**, emails can be split into 2 categories:
 * [Get service requests](https://github.com/celdotro/marketplace/wiki/Get-service-requests)
 * [Answer service request](https://github.com/celdotro/marketplace/wiki/Answer-service-request)
 * [Get return requests](https://github.com/celdotro/marketplace/wiki/Get-return-requests)
+* [Answer return request](https://github.com/celdotro/marketplace/wiki/Retrieve-service-requests)

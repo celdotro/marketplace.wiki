@@ -89,6 +89,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Preia cererile de service](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-service)
   * [Raspunde unei cereri de service](https://github.com/celdotro/marketplace/wiki/Raspunde-unei-cereri-de-service)
   * [Preia cererile de retur](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-retur)
+  * [Raspunde cererii de retur](https://github.com/celdotro/marketplace/wiki/Raspunde-cererii-de-retur)
 * [Informatii administrative](https://github.com/celdotro/marketplace/wiki/Informatii-administrative)
   * [Date plati facturi](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)
   * [Date plati pentru o factura](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)

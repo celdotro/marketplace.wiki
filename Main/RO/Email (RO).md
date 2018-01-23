@@ -20,3 +20,4 @@ Din punct de vedere al **continutului** exista 2 categorii de email-uri:
 * [Preia cererile de service](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-service)
 * [Raspunde unei cereri de service](https://github.com/celdotro/marketplace/wiki/Raspunde-unei-cereri-de-service)
 * [Preia cererile de retur](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-retur)
+* [Raspunde cererii de retur](https://github.com/celdotro/marketplace/wiki/Raspunde-cererii-de-retur)
