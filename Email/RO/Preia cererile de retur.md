@@ -33,4 +33,4 @@ Un obiect cu urmatoarele atribute
 * step = numarul de produse pe pagina
 
 # Exemplu
-> [https://github.com/celdotro/marketplace_examples/blob/master/Email/8.getServiceRequests.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/8.getServiceRequests.php)
+> [https://github.com/celdotro/marketplace_examples/blob/master/Email/10.getReturnRequests.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/10.getReturnRequests.php)

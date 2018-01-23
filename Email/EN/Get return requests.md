@@ -33,4 +33,4 @@ An object with the following attributes
 * step = number of products on a page
 
 # Example
-> [https://github.com/celdotro/marketplace_examples/blob/master/Email/8.getServiceRequests.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/8.getServiceRequests.php)
+> [https://github.com/celdotro/marketplace_examples/blob/master/Email/10.getReturnRequests.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/10.getReturnRequests.php)
