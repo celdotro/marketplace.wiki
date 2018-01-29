@@ -92,6 +92,7 @@
   * [Marcheaza toate notificarile drept citite](https://github.com/celdotro/marketplace/wiki/Marcheaza-toate-ca-fiind-citite)
   * [Preia lista curieri](https://github.com/celdotro/marketplace/wiki/Preia-lista-curieri)
   * [Preia FAQ categorii](https://github.com/celdotro/marketplace/wiki/Preia-FAQ-categorii)
+  * [Continut FAQ categorie](https://github.com/celdotro/marketplace/wiki/Continut-FAQ-categorie)
 
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -186,3 +187,4 @@
   * [Mark all as read](https://github.com/celdotro/marketplace/wiki/Mark-all-as-read)
   * [Get couriers](https://github.com/celdotro/marketplace/wiki/Get-couriers)
   * [Get categories FAQ](https://github.com/celdotro/marketplace/wiki/Get-categories-FAQ)
+  * [Category FAQ contents](https://github.com/celdotro/marketplace/wiki/Category-FAQ-contents)

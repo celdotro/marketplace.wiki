@@ -27,3 +27,4 @@ General information about the affiliate's interaction with Corsar Online.
 * [Mark all as read](https://github.com/celdotro/marketplace/wiki/Mark-all-as-read)
 * [Get couriers](https://github.com/celdotro/marketplace/wiki/Get-couriers)
 * [Get categories FAQ](https://github.com/celdotro/marketplace/wiki/Get-categories-FAQ)
+* [Category FAQ contents](https://github.com/celdotro/marketplace/wiki/Category-FAQ-contents)
