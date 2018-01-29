@@ -91,6 +91,7 @@
   * [Preia date despre afiliat](https://github.com/celdotro/marketplace/wiki/Preia-date-despre-afiliat)
   * [Marcheaza toate notificarile drept citite](https://github.com/celdotro/marketplace/wiki/Marcheaza-toate-ca-fiind-citite)
   * [Preia lista curieri](https://github.com/celdotro/marketplace/wiki/Preia-lista-curieri)
+  * [Preia FAQ categorii](https://github.com/celdotro/marketplace/wiki/Preia-FAQ-categorii)
 
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -184,3 +185,4 @@
   * [Get affiliate's data](https://github.com/celdotro/marketplace/wiki/Get-affiliate-data)
   * [Mark all as read](https://github.com/celdotro/marketplace/wiki/Mark-all-as-read)
   * [Get couriers](https://github.com/celdotro/marketplace/wiki/Get-couriers)
+  * [Get categories FAQ](https://github.com/celdotro/marketplace/wiki/Get-categories-FAQ)

@@ -115,3 +115,4 @@ WIKI-ul este structurat pe 2 nivele:
   * [Preia date despre afiliat](https://github.com/celdotro/marketplace/wiki/Preia-date-despre-afiliat)
   * [Marcheaza toate notificarile drept citite](https://github.com/celdotro/marketplace/wiki/Marcheaza-toate-ca-fiind-citite)
   * [Preia lista curieri](https://github.com/celdotro/marketplace/wiki/Preia-lista-curieri)
+  * [Preia FAQ categorii](https://github.com/celdotro/marketplace/wiki/Preia-FAQ-categorii)
