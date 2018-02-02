@@ -56,6 +56,7 @@ The WIKI has a 2 level structure:
   * [Update SN](https://github.com/celdotro/marketplace/wiki/Update-SN)
   * [Import Invoice](https://github.com/celdotro/marketplace/wiki/Import-Invoice)
   * [Add order observations](https://github.com/celdotro/marketplace/wiki/Add-Order-Observations)
+  * [Order cancellation](https://github.com/celdotro/marketplace/wiki/Order-cancellation)
 * [Pages](https://github.com/celdotro/marketplace/wiki/Pages-(en))
   * [List](https://github.com/celdotro/marketplace/wiki/List-pages)
   * [Save](https://github.com/celdotro/marketplace/wiki/Save-pages)

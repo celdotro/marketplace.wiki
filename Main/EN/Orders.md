@@ -18,3 +18,4 @@ Orders are automatically imported, contain one or more products and represent th
   * [Update SN](https://github.com/celdotro/marketplace/wiki/Update-SN)
   * [Import Invoice](https://github.com/celdotro/marketplace/wiki/Import-Invoice)
   * [Add order observations](https://github.com/celdotro/marketplace/wiki/Add-Order-Observations)
+  * [Order cancellation](https://github.com/celdotro/marketplace/wiki/Order-cancellation)
