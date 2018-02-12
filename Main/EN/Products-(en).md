@@ -17,3 +17,4 @@ After import, a product will be submitted for approval.
 * [Retrieve live products from category](https://github.com/celdotro/marketplace/wiki/Retrieve-live-products-from-category)
 * [Add offer to existing product](https://github.com/celdotro/marketplace/wiki/Add-offer-to-existing-product)
 * [Get live products categories](https://github.com/celdotro/marketplace/wiki/Get-live-products-categories)
+* [Update products status](https://github.com/celdotro/marketplace/wiki/Update-product-status)
