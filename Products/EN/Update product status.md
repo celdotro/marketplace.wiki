@@ -13,7 +13,7 @@ updateStatus
 
 # Response
 An object with the following attributes
-* success = 1 -> operation was successfully executed
+* status = 1 -> operation was successfully executed
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/16.updateStatus.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/16.updateStatus.php)
