@@ -11,8 +11,8 @@ changeOrderProductStatus
 * orders_products_id = ID of the order's product
 * status = new status
     * 0 = not verified
-    * 1 = missing from stock
-    * 2 = ready for delviery
+    * 4 = missing from stock
+    * 5 = ready for delviery
 
 # Response
 An object with the following attributes

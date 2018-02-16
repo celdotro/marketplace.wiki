@@ -12,8 +12,8 @@ changeOrderProductStatus
 * status = noul status
   * valori acceptate: 
     * 0 = neverificat
-    * 1 = lipsa stoc
-    * 2 = pregatit de livrare
+    * 4 = lipsa stoc
+    * 5 = pregatit de livrare
 
 # Raspuns
 Un obiect cu urmatoarele atribute
