@@ -17,3 +17,4 @@ Un obiect cu urmatoarele atribute
   * denumire = denumirea statusului
 
 # Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/21.listOrderStatuses.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/21.listOrderStatuses.php)

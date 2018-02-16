@@ -21,3 +21,4 @@ Orders are automatically imported, contain one or more products and represent th
   * [Order cancellation](https://github.com/celdotro/marketplace/wiki/Order-cancellation)
   * [Changes the status of a product from a specific order](https://github.com/celdotro/marketplace/wiki/Change-order-product-status)
   * [List orders statuses](https://github.com/celdotro/marketplace/wiki/List-order-statuses)
+  * [List order product statuses](https://github.com/celdotro/marketplace/wiki/List-order-product-statuses)

@@ -62,6 +62,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Stornare comanda](https://github.com/celdotro/marketplace/wiki/Stornare-comanda)
   * [Schimba statusul unui produs din comanda](https://github.com/celdotro/marketplace/wiki/Schimba-statusul-unui-produs-din-comanda)
   * [Listare statusuri comenzi](https://github.com/celdotro/marketplace/wiki/Listare-statusuri-comenzi)
+  * [Listeaza statusurile produselor din comanda](https://github.com/celdotro/marketplace/wiki/Listeaza-statusurile-produselor-din-comanda)
 * [Pagini](https://github.com/celdotro/marketplace/wiki/Pagini-(ro))
   * [Listeaza categorii](https://github.com/celdotro/marketplace/wiki/Listare-Pagini)
   * [Salvare](https://github.com/celdotro/marketplace/wiki/Salvare-pagina)
