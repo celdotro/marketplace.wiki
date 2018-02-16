@@ -22,6 +22,10 @@ listProducts
     * (element din array) = status (valorile posibile sunt 0 si 1)
   * categories_id = array cu ID-urile categoriilor -> array
     * (element din array) = ID-ul unei categorii
+  * products_last_modified_min = data minima de modificare a produsului
+  * products_last_modified_max = data maxima de modificare a produsului
+  * products_date_added_min = data minima de adaugare a produsului
+  * products_date_added_max = data maxima de adaugare a produsului
 
 # Raspuns
 Un obiect cu urmatoarele atribute

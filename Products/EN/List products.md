@@ -22,6 +22,10 @@ listProducts
     * (array element) = status (the only possible values are 0 and 1)
   * categories_id = array containing the IDs of categories -> array
     * (array element) = categoriy's ID
+  * products_last_modified_min = product's minimum modification date
+  * products_last_modified_max = product's maximum modification date
+  * products_date_added_min = product's minimum added date
+  * products_date_added_max = product's maximum added date
 
 # Response
 An object with the following attributes
