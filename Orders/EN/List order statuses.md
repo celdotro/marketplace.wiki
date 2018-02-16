@@ -18,3 +18,4 @@ An object with the following attributes
     * frontend_visible = visible in frontend
 
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/21.listOrderStatuses.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/21.listOrderStatuses.php)

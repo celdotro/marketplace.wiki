@@ -37,6 +37,7 @@
   * Import factura [[RO](https://github.com/celdotro/marketplace/wiki/Import-factura)] | Import Invoice [[EN](https://github.com/celdotro/marketplace/wiki/Import-Invoice)]
   * Stornare comanda [[RO](https://github.com/celdotro/marketplace/wiki/Stornare-comanda)] | Order cancellation [[EN](https://github.com/celdotro/marketplace/wiki/Order-cancellation)]
   * Schimba statusul unui produs din comanda [[RO](https://github.com/celdotro/marketplace/wiki/Schimba-statusul-unui-produs-din-comanda)] | Changes the status of a product from a specific order [[EN](https://github.com/celdotro/marketplace/wiki/Change-order-product-status)]
+  * Listare statusuri comenzi [[RO](https://github.com/celdotro/marketplace/wiki/Listare-statusuri-comenzi)] | List orders statuses [[EN](https://github.com/celdotro/marketplace/wiki/List-order-statuses)]
 * Pagini [[RO](https://github.com/celdotro/marketplace/wiki/Pagini-(ro))] | Pages [[EN](https://github.com/celdotro/marketplace/wiki/Pages-(en))]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/Listare-Pagini)] | List [[EN](https://github.com/celdotro/marketplace/wiki/List-pages)]
   * Salvare [[RO](https://github.com/celdotro/marketplace/wiki/Salvare-pagina)] | Save [[EN](https://github.com/celdotro/marketplace/wiki/Save-pages)]

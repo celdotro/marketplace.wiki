@@ -20,3 +20,4 @@ Comenzile sunt preluate automat, contin unul sau mai multe produse si pe baza lo
   * [Adauga observatiile comenzii](https://github.com/celdotro/marketplace/wiki/Adauga-observatii-comanda)
   * [Stornare comanda](https://github.com/celdotro/marketplace/wiki/Stornare-comanda)
   * [Schimba statusul unui produs din comanda](https://github.com/celdotro/marketplace/wiki/Schimba-statusul-unui-produs-din-comanda)
+  * [Listare statusuri comenzi](https://github.com/celdotro/marketplace/wiki/Listare-statusuri-comenzi)

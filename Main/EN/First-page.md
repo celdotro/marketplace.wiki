@@ -58,6 +58,7 @@ The WIKI has a 2 level structure:
   * [Add order observations](https://github.com/celdotro/marketplace/wiki/Add-Order-Observations)
   * [Order cancellation](https://github.com/celdotro/marketplace/wiki/Order-cancellation)
   * [Changes the status of a product from a specific order](https://github.com/celdotro/marketplace/wiki/Change-order-product-status)
+  * [List orders statuses](https://github.com/celdotro/marketplace/wiki/List-order-statuses)
 * [Pages](https://github.com/celdotro/marketplace/wiki/Pages-(en))
   * [List](https://github.com/celdotro/marketplace/wiki/List-pages)
   * [Save](https://github.com/celdotro/marketplace/wiki/Save-pages)
