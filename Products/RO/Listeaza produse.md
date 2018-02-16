@@ -77,7 +77,8 @@ Un obiect cu urmatoarele atribute
       * (element din array) = calea catre o imagine secundara
     * principal = specifica daca afiliatul este principal (1) sau nu (0)
     * tva = TVA-ul aferent produsului
-    * updated = data ultimei actualizari
+    * products_last_modified = data ultimei actualizari a produsului
+    * products_date_added = data adaugarii produsului
 * count = numarul total de produse care indeplinesc conditiile din filtru
 
 # Exemplu
