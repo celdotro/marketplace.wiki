@@ -76,6 +76,7 @@ An object with the following attributes
     * (array element) = path of secondary image
   * principal = whether the affiliate is principal for the product (1) or not (0)
   * VAT = product's VAT
+  * updated = timestamp of last update
 * count = total number of products whose names fit the filter'so pattern (optional)
 
 # Example
