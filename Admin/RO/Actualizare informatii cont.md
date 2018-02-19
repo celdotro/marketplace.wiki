@@ -17,6 +17,13 @@ updateAccountInformation
 * fullName = denumirea completa a firmei (includeti SC, SA, SRL etc.)
 * hqAddress = adresa sediului
 * description = descrierea firmei
+* api_link = api callback
+  * link-ul **trebuie** sa aiba 3 parametri:
+      1. tip_alerta
+      2. valoare_alerta
+      3. alti_parametri
+    * placeholder-ul de valoare va fi scris sub forma $1$ pentru primul parametru, $2$ pentru al doilea si $3$ pentru al treilea
+    * exemplu: **http://exemplu.com/api.php?tip_alerta=$1$&valoare_alerta=$2$&alti_parametri=$3$**
 
 # Raspuns
 Un obiect cu urmatoarele atribute
