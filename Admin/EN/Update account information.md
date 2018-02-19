@@ -30,3 +30,23 @@ An object with the following attributes
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/8.updateAccountInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/8.updateAccountInformation.php)
+
+# List of values sent through api_link
+ * (1) = 0 = test link (first call after insert) (2) = 0 (3) = []
+ * (1) = 1 = new orders (2) = number of new orders (3) = []
+ * (1) = 2 = invoice import (2) = sent parameters (3) = []
+ * (1) = 3 = set as ready for delivery (2) = sent parameters (3) = []
+ * (1) = 4 = finalize order (2) = sent parameters (3) = []
+ * (1) = 5 = change product price from order (2) = sent parameters (3) = []
+ * (1) = 6 = add products to an order (2) = sent parameters (3) = []
+ * (1) = 7 = remove products from an order (2) = sent parameters (3) = []
+ * (1) = 8 = update an order's product (2) = sent parameters (3) = []
+ * (1) = 9 = cancel order (2) = sent parameters (3) = []
+ * (1) = 10 = import AWB (2) = sent parameters (3) = []
+ * (1) = 11 = remove AWB (2) = sent parameters (3) = []
+ * (1) = 12 = confirm order (2) = sent parameters (3) = []
+ * (1) = 13 = reactivate order (2) = sent parameters (3) = []
+ * (1) = 14 = import products (2) = bad list and number of updated products (3) = []
+ * (1) = 15 = add address (2) = address data (3) = []
+ * (1) = 16 = remove address (2) = address data (3) = []
+ * (1) = 17 = change address (2) = address data (3) = []

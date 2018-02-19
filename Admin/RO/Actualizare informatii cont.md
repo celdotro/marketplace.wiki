@@ -31,3 +31,23 @@ Un obiect cu urmatoarele atribute
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/8.updateAccountInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/8.updateAccountInformation.php)
+
+# Lista valori furnizate prin api_link
+ * (1) = 0 = test link (prima apelare dupa introducere) (2) = 0 (3) = []
+ * (1) = 1 = comenzi noi asociate (2) = numar comenzi (3) = []
+ * (1) = 2 = import facturi (2) = parametrii trimisi (3) = []
+ * (1) = 3 = seteaza ca gata de livrare (2) = parametrii trimisi (3) = []
+ * (1) = 4 = finalizeaza comanda (2) = parametrii trimisi (3) = []
+ * (1) = 5 = schimba pretul produsului dintr-o comanda (2) = parametrii trimisi (3) = []
+ * (1) = 6 = adauga produse intr-o comanda (2) = parametrii trimisi (3) = []
+ * (1) = 7 = elimina produse dintr-o comanda (2) = parametrii trimisi (3) = []
+ * (1) = 8 = actualizeaza un produs dintr-o comanda (2) = parametrii trimisi (3) = []
+ * (1) = 9 = anuleaza comanda (2) = parametrii trimisi (3) = []
+ * (1) = 10 = import AWB (2) = parametrii trimisi (3) = []
+ * (1) = 11 = sterge AWB (2) = parametrii trimisi (3) = []
+ * (1) = 12 = confirma comanda (2) = parametrii trimisi (3) = []
+ * (1) = 13 = reactiveaza comanda (2) = parametrii trimisi (3) = []
+ * (1) = 14 = import produse (2) = bad list si numar de produse actualizate (3) = []
+ * (1) = 15 = adauga adresa (2) = datele adresei (3) = []
+ * (1) = 16 = sterge adresa (2) = datele adresei (3) = []
+ * (1) = 17 = modifica adresa (2) = datele adresei (3) = []
