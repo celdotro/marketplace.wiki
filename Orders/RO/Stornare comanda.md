@@ -9,6 +9,7 @@ stornareComanda
 
 # Parametri
 * orders_id = ID-ul comenzii
+* reason = motivul stornarii
 
 # Raspuns
 Un obiect cu urmatoarele atribute

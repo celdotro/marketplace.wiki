@@ -9,6 +9,7 @@ stornareComanda
 
 # Parameters
 * orders_id = order's ID
+* reason = cancellation's reason
 
 # Response
 An object with the following attributes
