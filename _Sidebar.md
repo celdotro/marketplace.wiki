@@ -40,6 +40,7 @@
   * Listare statusuri comenzi [[RO](https://github.com/celdotro/marketplace/wiki/Listare-statusuri-comenzi)] | List orders statuses [[EN](https://github.com/celdotro/marketplace/wiki/List-order-statuses)]
   * Listeaza statusurile produselor din comanda [[RO](https://github.com/celdotro/marketplace/wiki/Listeaza-statusurile-produselor-din-comanda)] | List order product statuses [[EN](https://github.com/celdotro/marketplace/wiki/List-order-product-statuses)]
   * Preia metode de plata [[RO](https://github.com/celdotro/marketplace/wiki/Preia-metode-de-plata)] | Get payment methods [[EN](https://github.com/celdotro/marketplace/wiki/Get-payment-methods)]
+  * Schimba modul de plata [[RO](https://github.com/celdotro/marketplace/wiki/Schimba-modul-de-plata-al-unei-comenzi)] | Change order payment method [[EN](https://github.com/celdotro/marketplace/wiki/Change-order-payment-method)] 
 * Pagini [[RO](https://github.com/celdotro/marketplace/wiki/Pagini-(ro))] | Pages [[EN](https://github.com/celdotro/marketplace/wiki/Pages-(en))]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/Listare-Pagini)] | List [[EN](https://github.com/celdotro/marketplace/wiki/List-pages)]
   * Salvare [[RO](https://github.com/celdotro/marketplace/wiki/Salvare-pagina)] | Save [[EN](https://github.com/celdotro/marketplace/wiki/Save-pages)]
