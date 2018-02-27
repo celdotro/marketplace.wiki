@@ -60,6 +60,7 @@ The WIKI has a 2 level structure:
   * [Changes the status of a product from a specific order](https://github.com/celdotro/marketplace/wiki/Change-order-product-status)
   * [List orders statuses](https://github.com/celdotro/marketplace/wiki/List-order-statuses)
   * [List order product statuses](https://github.com/celdotro/marketplace/wiki/List-order-product-statuses)
+  * [Get payment methods](https://github.com/celdotro/marketplace/wiki/Get-payment-methods)
 * [Pages](https://github.com/celdotro/marketplace/wiki/Pages-(en))
   * [List](https://github.com/celdotro/marketplace/wiki/List-pages)
   * [Save](https://github.com/celdotro/marketplace/wiki/Save-pages)
