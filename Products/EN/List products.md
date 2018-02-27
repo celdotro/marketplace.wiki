@@ -15,7 +15,7 @@ listProducts
   * the string will be split into words and the products that contain the words in the specified order in their names will be returned
 * forceCount = return the total number of rows no matter what conditions are used
 * filters = array containing product filters -> array
-  * keyword = search product by name - only used for compatibility, if the parameter "search" has a valid value, it will replace this parameter
+  * keyword = search product by name or model - only used for compatibility, if the parameter "search" has a valid value, it will replace this parameter
   * manufacturer = array containing manufacturer names -> array
     * (array element) = name of a manufacturer
   * status = array containing statuses -> array
