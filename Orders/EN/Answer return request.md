@@ -10,6 +10,7 @@ answerServiceRequest
 # Parameters
 * id = answered request ID
 * answer = answer to send
+* images = images to send (must be opened with fopen in read mode)
 
 # Response
 An object with the following attributes

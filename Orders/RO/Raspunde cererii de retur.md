@@ -10,6 +10,7 @@ answerServiceRequest
 # Parametri
 * id = ID-ul cererii la care se ofera raspuns
 * answer = raspunsul
+* images = imaginile (trebuie deschise cu fopen in modul citire)
 
 # Raspuns
 Un obiect cu urmatoarele atribute
