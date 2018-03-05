@@ -16,8 +16,7 @@ listProducts
 * forceCount = returneaza numarul total de randuri indiferent de celelalte conditii
 * filters = array cu filtre ce vor fi aplicate produselor -> **json_encode**(array)
   * keyword = filtreaza produsele in functie de denumire si model - folosit pentru compatibilitate - daca parametrul "search" contine o valoare valida, atunci acest camp va fi suprascris
-  * manufacturer = array cu numele producatorilor -> array
-    * (element din array) = numele unui producator
+  * manufacturer = numele unui producator
   * status = array cu statusurile dorite -> array
     * (element din array) = status (valorile posibile sunt 0 si 1)
   * categories_id = array cu ID-urile categoriilor -> array

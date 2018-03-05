@@ -16,8 +16,7 @@ listProducts
 * forceCount = return the total number of rows no matter what conditions are used
 * filters = array containing product filters -> **json_encode**(array)
   * keyword = search product by name or model - only used for compatibility, if the parameter "search" has a valid value, it will replace this parameter
-  * manufacturer = array containing manufacturer names -> array
-    * (array element) = name of a manufacturer
+  * manufacturer = name of a manufacturer
   * status = array containing statuses -> array
     * (array element) = status (the only possible values are 0 and 1)
   * categories_id = array containing the IDs of categories -> array
