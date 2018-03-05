@@ -14,7 +14,7 @@ listProducts
 * search = cautare in functie de nume
   * sirul de caractere va fi impartit in cuvinte si se vor cauta produsele care le contin in ordinea in care apar in sir
 * forceCount = returneaza numarul total de randuri indiferent de celelalte conditii
-* filters = array cu filtre ce vor fi aplicate produselor -> array
+* filters = array cu filtre ce vor fi aplicate produselor -> **json_encode**(array)
   * keyword = filtreaza produsele in functie de denumire si model - folosit pentru compatibilitate - daca parametrul "search" contine o valoare valida, atunci acest camp va fi suprascris
   * manufacturer = array cu numele producatorilor -> array
     * (element din array) = numele unui producator
