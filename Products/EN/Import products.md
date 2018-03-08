@@ -46,7 +46,7 @@ importProducts
      * status = product's status
      * import_code = import code
      * products_quantity = product's quantity
-     * adaos = added value
+     * adaos = added value`
      * bonus = bonus products -> array
        * (array element) = bonus product's model
      * recomandate = value of recommended field
@@ -59,10 +59,12 @@ importProducts
        * 0 = __does not__ have the ~~VAT~~ included 
        * 1 = __has__ the VAT included
      * type = insert => insert type import
+     * procesare_in = maximum delivery interval in days (between 0 and 24)
   2. *short import* (fields written in bold characters are mandatory) -> array
      * **products_model** = product's model
      * *pretf* = supplier's price (at least 1 of 'stoc' or 'pretf' have to be specified)
      * *stoc* = stock value (at least 1 of 'stoc' or 'pretf' have to be specified)
+     * *procesare_in* = maximum delivery interval (between 1 and 24 days)
      * hasTVA = whether the field 'pretf' has the VAT included
          * doesn't exist = __does not__ have ~~VAT~~ included
          * 0 = __does not__ have the ~~VAT~~ included 

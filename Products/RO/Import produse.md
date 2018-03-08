@@ -60,10 +60,12 @@ importProducts
          * 0 = __nu are__ inclus ~~TVA~~
          * 1 = __are__ inclus TVA
      * type = insert => import de tip insert
+     * procesare_in = numarul de zile maxim de livrare (intre 0 si 24) 
   2. *import rapid* (campurile scrise cu caractere aldine sunt obligatorii) -> array
      * **products_model** = modelul produsului
      * *pretf* = pret furnizor (cel putin 1 dintre campurile "stoc" si "pretf" trebuie specificat)
      * *stoc* = valoarea stocului (cel putin 1 dintre campurile "stoc" si "pretf" trebuie specificat)
+     * *procesare_in* = intervalul maxim de livrare (intre 1 si 24 zile)
      * hasTVA = daca parametrul 'pretf' are sau nu TVA-ul inclus 
          * nu exista = __nu are__ inclus ~~TVA~~
          * 0 = __nu are__ inclus ~~TVA~~
