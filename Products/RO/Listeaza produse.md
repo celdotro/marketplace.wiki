@@ -25,6 +25,8 @@ listProducts
   * products_last_modified_max = data maxima de modificare a produsului
   * products_date_added_min = data minima de adaugare a produsului
   * products_date_added_max = data maxima de adaugare a produsului
+  * products_model = array cu lista de modele de produse - maxim 50 -> array
+    * (element din array) = modelul unui produs
 
 # Raspuns
 Un obiect cu urmatoarele atribute

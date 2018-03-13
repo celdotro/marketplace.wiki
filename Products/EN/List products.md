@@ -25,6 +25,8 @@ listProducts
   * products_last_modified_max = product's maximum modification date
   * products_date_added_min = product's minimum added date
   * products_date_added_max = product's maximum added date
+  * products_model = array with products' models - maximum 50 -> array
+    * (array element) = product's model
 
 # Response
 An object with the following attributes
