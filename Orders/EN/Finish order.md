@@ -15,3 +15,4 @@ An object with the following attributes
 * success = 1 => operation was successfully executed 
 
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/25.finishOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/25.finishOrder.php)
