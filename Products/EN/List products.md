@@ -54,6 +54,7 @@ An object with the following attributes
   * end = end
   * procesare_in = processing
   * status = status
+  * products_status = status on website
   * products_name = product's name
   * products_url = product's url
   * garantie = duration of warranty in months for persons

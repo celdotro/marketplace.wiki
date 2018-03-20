@@ -55,6 +55,7 @@ Un obiect cu urmatoarele atribute
     * end = sfarsit
     * procesare_in = procesare
     * status = status-ul
+    * products_status = statusul pe website
     * products_name = numele produsului
     * products_url = adresa url a produslui
     * garantie = durata garantiei in luni pentru persoanele fizice
