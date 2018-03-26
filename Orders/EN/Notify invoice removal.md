@@ -16,3 +16,4 @@ An object with the following attributes
 * success = 1 => operation was successfully completed
 
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Email/14.notifyInvoiceRemoval.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/14.notifyInvoiceRemoval.php)
