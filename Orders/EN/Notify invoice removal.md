@@ -1,0 +1,18 @@
+# About
+* Send a notification in order to ask for an invoice to be removed
+
+# Class
+celmarket\Email\EmailOrder
+
+# Method
+notifyInvoiceRemoval
+
+# Parameters
+* orders_id = order's ID
+* reason = removal reason
+
+# Response
+An object with the following attributes
+* success = 1 => operation was successfully completed
+
+# Example
