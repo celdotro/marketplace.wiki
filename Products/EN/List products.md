@@ -27,6 +27,7 @@ listProducts
   * products_date_added_max = product's maximum added date
   * products_model = array with products' models - maximum 50 -> array
     * (array element) = product's model
+  * includeTransport = whether or not it includes the transport tax
 
 # Response
 An object with the following attributes

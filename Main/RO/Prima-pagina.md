@@ -66,6 +66,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Preia metode de plata](https://github.com/celdotro/marketplace/wiki/Preia-metode-de-plata)
   * [Schimba modul de plata](https://github.com/celdotro/marketplace/wiki/Schimba-modul-de-plata-al-unei-comenzi)
   * [Finalizeaza comanda](https://github.com/celdotro/marketplace/wiki/Finalizeaza-comanda)
+  * [Tipareste comanda](https://github.com/celdotro/marketplace/wiki/Tipareste-comanda)
 * [Pagini](https://github.com/celdotro/marketplace/wiki/Pagini-(ro))
   * [Listeaza categorii](https://github.com/celdotro/marketplace/wiki/Listare-Pagini)
   * [Salvare](https://github.com/celdotro/marketplace/wiki/Salvare-pagina)

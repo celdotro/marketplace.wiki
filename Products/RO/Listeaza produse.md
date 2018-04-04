@@ -27,6 +27,7 @@ listProducts
   * products_date_added_max = data maxima de adaugare a produsului
   * products_model = array cu lista de modele de produse - maxim 50 -> array
     * (element din array) = modelul unui produs
+  * transport_tax = daca include sau nu taxa de transport
 
 # Raspuns
 Un obiect cu urmatoarele atribute
