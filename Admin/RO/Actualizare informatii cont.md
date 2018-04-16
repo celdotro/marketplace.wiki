@@ -24,6 +24,9 @@ updateAccountInformation
       3. alti_parametri
     * placeholder-ul de valoare va fi scris sub forma $1$ pentru primul parametru, $2$ pentru al doilea si $3$ pentru al treilea
     * exemplu: **http://exemplu.com/api.php?tip_alerta=$1$&valoare_alerta=$2$&alti_parametri=$3$**
+* contactPerson = persoana de contact
+* county = judetul
+* city = localitatea
 
 # Raspuns
 Un obiect cu urmatoarele atribute

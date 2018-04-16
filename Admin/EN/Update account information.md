@@ -23,6 +23,9 @@ updateAccountInformation
     3. other_parameters
   * value placeholder will be written as $1$ for the first parameter, $2$ for the second, and $3$ for the third
   * example: **http://example.com/api.php?alert_type=$1$&alert_value=$2$&other_parameters=$3$**
+* contactPerson = contact person
+* county = county
+* city = city
 
 # Response
 An object with the following attributes
