@@ -85,6 +85,10 @@ An object with the following attributes
   * VAT = product's VAT
   * products_last_modified = date of product's last change
   * products_date_added = product's adding date
+  * total_views = total number of views for the last 5 days
+  * date_views = number of views for each date from the last 5 days
+    * products_views = number of views for each date
+    * data = date
 * count = total number of products whose names fit the filter'so pattern (optional)
 
 # Example

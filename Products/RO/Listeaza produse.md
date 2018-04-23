@@ -86,6 +86,10 @@ Un obiect cu urmatoarele atribute
     * tva = TVA-ul aferent produsului
     * products_last_modified = data ultimei actualizari a produsului
     * products_date_added = data adaugarii produsului
+    * total_views = numarul total de vizualizari din ultimele 5 zile
+    * date_views = numarul de vizualizari pe fiecare data in ultimele 5 zile
+      * products_views = numaruld e vizualizari pe data
+      * data = data
 * count = numarul total de produse care indeplinesc conditiile din filtru
 
 # Exemplu
