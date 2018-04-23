@@ -28,6 +28,7 @@ listProducts
   * products_model = array cu lista de modele de produse - maxim 50 -> array
     * (element din array) = modelul unui produs
   * transport_tax = daca include sau nu taxa de transport
+  * orderByMostViewed = daca este adevarat, produsele vor fi sortate descrescator in functie de numarul de vizualizari
 
 # Raspuns
 Un obiect cu urmatoarele atribute
