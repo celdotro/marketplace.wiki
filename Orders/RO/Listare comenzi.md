@@ -32,7 +32,7 @@ listOrders
     * null, 0 sau sirul vid duc la neaplicarea filtrului
   * order_status = starea comenzii
     * null, 0, **99** sau sirul vid duc la neaplicarea filtrului
-  * group_by_status = true, daca se doreste gruparea in functie de status (implicit), false, altfel  
+  * group_by_status = true sau nesetat, daca se doreste gruparea in functie de status (implicit), false, altfel  
 
 # Raspuns
 Un obiect cu urmatoarele atribute
