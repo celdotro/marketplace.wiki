@@ -33,7 +33,7 @@ listOrders
   * order_status = starea comenzii
     * null, 0, **99** sau sirul vid duc la neaplicarea filtrului
   * group_by_status = true sau nesetat, daca se doreste gruparea in functie de status (implicit), false, altfel
-  * order_by_date_purchased = nesetat, va folosi ordonare descrescatoare in functie de orders_id, DESC, ordonare descrescatoare in functie de date_purchased, ASC ordonare crescatoare in functie de date_purchased
+  * order_by_date_purchased = nesetat, va folosi ordonare in functie de orders_id, DESC, ordonare descrescatoare in functie de date_purchased, ASC ordonare crescatoare in functie de date_purchased
   * min_order = nesetat sau 0, nu va pune un minim comenzii si va sorta descrescator in functie de orders_id, altfel va impune un id minim de comanda si va sorta crescator in functie de orders_id  
 
 # Raspuns
