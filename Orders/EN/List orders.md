@@ -32,6 +32,7 @@ listOrders
     * null, 0 or empty string will render the filter not applicable
   * order_status = order's status
     * null, 0, **99** or empty string will render the filter not applicable
+  * group_by_status = true for the orders to be grouped by status (implicitly), false, otherwise  
 
 # Response
 An object with the following attributes
