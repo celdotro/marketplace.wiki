@@ -86,6 +86,7 @@ Un obiect cu urmatoarele atribute
       * 4 = lipsa stoc
       * 5 = pregatit de livrare
 * observations = observatiile comenzii
+* data_factura = data de import a facturii
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)

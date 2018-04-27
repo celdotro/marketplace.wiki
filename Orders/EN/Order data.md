@@ -86,6 +86,7 @@ An object with the following attributes
     * num = AWB's number
     * status = AWB's status
 * observations = order's observations
+* data_factura = invoice's import date
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)
