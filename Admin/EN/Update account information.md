@@ -26,6 +26,11 @@ updateAccountInformation
 * contactPerson = contact person
 * county = county
 * city = city
+* reg = commercial register number
+  * j1 = first part (J/F/C)
+  * j2 = second part (01-12)
+  * j3 = third part
+  * j4 = fourth part (year)
 
 # Response
 An object with the following attributes

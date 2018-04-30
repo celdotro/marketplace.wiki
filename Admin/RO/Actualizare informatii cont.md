@@ -27,6 +27,11 @@ updateAccountInformation
 * contactPerson = persoana de contact
 * county = judetul
 * city = localitatea
+* reg = numarul din registrul comertului
+  * j1 = prima parte (J/F/C)
+  * j2 = a doua parte (01-12)
+  * j3 = a treia parte
+  * j4 = a patra parte (anul)
 
 # Raspuns
 Un obiect cu urmatoarele atribute
