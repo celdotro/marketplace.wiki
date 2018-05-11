@@ -26,3 +26,4 @@ Orders are automatically imported, contain one or more products and represent th
   * [Change order payment method](https://github.com/celdotro/marketplace/wiki/Change-order-payment-method)
   * [Finish order](https://github.com/celdotro/marketplace/wiki/Finish-order)
   * [Print order](https://github.com/celdotro/marketplace/wiki/Print-order)
+  * [Return product](https://github.com/celdotro/marketplace/wiki/Product-return)

@@ -26,3 +26,4 @@ Comenzile sunt preluate automat, contin unul sau mai multe produse si pe baza lo
   * [Schimba modul de plata](https://github.com/celdotro/marketplace/wiki/Schimba-modul-de-plata-al-unei-comenzi)
   * [Finalizeaza comanda](https://github.com/celdotro/marketplace/wiki/Finalizeaza-comanda)
   * [Tipareste comanda](https://github.com/celdotro/marketplace/wiki/Tipareste-comanda)
+  * [Retur produs](https://github.com/celdotro/marketplace/wiki/Retur-produs)

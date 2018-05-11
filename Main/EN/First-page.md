@@ -64,6 +64,7 @@ The WIKI has a 2 level structure:
   * [Change order payment method](https://github.com/celdotro/marketplace/wiki/Change-order-payment-method)
   * [Finish order](https://github.com/celdotro/marketplace/wiki/Finish-order)
   * [Print order](https://github.com/celdotro/marketplace/wiki/Print-order)
+  * [Return product](https://github.com/celdotro/marketplace/wiki/Product-return)
 * [Pages](https://github.com/celdotro/marketplace/wiki/Pages-(en))
   * [List](https://github.com/celdotro/marketplace/wiki/List-pages)
   * [Save](https://github.com/celdotro/marketplace/wiki/Save-pages)
