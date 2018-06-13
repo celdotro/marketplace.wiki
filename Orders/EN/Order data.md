@@ -80,7 +80,8 @@ An object with the following attributes
       * 4 = out of stock
       * 5 = prepared for delivery
     * products_model = products' model
-  * comments = client's comments
+  * comments = client's comments -> array
+    * (array element) = comment
   * nr_factura = invoice number
   * awb = AWB's details -> object
     * num = AWB's number

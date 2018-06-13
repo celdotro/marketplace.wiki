@@ -77,7 +77,8 @@ Un obiect cu urmatoarele atribute
       * 1 = se doreste deschiderea coletului
     * status_livrare = statusul livrarii
     * products_model = modelul produsului
-  * comments = comentariile clientului
+  * comments = comentariile clientului -> array
+    * (element din array) = comentariu
   * nr_factura = numarul facturii
   * awb = detaliile AWB-ului -> obiect
     * num = numarul AWB-ului
