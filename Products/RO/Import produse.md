@@ -71,6 +71,7 @@ importProducts
          * 0 = __nu are__ inclus ~~TVA~~
          * 1 = __are__ inclus TVA
      * type = update => import de tip update
+     * status = statusul produsului
   3. *hasTVA* = camp **optional** care specifica la nivel general proprietatea de a avea TVA (folositi fie la nivelul fiecarei linii, fie la nivelul produslui, deoarece daca le amestecati, se va considera ca 'pretf' are TVA inclus daca unul dintre acesti parametri are valoarea 1, lucru care poate duce la introducerea de date eronate)
      * nu exista = __nu are__ inclus ~~TVA~~
      * 0 = __nu are__ inclus ~~TVA~~
