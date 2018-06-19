@@ -50,7 +50,12 @@ importProducts
      * bonus = bonus products -> array
        * (array element) = bonus product's model
      * recomandate = value of recommended field
-     * image = picture
+     * image = array of secondary images -> array
+        * (array element) = secondary image
+          * id = image's ID
+            * 0 = new image
+            * != 0 = ID of existing image
+          * url = image's URL  
      * cand = date when it becomes available
      * pret_vechi = former price
      * status = product's status (1 if it's not specified)

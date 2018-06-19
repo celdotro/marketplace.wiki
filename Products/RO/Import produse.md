@@ -51,7 +51,12 @@ importProducts
      * bonus = produsele bonus -> array
        * (element din array) = modelul unui produs folosit ca bonus
      * recomandate = valoare recomandate
-     * image = poza
+     * image = array de imagini secundare -> array
+       * (element din array) = imagine secundara
+         * id = ID-ul imaginii
+           * 0 = imagine noua
+           * != 0 = ID-ul unei imagini existente
+       * url = URL-ul imaginii
      * cand = data de la care este disponibil
      * pret_vechi = pretul vechi
      * status = statusul produsului (1 daca nu e setat)
