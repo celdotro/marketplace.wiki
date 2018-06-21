@@ -104,3 +104,7 @@
   * Preia lista curieri [[RO](https://github.com/celdotro/marketplace/wiki/Preia-lista-curieri)] | Get couriers [[EN](https://github.com/celdotro/marketplace/wiki/Get-couriers)]
   * Preia FAQ categorii [[RO](https://github.com/celdotro/marketplace/wiki/Preia-FAQ-categorii)] | Get categories FAQ [[EN](https://github.com/celdotro/marketplace/wiki/Get-categories-FAQ)]
   * Continut FAQ categorie [[RO](https://github.com/celdotro/marketplace/wiki/Continut-FAQ-categorie)] | Category FAQ contents [[EN](https://github.com/celdotro/marketplace/wiki/Category-FAQ-contents)]
+  * Preia coduri MCC [[RO](https://github.com/celdotro/marketplace/wiki/Preia-coduri-MCC)] | Get MCC Codes [[EN](https://github.com/celdotro/marketplace/wiki/Get-MCC-Codes)]
+  * Atribuie cod MCC [[RO](https://github.com/celdotro/marketplace/wiki/Atribuie-cod-MCC)] | Add MCC Code [[EN](https://github.com/celdotro/marketplace/wiki/Add-MCC-Code)]
+  * Preia MCC-uri atribuite [[RO](https://github.com/celdotro/marketplace/wiki/Preia-MCC-uri-atribuite)] | Get currently used MCC [[EN](https://github.com/celdotro/marketplace/wiki/Get-currently-used-MCC)]
+  * Elimina MCC [[RO](https://github.com/celdotro/marketplace/wiki/Elimina-MCC)] | Remove MCC Code [[EN](https://github.com/celdotro/marketplace/wiki/Remove-MCC-Code)]

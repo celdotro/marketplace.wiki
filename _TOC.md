@@ -104,6 +104,10 @@
   * [Preia lista curieri](https://github.com/celdotro/marketplace/wiki/Preia-lista-curieri)
   * [Preia FAQ categorii](https://github.com/celdotro/marketplace/wiki/Preia-FAQ-categorii)
   * [Continut FAQ categorie](https://github.com/celdotro/marketplace/wiki/Continut-FAQ-categorie)
+  * [Preia coduri MCC](https://github.com/celdotro/marketplace/wiki/Preia-coduri-MCC)
+  * [Atribuie cod MCC](https://github.com/celdotro/marketplace/wiki/Atribuie-cod-MCC)
+  * [Preia MCC-uri atribuite](https://github.com/celdotro/marketplace/wiki/Preia-MCC-uri-atribuite)
+  * [Elimina MCC](https://github.com/celdotro/marketplace/wiki/Elimina-MCC)
 
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -210,3 +214,7 @@
   * [Get couriers](https://github.com/celdotro/marketplace/wiki/Get-couriers)
   * [Get categories FAQ](https://github.com/celdotro/marketplace/wiki/Get-categories-FAQ)
   * [Category FAQ contents](https://github.com/celdotro/marketplace/wiki/Category-FAQ-contents)
+  * [Get MCC Codes](https://github.com/celdotro/marketplace/wiki/Get-MCC-Codes)
+  * [Add MCC Code](https://github.com/celdotro/marketplace/wiki/Add-MCC-Code)
+  * [Get currently used MCC](https://github.com/celdotro/marketplace/wiki/Get-currently-used-MCC)
+  * [Remove MCC Code](https://github.com/celdotro/marketplace/wiki/Remove-MCC-Code)

@@ -28,3 +28,7 @@ Informatii generale despre interactiunea afiliatului cu Corsar Online.
 * [Preia lista curieri](https://github.com/celdotro/marketplace/wiki/Preia-lista-curieri)
 * [Preia FAQ categorii](https://github.com/celdotro/marketplace/wiki/Preia-FAQ-categorii)
 * [Continut FAQ categorie](https://github.com/celdotro/marketplace/wiki/Continut-FAQ-categorie)
+* [Preia coduri MCC](https://github.com/celdotro/marketplace/wiki/Preia-coduri-MCC)
+* [Atribuie cod MCC](https://github.com/celdotro/marketplace/wiki/Atribuie-cod-MCC)
+* [Preia MCC-uri atribuite](https://github.com/celdotro/marketplace/wiki/Preia-MCC-uri-atribuite)
+* [Elimina MCC](https://github.com/celdotro/marketplace/wiki/Elimina-MCC)
