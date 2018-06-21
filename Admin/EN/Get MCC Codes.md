@@ -24,3 +24,4 @@ An object with the following attributes
     * detalii = details
 
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/26.getMccCodes.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/26.getMccCodes.php)

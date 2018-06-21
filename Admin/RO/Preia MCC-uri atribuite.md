@@ -17,3 +17,4 @@ Un obiect cu urmatoarele atribute
   * valoare = MCC
 
 # Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/28.getCurrentMcc.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/28.getCurrentMcc.php)
