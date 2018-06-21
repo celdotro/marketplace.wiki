@@ -81,7 +81,9 @@ An object with the following attributes
       * (key) = category's ID
       * (value) = category's name
   * secondary_images = secondary images -> array
-    * (array element) = path of secondary image
+    * (array element) = secondary image information -> array
+      * url = secondary image's URL
+      * id = secondary image's ID
   * principal = whether the affiliate is principal for the product (1) or not (0)
   * VAT = product's VAT
   * products_last_modified = date of product's last change

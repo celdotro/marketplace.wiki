@@ -82,7 +82,9 @@ Un obiect cu urmatoarele atribute
         * (cheie) = ID-ul categoriei
         * (valoare) = denumirea categoriei
     * secondary_images = imagini secundare -> array
-      * (element din array) = calea catre o imagine secundara
+      * (array element) = informatii despre o imagine secundara -> array
+        * url = URL-ul imaginii secundare
+        * id = ID-ul imaginii secundare
     * principal = specifica daca afiliatul este principal (1) sau nu (0)
     * tva = TVA-ul aferent produsului
     * products_last_modified = data ultimei actualizari a produsului
