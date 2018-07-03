@@ -28,6 +28,7 @@ saveProducts
     * end = end date for special price (must be greater than start)
     * garantie = duration of warranty in months
     * garantie_pj = duration of warranty for companies in months
+    * data_minima = minimum date since when the product is available
 
 # Response
 An object with the following attributes
