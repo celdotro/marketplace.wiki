@@ -1,9 +1,9 @@
 # About
 * Imports a new invoice
-* If there are out of stock products, the invoice cannot be generated
+* If there are out of stock products, the invoice cannot be imported
 
 # Class
-celmarket\Orders\OrderUpdate
+celmarket\Invoices\InvoicesData
 
 # Method
 importInvoice

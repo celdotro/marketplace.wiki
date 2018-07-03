@@ -1,12 +1,12 @@
 # Despre
 * Permite importul unei facturi
-* Daca exista produse fara stoc, factura nu va putea fi generata
+* Daca exista produse fara stoc, factura nu va putea fi importata
 
 # Clasa
-celmarket\Orders\OrderUpdate
+celmarket\Invoices\InvoicesData
 
 # Metoda
-generateInvoice
+importInvoice
 
 # Parametri
 * orders_id = id-ul comenzii
