@@ -28,3 +28,4 @@ An object with the following attributes
 * success = 1 => operation was successfully executed 
 
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/29.finishOrderCombined.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/29.finishOrderCombined.php)
