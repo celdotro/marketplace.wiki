@@ -1,0 +1,30 @@
+# Despre
+Finalizeaza o comanda parcurgand automat toti pasii
+
+# Clasa
+celmarket\Orders\OrdersData
+
+# Metoda
+finishOrderCombined
+
+# Parametri
+* orders_id = ID-ul comenzii
+* serie = seria facturii
+* nr_fact = numarul facturii
+* awb = numarul de AWB
+* idAdresaRidicare = ID-ul adresei de ridicare
+* observations = observatii
+* products = produse -> array
+  * (element din array) = datele aferente unui produs
+    * products_price = pretul produsului
+    * cantitate = cantitatea produsului
+    * tva = tva-ul produsului
+    * id_prod_com = ID-ul produsului din comanda
+    * deschidere_colet = deschiderea coletului
+    * status_livrare = statusul livrarii
+
+# Raspuns
+Un obiect cu urmatoarele atribute
+* success = 1 => operatiunea a fost executata cu succes 
+
+# Exemplu
