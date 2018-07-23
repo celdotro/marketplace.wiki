@@ -15,13 +15,14 @@ finishOrderCombined
 * idAdresaRidicare = pick up address ID
 * observations = observations
 * products = products -> array
-  * (arraty element) = product's data
-    * products_price = product's price
-    * cantitate = product's quantity
-    * tva = product's VAT
-    * id_prod_com = product's order ID
-    * deschidere_colet = package opening
-    * status_livrare = delivery status
+  * (arraty element) = product -> array
+    * (sub-array element) = product's data
+        * products_price = product's price
+        * cantitate = product's quantity
+        * tva = product's VAT
+        * id_prod_com = product's order ID
+        * deschidere_colet = package opening
+        * status_livrare = delivery status
 
 # Response
 An object with the following attributes

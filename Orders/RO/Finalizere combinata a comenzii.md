@@ -15,13 +15,14 @@ finishOrderCombined
 * idAdresaRidicare = ID-ul adresei de ridicare
 * observations = observatii
 * products = produse -> array
-  * (element din array) = datele aferente unui produs
-    * products_price = pretul produsului
-    * cantitate = cantitatea produsului
-    * tva = tva-ul produsului
-    * id_prod_com = ID-ul produsului din comanda
-    * deschidere_colet = deschiderea coletului
-    * status_livrare = statusul livrarii
+  * (element din array) = produs -> array
+    * (element din sub-array) = datele aferente unui produs 
+        * products_price = pretul produsului
+        * cantitate = cantitatea produsului
+        * tva = tva-ul produsului
+        * id_prod_com = ID-ul produsului din comanda
+        * deschidere_colet = deschiderea coletului
+        * status_livrare = statusul livrarii
 
 # Raspuns
 Un obiect cu urmatoarele atribute
