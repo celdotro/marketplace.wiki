@@ -23,6 +23,9 @@ finishOrderCombined
         * id_prod_com = product's order ID
         * deschidere_colet = package opening
         * status_livrare = delivery status
+          * 0 = unverified
+          * 4 = out of stock
+          * 5 = ready for delivery
 
 # Response
 An object with the following attributes

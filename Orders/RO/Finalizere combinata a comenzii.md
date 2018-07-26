@@ -23,6 +23,9 @@ finishOrderCombined
         * id_prod_com = ID-ul produsului din comanda
         * deschidere_colet = deschiderea coletului
         * status_livrare = statusul livrarii
+          * 0 = neverificat
+          * 4 = lipsa stoc
+          * 5 = pregatit de livrare
 
 # Raspuns
 Un obiect cu urmatoarele atribute
