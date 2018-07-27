@@ -1,5 +1,5 @@
 # About
-* Get order questions
+* Get order's questions
 
 # Class
 celmarket\Email\EmailCommunication
