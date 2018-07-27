@@ -23,3 +23,4 @@ According to their **contents**, emails can be split into 2 categories:
 * [Answer return request](https://github.com/celdotro/marketplace/wiki/Retrieve-service-requests)
 * [Notify invoice removal](https://github.com/celdotro/marketplace/wiki/Notify-invoice-removal)
 * [Get order questions](https://github.com/celdotro/marketplace/wiki/Get-order-questions)
+* [Answer order's question](https://github.com/celdotro/marketplace/wiki/Answer-order-question)

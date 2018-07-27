@@ -23,3 +23,4 @@ Din punct de vedere al **continutului** exista 2 categorii de email-uri:
 * [Raspunde cererii de retur](https://github.com/celdotro/marketplace/wiki/Raspunde-cererii-de-retur)
 * [Notificare eliminare factura](https://github.com/celdotro/marketplace/wiki/Notifica-eliminarea-facturii)
 * [Preia intrebari comanda](https://github.com/celdotro/marketplace/wiki/Preia-intrebari-comanda)
+* [Raspunde intrebarii comenzii](https://github.com/celdotro/marketplace/wiki/Raspunde-intrebarii-comenzii)

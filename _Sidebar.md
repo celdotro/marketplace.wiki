@@ -79,6 +79,7 @@
   * Raspunde cererii de retur [[RO](https://github.com/celdotro/marketplace/wiki/Raspunde-cererii-de-retur)] | Answer return request [[EN](https://github.com/celdotro/marketplace/wiki/Retrieve-service-requests)]
   * Notificare eliminare factura [[RO](https://github.com/celdotro/marketplace/wiki/Notifica-eliminarea-facturii)] | Notify invoice removal [[EN](https://github.com/celdotro/marketplace/wiki/Notify-invoice-removal)]
   * Preia intrebari comanda [[RO](https://github.com/celdotro/marketplace/wiki/Preia-intrebari-comanda)] | Get order questions [[EN](https://github.com/celdotro/marketplace/wiki/Get-order-questions)]
+  * Raspunde intrebarii comenzii [[RO](https://github.com/celdotro/marketplace/wiki/Raspunde-intrebarii-comenzii)] | Answer order's question [[EN](https://github.com/celdotro/marketplace/wiki/Answer-order-question)]
 * Informatii administrative [[RO](https://github.com/celdotro/marketplace/wiki/Informatii-administrative)] | Administrative information [[EN](https://github.com/celdotro/marketplace/wiki/Administrative-information)]
   * Date plati facturi [[RO](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)] | Invoices payment data [[EN](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)]
   * Date plati pentru o factura [[RO](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)] | Detailed payment data for an invoice [[EN](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)]
