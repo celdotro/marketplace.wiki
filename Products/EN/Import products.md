@@ -77,6 +77,7 @@ importProducts
          * 0 = __does not__ have the ~~VAT~~ included 
          * 1 = __has__ the VAT included
      * **type** = update => update type import
+     * stauts = product's status
   3. *hasTVA* - this is an **optional** field that specifies at a general level whether the parameter 'pretf' includes the VAT (don't mix it with the line level parameter, try to stick to one of them because the field 'pretf' is considered to include VAT if one of these parameters has the value of 1 and this can lead to erroneous data import)
      * doesn't exist = __does not__ have ~~VAT~~ included
      * 0 = __does not__ have the ~~VAT~~ included 
