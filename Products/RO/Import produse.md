@@ -66,7 +66,7 @@ importProducts
          * nu exista = __nu are__ inclus ~~TVA~~
          * 0 = __nu are__ inclus ~~TVA~~
          * 1 = __are__ inclus TVA
-     * type = insert => import de tip insert
+     * **type** = insert => import de tip insert
      * procesare_in = numarul de zile maxim de livrare (intre 0 si 24) 
   2. *import rapid* (campurile scrise cu caractere aldine sunt obligatorii) -> array
      * **products_model** = modelul produsului
@@ -77,7 +77,7 @@ importProducts
          * nu exista = __nu are__ inclus ~~TVA~~
          * 0 = __nu are__ inclus ~~TVA~~
          * 1 = __are__ inclus TVA
-     * type = update => import de tip update
+     * **type** = update => import de tip update
      * status = statusul produsului
   3. *hasTVA* = camp **optional** care specifica la nivel general proprietatea de a avea TVA (folositi fie la nivelul fiecarei linii, fie la nivelul produslui, deoarece daca le amestecati, se va considera ca 'pretf' are TVA inclus daca unul dintre acesti parametri are valoarea 1, lucru care poate duce la introducerea de date eronate)
      * nu exista = __nu are__ inclus ~~TVA~~
