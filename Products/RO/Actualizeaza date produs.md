@@ -30,6 +30,7 @@ saveProducts
     * garantie = durata garantiei pentru persoanele fizice in luni
     * garantie_pj = durata garantiei pentru persoanele juridice in luni
     * data_minima = data minima de la care produsul este disponibil
+    * stoc = stocul aferent produsului
 
 # Raspuns
 Un obiect cu urmatoarele atribute

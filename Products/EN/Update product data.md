@@ -29,6 +29,7 @@ saveProducts
     * garantie = duration of warranty in months
     * garantie_pj = duration of warranty for companies in months
     * data_minima = minimum date since when the product is available
+    * stoc = product's quantity
 
 # Response
 An object with the following attributes
