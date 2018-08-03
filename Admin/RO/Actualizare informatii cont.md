@@ -14,7 +14,7 @@ updateAccountInformation
 * telephone = numarul de telefon
 * parola = parola afiliatului
 * bank = denumirea bancii (daca banca se afla in lista implicita de banci, atunci ea va fi extrasa automat din IBAN)
-* fullName = denumirea completa a firmei (includeti SC, SA, SRL etc.)
+* (LEGACY - NU FOLOSITI) ~~fullName~~ = denumirea completa a firmei (includeti SC, SA, SRL etc.)
 * hqAddress = adresa sediului
 * description = descrierea firmei
 * api_link = api callback
@@ -27,7 +27,7 @@ updateAccountInformation
 * contactPerson = persoana de contact
 * county = judetul
 * city = localitatea
-* reg = numarul din registrul comertului
+* reg = numarul din registrul comertului -> document json
   * j1 = prima parte (J/F/C)
   * j2 = a doua parte (01-12)
   * j3 = a treia parte

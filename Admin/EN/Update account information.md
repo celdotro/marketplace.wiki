@@ -14,7 +14,7 @@ updateAccountInformation
 * phone number = affiliate's phone number
 * password = affiliate's password
 * bank = bank's name (if the bank is found in the default bank list, then the name will be extracted automatically from the IBAN)
-* fullName = company's full name (include SC, SA, SRL etc.)
+* (LEGACY - DON'T USE) ~~fullName~~ = company's full name (include SC, SA, SRL etc.)
 * description = short description
 * apiLink = api callback
   * link **must** have 3 parameters:
@@ -26,7 +26,7 @@ updateAccountInformation
 * contactPerson = contact person
 * county = county
 * city = city
-* reg = commercial register number
+* reg = commercial register number -> json document
   * j1 = first part (J/F/C)
   * j2 = second part (01-12)
   * j3 = third part
