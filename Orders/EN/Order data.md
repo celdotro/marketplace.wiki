@@ -88,6 +88,10 @@ An object with the following attributes
     * status = AWB's status
 * observations = order's observations
 * data_factura = invoice's import date
+* payment_messages = payment related messages -> array
+  * (array element) = payment related message
+    * at = date
+    * msg = message
 
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)

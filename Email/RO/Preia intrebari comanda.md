@@ -23,6 +23,6 @@ Un obiect cu urmatoarele atribute
        * pentru type = 1
           * message = mesajul afiliatului
           * data = data mesajului
-          * type = tipul mesajului
+          * type = tipul mesajului`
 
 # Exemplu

@@ -88,6 +88,10 @@ Un obiect cu urmatoarele atribute
       * 5 = pregatit de livrare
 * observations = observatiile comenzii
 * data_factura = data de import a facturii
+* payment_messages = mesaje legate de plata -> array
+  * (element din array) = mesaj legat de plata
+    * at = data
+    * msg = mesaj
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)
