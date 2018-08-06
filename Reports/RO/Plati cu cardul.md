@@ -1,0 +1,25 @@
+# Despre
+* Preia datele agregate lunar ale platilor cu cardul
+
+# Clasa
+celmarket\Reports\FinancialReports
+
+# Metoda
+cardPayments
+
+# Parametri
+* dateMin = data minima
+* dateMax = data maxima
+
+# Raspuns
+Un obiect cu urmatoarele atribute
+* monthlyReports = datele agregate pe fiecare luna din interval -> obiect 
+  * (atribut al obiectului) = datele agregate pe o anumita luna din interval 
+    * (numele atributului) = anul si luna (format AAAALL)
+    * (valoarea atributului) = detaliile platilor -> obiect
+      * toPay = suma de platit catre afiliat
+      * paid = suma platita afiliatului
+      * remainder = restul
+      * month = anul si luna raportului (format AAAALL)
+
+# Exemplu

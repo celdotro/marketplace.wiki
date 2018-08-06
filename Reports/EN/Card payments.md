@@ -1,0 +1,25 @@
+# About
+* Retrieves aggregate monthly reports of card payments
+
+# Class
+celmarket\Reports\FinancialReports
+
+# Method
+cardPayments
+
+# Parameters
+* dateMin = minimum date
+* dateMax = maximum date
+
+# Response
+An object with the following attributes
+* monthlyReports = aggregated data for each month of the specified interval -> object
+  * (object's attribute) = aggregated data for a month of the specified interval 
+    * (attribute's name) = year and month (YYYYMM format)
+    * (attribute's value) = payment details -> object
+      * toPay = sum to be paid to the affiliate
+      * paid = sum already paid to the affiliate
+      * remainder = remainder sum
+      * month = year and month of the report (YYYYMM format)
+
+# Example
