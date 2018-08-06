@@ -134,3 +134,4 @@ The WIKI has a 2 level structure:
   * [Add MCC Code](https://github.com/celdotro/marketplace/wiki/Add-MCC-Code)
   * [Get currently used MCC](https://github.com/celdotro/marketplace/wiki/Get-currently-used-MCC)
   * [Remove MCC Code](https://github.com/celdotro/marketplace/wiki/Remove-MCC-Code)
+* [Reports](https://github.com/celdotro/marketplace/wiki/Reports)

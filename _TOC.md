@@ -111,6 +111,7 @@
   * [Atribuie cod MCC](https://github.com/celdotro/marketplace/wiki/Atribuie-cod-MCC)
   * [Preia MCC-uri atribuite](https://github.com/celdotro/marketplace/wiki/Preia-MCC-uri-atribuite)
   * [Elimina MCC](https://github.com/celdotro/marketplace/wiki/Elimina-MCC)
+* [Rapoarte](https://github.com/celdotro/marketplace/wiki/Rapoarte)
 
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -224,3 +225,4 @@
   * [Add MCC Code](https://github.com/celdotro/marketplace/wiki/Add-MCC-Code)
   * [Get currently used MCC](https://github.com/celdotro/marketplace/wiki/Get-currently-used-MCC)
   * [Remove MCC Code](https://github.com/celdotro/marketplace/wiki/Remove-MCC-Code)
+* [Reports](https://github.com/celdotro/marketplace/wiki/Reports)
