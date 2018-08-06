@@ -112,3 +112,4 @@
   * Preia MCC-uri atribuite [[RO](https://github.com/celdotro/marketplace/wiki/Preia-MCC-uri-atribuite)] | Get currently used MCC [[EN](https://github.com/celdotro/marketplace/wiki/Get-currently-used-MCC)]
   * Elimina MCC [[RO](https://github.com/celdotro/marketplace/wiki/Elimina-MCC)] | Remove MCC Code [[EN](https://github.com/celdotro/marketplace/wiki/Remove-MCC-Code)]
 * Rapoarte [[RO](https://github.com/celdotro/marketplace/wiki/Rapoarte)] | Reports [[EN](https://github.com/celdotro/marketplace/wiki/Reports)]
+  * Plati cu cardul [[RO](https://github.com/celdotro/marketplace/wiki/Plati-cu-cardul)] | Card payments [[EN](https://github.com/celdotro/marketplace/wiki/Card-payments)]
