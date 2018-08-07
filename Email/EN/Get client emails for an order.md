@@ -29,6 +29,7 @@ An object with the following attributes
     * generated = date of list generation
     * children = emails received as a reply to the current email -> array
       * (array element) = object that describes an email (contains the attributes presented so far)
-
+    * hasAttachments = number of attachments
+    * id_email = email's ID
 # Example
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/2.getClientEmailsForOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/2.getClientEmailsForOrder.php)

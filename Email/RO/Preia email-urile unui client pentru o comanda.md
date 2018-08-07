@@ -29,6 +29,8 @@ Un obiect cu urmatoarele atribute
     * generated = data la care a fost generata lista
     * children = email-urile care au fost primite ca reply la email-ul curent -> array
       * (element din array) = obiect care descrie un email (are atributele enumerate pana acum)
+    * hasAttachments = numarul de atasamente
+    * id_email = ID-ul email-ului
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/2.getClientEmailsForOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/2.getClientEmailsForOrder.php)
