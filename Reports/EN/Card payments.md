@@ -24,3 +24,4 @@ An object with the following attributes
       * paymentDate = date of payment
 
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Reports/1.cardPayments.php](https://github.com/celdotro/marketplace_examples/blob/master/Reports/1.cardPayments.php)

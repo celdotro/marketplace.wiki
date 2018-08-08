@@ -24,3 +24,4 @@ Un obiect cu urmatoarele atribute
       * paymentDate = data platii
 
 # Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Reports/1.cardPayments.php](https://github.com/celdotro/marketplace_examples/blob/master/Reports/1.cardPayments.php)
