@@ -21,5 +21,6 @@ An object with the following attributes
       * paid = sum already paid to the affiliate
       * remainder = remainder sum
       * month = year and month of the report (YYYYMM format)
+      * paymentDate = date of payment
 
 # Example

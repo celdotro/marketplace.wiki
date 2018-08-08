@@ -21,5 +21,6 @@ Un obiect cu urmatoarele atribute
       * paid = suma platita afiliatului
       * remainder = restul
       * month = anul si luna raportului (format AAAALL)
+      * paymentDate = data platii
 
 # Exemplu
