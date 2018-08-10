@@ -19,3 +19,4 @@ An object with the following attributes
 * mime = attachment's mime type
 
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Email/19.downloadOrderEmailAttachment.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/19.downloadOrderEmailAttachment.php)

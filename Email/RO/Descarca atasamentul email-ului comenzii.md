@@ -19,3 +19,4 @@ Un obiect cu urmatoarele atribute
 * mime = tipul mime al fisierului
 
 # Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Email/19.downloadOrderEmailAttachment.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/19.downloadOrderEmailAttachment.php)
