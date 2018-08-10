@@ -15,3 +15,4 @@ An object with the following attributes
 * number of unanswered return requests
 
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Email/15.countReturnRequests.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/15.countReturnRequests.php)

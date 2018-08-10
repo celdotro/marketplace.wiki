@@ -15,3 +15,4 @@ Un obiect cu urmatoarele atribute
 * numarul de cereri de retur fara raspuns
 
 # Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Email/15.countReturnRequests.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/15.countReturnRequests.php)
