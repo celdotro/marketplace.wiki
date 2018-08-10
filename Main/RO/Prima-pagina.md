@@ -104,6 +104,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Notificare eliminare factura](https://github.com/celdotro/marketplace/wiki/Notifica-eliminarea-facturii)
   * [Preia intrebari comanda](https://github.com/celdotro/marketplace/wiki/Preia-intrebari-comanda)
   * [Raspunde intrebarii comenzii](https://github.com/celdotro/marketplace/wiki/Raspunde-intrebarii-comenzii)
+  * [Descarca atasamentul email-ului comenzii](https://github.com/celdotro/marketplace/wiki/Descarca-atasamentul-email-ului-comenzii)
 * [Informatii administrative](https://github.com/celdotro/marketplace/wiki/Informatii-administrative)
   * [Date plati facturi](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)
   * [Date plati pentru o factura](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)

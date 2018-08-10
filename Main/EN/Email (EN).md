@@ -24,3 +24,4 @@ According to their **contents**, emails can be split into 2 categories:
 * [Notify invoice removal](https://github.com/celdotro/marketplace/wiki/Notify-invoice-removal)
 * [Get order questions](https://github.com/celdotro/marketplace/wiki/Get-order-questions)
 * [Answer order's question](https://github.com/celdotro/marketplace/wiki/Answer-order-question)
+* [Download order email attachment](https://github.com/celdotro/marketplace/wiki/Download-order-email-attachment)
