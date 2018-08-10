@@ -1,0 +1,21 @@
+# About
+* Downloads an attachment belonging to an order's email and other relevant information regarding the attachment
+
+# Class
+celmarket\Email\EmailOrder
+
+# Method
+downloadOrderEmailAttachment
+
+# Parameters
+* emailID = email's ID
+* attachmentNumber = attachment's number
+
+# Response
+An object with the following attributes
+* type = attachment's type
+* filename = attached file's name
+* attachment = attachment's contents encoded in base64
+* mime = attachment's mime type
+
+# Example
