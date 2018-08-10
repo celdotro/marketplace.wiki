@@ -1,5 +1,5 @@
 # Despre
-* Preia  numarul de cereri de retur la care nu s-a raspuns
+* Preia numarul de cereri de retur la care nu s-a raspuns
 
 # Clasa
 celmarket\Email\EmailCommunication;

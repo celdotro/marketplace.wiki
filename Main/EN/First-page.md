@@ -104,6 +104,7 @@ The WIKI has a 2 level structure:
   * [Get order questions](https://github.com/celdotro/marketplace/wiki/Get-order-questions)
   * [Answer order's question](https://github.com/celdotro/marketplace/wiki/Answer-order-question)
   * [Download order email attachment](https://github.com/celdotro/marketplace/wiki/Download-order-email-attachment)
+  * [Count return requests](https://github.com/celdotro/marketplace/wiki/Count-return-requests)
 * [Administrative information](https://github.com/celdotro/marketplace/wiki/Administrative-information)
   * [Invoices payment data](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)
   * [Detailed payments for an invoice](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)

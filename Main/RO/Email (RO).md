@@ -25,3 +25,4 @@ Din punct de vedere al **continutului** exista 2 categorii de email-uri:
 * [Preia intrebari comanda](https://github.com/celdotro/marketplace/wiki/Preia-intrebari-comanda)
 * [Raspunde intrebarii comenzii](https://github.com/celdotro/marketplace/wiki/Raspunde-intrebarii-comenzii)
 * [Descarca atasamentul email-ului comenzii](https://github.com/celdotro/marketplace/wiki/Descarca-atasamentul-email-ului-comenzii)
+* [Numara cererile de retur](https://github.com/celdotro/marketplace/wiki/Numara-cererile-de-retur)
