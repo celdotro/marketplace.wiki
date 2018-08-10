@@ -106,6 +106,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Raspunde intrebarii comenzii](https://github.com/celdotro/marketplace/wiki/Raspunde-intrebarii-comenzii)
   * [Descarca atasamentul email-ului comenzii](https://github.com/celdotro/marketplace/wiki/Descarca-atasamentul-email-ului-comenzii)
   * [Numara cererile de retur](https://github.com/celdotro/marketplace/wiki/Numara-cererile-de-retur)
+  * [Trimitere notificare de stergere a AWB-ului](https://github.com/celdotro/marketplace/wiki/Trimite-notificare-de-stergere-a-AWB-ului)
 * [Informatii administrative](https://github.com/celdotro/marketplace/wiki/Informatii-administrative)
   * [Date plati facturi](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)
   * [Date plati pentru o factura](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)
