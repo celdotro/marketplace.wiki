@@ -137,5 +137,6 @@ The WIKI has a 2 level structure:
   * [Add MCC Code](https://github.com/celdotro/marketplace/wiki/Add-MCC-Code)
   * [Get currently used MCC](https://github.com/celdotro/marketplace/wiki/Get-currently-used-MCC)
   * [Remove MCC Code](https://github.com/celdotro/marketplace/wiki/Remove-MCC-Code)
+  * [Retrieve information about categories access](https://github.com/celdotro/marketplace/wiki/Retrieve-category-access)
 * [Reports](https://github.com/celdotro/marketplace/wiki/Reports)
   * [Card payments](https://github.com/celdotro/marketplace/wiki/Card-payments)

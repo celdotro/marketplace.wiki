@@ -21,3 +21,4 @@ An object with the following attributes
     * subcategories
     
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/31.getCategoriesAccess.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/31.getCategoriesAccess.php)

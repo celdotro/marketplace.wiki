@@ -114,6 +114,7 @@
   * [Atribuie cod MCC](https://github.com/celdotro/marketplace/wiki/Atribuie-cod-MCC)
   * [Preia MCC-uri atribuite](https://github.com/celdotro/marketplace/wiki/Preia-MCC-uri-atribuite)
   * [Elimina MCC](https://github.com/celdotro/marketplace/wiki/Elimina-MCC)
+  * [Preia informatii despre accesul la categorii](https://github.com/celdotro/marketplace/wiki/Preia-accesul-la--categorii)
 * [Rapoarte](https://github.com/celdotro/marketplace/wiki/Rapoarte)
   * [Plati cu cardul](https://github.com/celdotro/marketplace/wiki/Plati-cu-cardul)
 
@@ -232,5 +233,6 @@
   * [Add MCC Code](https://github.com/celdotro/marketplace/wiki/Add-MCC-Code)
   * [Get currently used MCC](https://github.com/celdotro/marketplace/wiki/Get-currently-used-MCC)
   * [Remove MCC Code](https://github.com/celdotro/marketplace/wiki/Remove-MCC-Code)
+  * [Retrieve information about categories access](https://github.com/celdotro/marketplace/wiki/Retrieve-category-access)
 * [Reports](https://github.com/celdotro/marketplace/wiki/Reports)
   * [Card payments](https://github.com/celdotro/marketplace/wiki/Card-payments)

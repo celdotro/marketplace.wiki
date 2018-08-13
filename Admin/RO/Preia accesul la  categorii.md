@@ -21,3 +21,4 @@ Un obiect cu urmatoarele atribute
     * subcategorii 
 
 # Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/31.getCategoriesAccess.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/31.getCategoriesAccess.php)
