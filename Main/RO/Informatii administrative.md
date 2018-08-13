@@ -33,3 +33,4 @@ Informatii generale despre interactiunea afiliatului cu Corsar Online.
 * [Preia MCC-uri atribuite](https://github.com/celdotro/marketplace/wiki/Preia-MCC-uri-atribuite)
 * [Elimina MCC](https://github.com/celdotro/marketplace/wiki/Elimina-MCC)
 * [Preia informatii despre accesul la categorii](https://github.com/celdotro/marketplace/wiki/Preia-accesul-la--categorii)
+* [Cere acces la o categorie](https://github.com/celdotro/marketplace/wiki/Cere-acces-la-o-categorie)

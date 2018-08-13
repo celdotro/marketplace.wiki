@@ -139,5 +139,6 @@ WIKI-ul este structurat pe 2 nivele:
   * [Preia MCC-uri atribuite](https://github.com/celdotro/marketplace/wiki/Preia-MCC-uri-atribuite)
   * [Elimina MCC](https://github.com/celdotro/marketplace/wiki/Elimina-MCC)
   * [Preia informatii despre accesul la categorii](https://github.com/celdotro/marketplace/wiki/Preia-accesul-la--categorii)
+  * [Cere acces la o categorie](https://github.com/celdotro/marketplace/wiki/Cere-acces-la-o-categorie)
 * [Rapoarte](https://github.com/celdotro/marketplace/wiki/Rapoarte)
   * [Plati cu cardul](https://github.com/celdotro/marketplace/wiki/Plati-cu-cardul)
