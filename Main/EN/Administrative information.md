@@ -34,3 +34,4 @@ General information about the affiliate's interaction with Corsar Online.
 * [Remove MCC Code](https://github.com/celdotro/marketplace/wiki/Remove-MCC-Code)
 * [Retrieve information about categories access](https://github.com/celdotro/marketplace/wiki/Retrieve-category-access)
 * [Request category access](https://github.com/celdotro/marketplace/wiki/Request-category-access)
+* [Category access request list](https://github.com/celdotro/marketplace/wiki/Retrieve-access-requests)
