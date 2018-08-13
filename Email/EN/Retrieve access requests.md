@@ -22,3 +22,4 @@ An object with the following attributes
   * rezolvat = status
 
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/33.getCategoryAccessRequests.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/33.getCategoryAccessRequests.php)
