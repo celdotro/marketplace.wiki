@@ -16,8 +16,10 @@ An object with the following attributes
   * if it is a leaf
     * id = category's ID
     * access = whether it has access or not
+    * name = category's name
   * if it isn't
     * access = whether it has access or not
+    * name = category's name
     * subcategories
     
 # Example

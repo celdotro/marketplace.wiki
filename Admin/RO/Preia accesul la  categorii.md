@@ -16,8 +16,10 @@ Un obiect cu urmatoarele atribute
   * daca este frunza
     * id = id-ul categoriei
     * access = daca are sau nu acces
+    * name = denumirea categoriei
   * daca nu
     * access = daca are sau nu acces
+    * name = denumirea categoriei
     * subcategorii 
 
 # Exemplu
