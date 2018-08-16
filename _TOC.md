@@ -119,6 +119,7 @@
   * [Lista cereri acces la categorii](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-acces-la--categorii)
   * [Abonare la newsletter API](https://github.com/celdotro/marketplace/wiki/Abonare-la-newsletter-API)
   * [Dezabonare de la newsletter API](https://github.com/celdotro/marketplace/wiki/Dezabonare-de-la-newsletter-API)
+  * [Status abonare newsletter API](https://github.com/celdotro/marketplace/wiki/Status-abonare-newsletter-API)
 * [Rapoarte](https://github.com/celdotro/marketplace/wiki/Rapoarte)
   * [Plati cu cardul](https://github.com/celdotro/marketplace/wiki/Plati-cu-cardul)
 
@@ -242,5 +243,6 @@
   * [Category access request list](https://github.com/celdotro/marketplace/wiki/Retrieve-access-requests)
   * [Subscribe to API newsletter](https://github.com/celdotro/marketplace/wiki/Subscribe-to-API-newsletter)
   * [Unsubscribe from API newsletter](https://github.com/celdotro/marketplace/wiki/Unsubscribe-from-API-newsletter)
+  * [Subscription status to API newsletter](https://github.com/celdotro/marketplace/wiki/Subscription-status-to-API-newsletter)
 * [Reports](https://github.com/celdotro/marketplace/wiki/Reports)
   * [Card payments](https://github.com/celdotro/marketplace/wiki/Card-payments)
