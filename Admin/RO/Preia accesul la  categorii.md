@@ -12,15 +12,12 @@ getCategoriesAccess
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* (atribut al obiectului) = categorie
-  * daca este frunza
+* categories = categorii
     * id = id-ul categoriei
     * access = daca are sau nu acces
     * name = denumirea categoriei
-  * daca nu
-    * access = daca are sau nu acces
-    * name = denumirea categoriei
-    * subcategorii 
+    * children = subcategorii
+* access = categoriile la care exista deja acces
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/31.getCategoriesAccess.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/31.getCategoriesAccess.php)
