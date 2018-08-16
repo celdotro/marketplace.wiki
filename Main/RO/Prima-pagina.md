@@ -142,5 +142,6 @@ WIKI-ul este structurat pe 2 nivele:
   * [Cere acces la o categorie](https://github.com/celdotro/marketplace/wiki/Cere-acces-la-o-categorie)
   * [Lista cereri acces la categorii](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-acces-la--categorii)
   * [Abonare la newsletter API](https://github.com/celdotro/marketplace/wiki/Abonare-la-newsletter-API)
+  * [Dezabonare de la newsletter API](https://github.com/celdotro/marketplace/wiki/Dezabonare-de-la-newsletter-API)
 * [Rapoarte](https://github.com/celdotro/marketplace/wiki/Rapoarte)
   * [Plati cu cardul](https://github.com/celdotro/marketplace/wiki/Plati-cu-cardul)
