@@ -17,3 +17,4 @@ An object with the following attributes
   * 0 = unsubscribed
 
 # Example
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/36.getApiNewsletterSubscriptionStatus.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/36.getApiNewsletterSubscriptionStatus.php)

@@ -17,3 +17,4 @@ Un obiect cu urmatoarele atribute
   * 0 = dezabonat
 
 # Exemplu
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/36.getApiNewsletterSubscriptionStatus.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/36.getApiNewsletterSubscriptionStatus.php)
