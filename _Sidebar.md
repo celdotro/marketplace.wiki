@@ -117,5 +117,6 @@
   * Preia informatii despre accesul la categorii [[RO](https://github.com/celdotro/marketplace/wiki/Preia-accesul-la--categorii)] | Retrieve information about categories access [[EN](https://github.com/celdotro/marketplace/wiki/Retrieve-category-access)]
   * Cere acces la o categorie [[RO](https://github.com/celdotro/marketplace/wiki/Cere-acces-la-o-categorie)] | Request category access [[EN](https://github.com/celdotro/marketplace/wiki/Request-category-access)]
   * Lista cereri acces la categorii [[RO](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-acces-la--categorii)] | Category access request list [[EN](https://github.com/celdotro/marketplace/wiki/Retrieve-access-requests)]
+  * Abonare la newsletter API [[RO](https://github.com/celdotro/marketplace/wiki/Abonare-la-newsletter-API)] | Subscribe to API newsletter [[EN](https://github.com/celdotro/marketplace/wiki/Subscribe-to-API-newsletter)]
 * Rapoarte [[RO](https://github.com/celdotro/marketplace/wiki/Rapoarte)] | Reports [[EN](https://github.com/celdotro/marketplace/wiki/Reports)]
   * Plati cu cardul [[RO](https://github.com/celdotro/marketplace/wiki/Plati-cu-cardul)] | Card payments [[EN](https://github.com/celdotro/marketplace/wiki/Card-payments)]

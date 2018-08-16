@@ -35,3 +35,4 @@ Informatii generale despre interactiunea afiliatului cu Corsar Online.
 * [Preia informatii despre accesul la categorii](https://github.com/celdotro/marketplace/wiki/Preia-accesul-la--categorii)
 * [Cere acces la o categorie](https://github.com/celdotro/marketplace/wiki/Cere-acces-la-o-categorie)
 * [Lista cereri acces la categorii](https://github.com/celdotro/marketplace/wiki/Preia-cererile-de-acces-la--categorii)
+* [Abonare la newsletter API](https://github.com/celdotro/marketplace/wiki/Abonare-la-newsletter-API)

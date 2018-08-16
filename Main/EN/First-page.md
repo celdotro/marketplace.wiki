@@ -140,5 +140,6 @@ The WIKI has a 2 level structure:
   * [Retrieve information about categories access](https://github.com/celdotro/marketplace/wiki/Retrieve-category-access)
   * [Request category access](https://github.com/celdotro/marketplace/wiki/Request-category-access)
   * [Category access request list](https://github.com/celdotro/marketplace/wiki/Retrieve-access-requests)
+  * [Subscribe to API newsletter](https://github.com/celdotro/marketplace/wiki/Subscribe-to-API-newsletter)
 * [Reports](https://github.com/celdotro/marketplace/wiki/Reports)
   * [Card payments](https://github.com/celdotro/marketplace/wiki/Card-payments)
