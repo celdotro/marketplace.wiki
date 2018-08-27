@@ -10,12 +10,12 @@ addAddress
 # Parametri
 * address = noua adresa
 * id_curier = ID-ul curierului (optional)
+* accData = datele contului de curier
 
 # Raspuns
 Un obiect cu urmatoarele atribute
 * address = adresa
 * courier = curierul folosit
-* accData = datele contului de curier
 
 # Exemplu
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/4.addAddress.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/4.addAddress.php)
