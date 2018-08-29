@@ -13,5 +13,18 @@ printAwb
 # Response
 Base64 encoded PDF document.
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/AWB/3.printAwb.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/3.printAwb.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "cmd": 1 
+  },
+  
+  "response": {
+    "X"
+  }
+}
+```

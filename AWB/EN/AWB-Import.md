@@ -16,5 +16,20 @@ importAwb
 An object with the following attributes
 * success = 1 => operation successfully executed
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/AWB/1.importAWB.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/1.importAWB.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "cmd": 1,
+   "awb": 1,
+   "idAdresaRidicare": 1 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```
