@@ -16,5 +16,18 @@ Un obiect cu urmatoarele atribute
   * denumire = MCC
   * valoare = MCC
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/28.getCurrentMcc.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/28.getCurrentMcc.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "1": 1 
+  }
+}
+```

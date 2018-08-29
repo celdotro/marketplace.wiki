@@ -16,5 +16,18 @@ Un obiect cu urmatoarele atribute
   * 1 = abonat
   * 0 = dezabonat
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/36.getApiNewsletterSubscriptionStatus.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/36.getApiNewsletterSubscriptionStatus.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "status": 0
+  }
+}
+```

@@ -26,6 +26,34 @@ Un obiect cu urmatoarele atribute
     * detalii = detalii
     * descriere_categorie_romana = descrierea categoriei in limba romana
     * detalii_romana = detaliile categoriei in limba romana
+* count = numaruld e MCC-uri gasite
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/26.getMccCodes.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/26.getMccCodes.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "filters": {
+    "mcc": "X",
+    "descriere": "X",
+    "descriere_romana": "X"
+   } 
+  },
+  
+  "response": {
+    "mcc": [
+      {
+        "mcc": "X",
+        "tcc": "X",
+        "descriere_categorie": "X",
+        "tip_flux_preaprobare": "X",
+        "detalii": "X",
+        "descirere_categorie_romana": "X",
+        "detalii_romana": "X"
+      }
+    ]
+  }
+}
+```

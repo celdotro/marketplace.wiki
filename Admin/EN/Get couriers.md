@@ -16,5 +16,21 @@ An object with the following attributes
   * id = courier's ID
   * label = courier's name
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/23.getCouriersList.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/23.getCouriersList.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "0": {
+    "id": 1,
+    "label": "X"
+   } 
+  }
+}
+```

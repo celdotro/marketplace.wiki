@@ -16,5 +16,21 @@ Un obiect cu urmatoarele atribute
   * id = id-ul curierului
   * label = numele curierului
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/23.getCouriersList.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/23.getCouriersList.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "0": {
+    "id": 1,
+    "label": "X"
+   } 
+  }
+}
+```

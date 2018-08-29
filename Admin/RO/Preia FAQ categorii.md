@@ -8,13 +8,30 @@ celmarket\Admin\AdminInformation
 getCategoriesFaq
 
 # Parametri
+(niciun parametru)
 
 # Raspuns
 Un obiect cu urmatoarele atribute
 * categorii = categoriile gasite -> array
   * (element din array) = categorie
-    * (cheie) = id-ul categoriei
-    * (valoare) = denumirea FAQ-ului categoriei
+    * id = id-ul categoriei
+    * name = denumirea FAQ-ului categoriei
+    * cate
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/24.getCategoriesFaq.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/24.getCategoriesFaq.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "id": 1,
+   "name": "X",
+   "cate": "X" 
+  }
+}
+```

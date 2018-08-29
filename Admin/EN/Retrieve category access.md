@@ -19,5 +19,26 @@ An object with the following attributes
   * children = category's children
 * access = categories to which the current affiliate already has access
     
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/31.getCategoriesAccess.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/31.getCategoriesAccess.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "categories": [
+    {
+      "id": 1,
+      "access": 0,
+      "name": "X",
+      "children": []
+    }
+   ],
+   "access": "X"
+  }
+}
+```

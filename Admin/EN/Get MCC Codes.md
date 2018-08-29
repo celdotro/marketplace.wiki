@@ -27,5 +27,32 @@ An object with the following attributes
     * descriere_categorie_romana = category description in Romanian
     * detalii_romana = details in Romanian
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/26.getMccCodes.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/26.getMccCodes.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "filters": {
+    "mcc": "X",
+    "descriere": "X",
+    "descriere_romana": "X"
+   } 
+  },
+  
+  "response": {
+    "mcc": [
+      {
+        "mcc": "X",
+        "tcc": "X",
+        "descriere_categorie": "X",
+        "tip_flux_preaprobare": "X",
+        "detalii": "X",
+        "descirere_categorie_romana": "X",
+        "detalii_romana": "X"
+      }
+    ]
+  }
+}
+```

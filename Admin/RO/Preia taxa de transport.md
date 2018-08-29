@@ -12,10 +12,29 @@ getTransportTax
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* (taxe) = array
+* categ = taxa pentru fiecare categorie
+* default = implicit -> array
   * id_categorie = ID-ul categoriei
   * limita = limita
   * valoare = valoarea
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/13.getTransportTax.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/13.getTransportTax.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "id": 1 
+  },
+  
+  "response": {
+    "categ": [],
+    "default": {
+      "id_categorie": 1,
+      "limit": 1,
+      "valoare": 1
+    }
+  }
+}
+```

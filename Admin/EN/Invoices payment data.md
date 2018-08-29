@@ -36,5 +36,37 @@ An object with the following attributes
     * suma = paid amount
     * affiliate = affiliate's name
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/1.getInvoicesData.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/1.getInvoicesData.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    "paymentStatus": 1,
+    "numInvoice": 7,
+    "startDate_inv": "2018-01-01",
+    "endDate_inv": "2018-12-31",
+    "numOrder": 1,
+    "startDate_order": "2018-01-01",
+    "endDate_order": "2018-12-31",
+    "page": 1
+  },
+
+  "response": {
+    "numPages": 1,
+    "currPage": 0,
+    "invoices": [
+      {
+        "nr_factura": 1,
+        "valoare_factura": 1,
+        "data_facturii": "2018-06-06",
+        "data_comenzii": "2018-06-06",
+        "ramas": 1,
+        "suma": 1,
+        "affiliate": 1
+      }
+    ]
+  }
+}
+```

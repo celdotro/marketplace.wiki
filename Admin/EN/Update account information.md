@@ -36,8 +36,38 @@ updateAccountInformation
 An object with the following attributes
 * success = 1 => the operation was successful
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/8.updateAccountInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/8.updateAccountInformation.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    "cif": "X",
+    "iban": "X",
+    "telephone": "X",
+    "parola": "X",
+    "bank": "X",
+    "hqAddress": "X",
+    "description": "x",
+    "api_link": "X",
+    "contactPerson": "X",
+    "county": "X",
+    "city": "X",
+    "reg": {
+      "j1": "X",
+      "j2": "X",
+      "j3": "X",
+      "j4": "X"
+    }
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```
+
 
 # List of values sent through api_link
  * (1) = 0 = test link (first call after insert) (2) = 0 (3) = []

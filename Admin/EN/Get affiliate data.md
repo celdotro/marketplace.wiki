@@ -14,5 +14,18 @@ getAffiliateData
 An object with the following attributes
 * nume_furnizor = affiliate's name
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/21.GetAffiliateData.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/21.GetAffiliateData.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "nume_furnizor": "X" 
+  }
+}
+```

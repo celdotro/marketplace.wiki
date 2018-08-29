@@ -23,6 +23,55 @@ Un obiect cu urmatoarele atribute
   * name = numele categoriei
   * commission = comisionul categoriei
   * children = copiii categoriei -> array
+* api_link = link-ul catre API
+* allowCreditCard = permite cardul de credit
+* judet = judet
+* localitate = localitate
+* person = persoana
+* description = descriere
+* reg = registrul comertului -> obiect
+  * j1
+  * j2
+  * j3
+  * j4
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/9.getAccountInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/9.getAccountInformation.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+    "IBAN": "X",
+    "CIF": "X",
+    "telefon": "X",
+    "bank": "X",
+    "fullName": "X",
+    "hqAddress": "X",
+    "description": "x,",
+    "commission_categories":[
+      {
+        "name": "X",
+        "commission": 1,
+        "children": []
+      }
+    ],
+    "api_link": "X",
+    "allowCredtCard": 0,
+    "judet": "X",
+    "localitate": "X",
+    "person": "X",
+    "descirption": "X",
+    "reg": {
+      "j1": "X",
+      "j2": "X",
+      "j3": "X",
+      "j4": "X"
+    }
+  }
+}
+```

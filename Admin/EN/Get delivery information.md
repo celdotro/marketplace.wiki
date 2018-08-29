@@ -22,5 +22,23 @@ An object with the following attributes
   * \> 0 = tax amount
 * baza = base price for transport
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/17.getDeliveryInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/17.getDeliveryInformation.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "minimTara": 1,
+      "minimBucuresti": 1,
+      "kgIncluse": 1,
+      "pretKgInPlus": 1,
+      "deschidere colet": 0,
+      "baza": 0  
+  }
+}
+```

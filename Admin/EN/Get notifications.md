@@ -22,5 +22,25 @@ An object with the following attributes
     * href = internal link
 * currentServerTime = current time on server
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/19.getNotifications.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/19.getNotifications.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+    "0": {
+      "id": 1,
+      "title": "X",
+      "message": "X",
+      "date": "01-01-2018",
+      "seen": 1,
+      "href": "X"
+    }
+  }
+}
+```

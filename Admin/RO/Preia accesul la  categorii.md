@@ -19,5 +19,26 @@ Un obiect cu urmatoarele atribute
     * children = subcategorii
 * access = categoriile la care exista deja acces
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/31.getCategoriesAccess.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/31.getCategoriesAccess.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "categories": [
+    {
+      "id": 1,
+      "access": 0,
+      "name": "X",
+      "children": []
+    }
+   ],
+   "access": "X"
+  }
+}
+```

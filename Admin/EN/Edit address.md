@@ -18,5 +18,20 @@ editAddress
 An object with the following attributes
 * address = address provided by Google Maps API
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/5.editAddress.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/5.editAddress.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    "id": 1,
+    "address": "x",
+    "courier": 0
+  },
+  
+  "response": {
+    "address": "x"
+  }
+}
+```

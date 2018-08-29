@@ -22,5 +22,25 @@ Un obiect cu urmatoarele atribute
     * href = link-ul intern
 * currentServerTime = timpul curent pe server
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/19.getNotifications.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/19.getNotifications.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+    "0": {
+      "id": 1,
+      "title": "X",
+      "message": "X",
+      "date": "01-01-2018",
+      "seen": 1,
+      "href": "X"
+    }
+  }
+}
+```

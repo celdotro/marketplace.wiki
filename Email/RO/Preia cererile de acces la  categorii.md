@@ -21,5 +21,24 @@ Un obiect cu urmatoarele atribute
   * data = data cererii
   * rezolvat = status
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/33.getCategoryAccessRequests.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/33.getCategoryAccessRequests.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "availability": 1 
+  },
+  
+  "response": {
+    "requests":[
+      {
+        "category_id": 1,
+        "data": "01-01-2018",
+        "rezolvat": 1
+      }
+    ]
+  }
+}
+```

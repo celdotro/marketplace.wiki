@@ -16,5 +16,18 @@ An object with the following attributes
   * name = MCC
   * value = MCC
   
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/28.getCurrentMcc.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/28.getCurrentMcc.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "1": 1 
+  }
+}
+```

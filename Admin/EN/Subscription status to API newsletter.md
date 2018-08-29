@@ -16,5 +16,18 @@ An object with the following attributes
   * 1 = subscribed
   * 0 = unsubscribed
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/36.getApiNewsletterSubscriptionStatus.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/36.getApiNewsletterSubscriptionStatus.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "status": 0
+  }
+}
+```

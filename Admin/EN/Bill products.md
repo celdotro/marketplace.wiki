@@ -23,5 +23,25 @@ billProducts
 An object with the following attributes
 * success = 1 - operation was successful
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/11.billProducts.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/11.billProducts.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    "0" : {
+      "products_model": "X",
+      "pv": 0,
+      "pi": 0,
+      "cantitate": 1,
+      "sr": "X",
+      "nr": 1
+    }
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

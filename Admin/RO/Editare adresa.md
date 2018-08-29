@@ -18,5 +18,20 @@ editAddress
 Un obiect cu urmatoarele atribute
 * address = adresa obtinuta prin intermediul API-ului de la Google Maps
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/5.editAddress.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/5.editAddress.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    "id": 1,
+    "address": "x",
+    "courier": 0
+  },
+  
+  "response": {
+    "address": "x"
+  }
+}
+```

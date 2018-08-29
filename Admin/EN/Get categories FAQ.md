@@ -14,8 +14,24 @@ getCategoriesFaq
 An object with the following attributes
 * categories = available categories -> array
   * (array element) = category
-    * (key) = category's ID
-    * (value) = category's name
+    * id = category's ID
+    * name = category's name
+    * cate
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/24.getCategoriesFaq.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/24.getCategoriesFaq.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "id": 1,
+   "name": "X",
+   "cate": "X" 
+  }
+}
+```

@@ -37,8 +37,36 @@ updateAccountInformation
 Un obiect cu urmatoarele atribute
 * success = 1 => operatiunea a fost executata cu succes
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/8.updateAccountInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/8.updateAccountInformation.php)
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    "cif": "X",
+    "iban": "X",
+    "telephone": "X",
+    "parola": "X",
+    "bank": "X",
+    "hqAddress": "X",
+    "description": "x",
+    "api_link": "X",
+    "contactPerson": "X",
+    "county": "X",
+    "city": "X",
+    "reg": {
+      "j1": "X",
+      "j2": "X",
+      "j3": "X",
+      "j4": "X"
+    }
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```
 
 # Lista valori furnizate prin api_link
  * (1) = 0 = test link (prima apelare dupa introducere) (2) = 0 (3) = []

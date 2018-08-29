@@ -14,5 +14,18 @@ removeMccCode
 An object with the following attributes
 * success = 1 -> operation was successfully executed
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/29.removeMccCode.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/29.removeMccCode.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "mcc": "X" 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

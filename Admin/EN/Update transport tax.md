@@ -16,5 +16,20 @@ updateTransportTax
 An object with the following attributes
 * success = 1 - operation successfully executed
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/14.updateTransportTax.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/14.updateTransportTax.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "id": 1,
+   "newValue": 1,
+   "impusa": 1 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

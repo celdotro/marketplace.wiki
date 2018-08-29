@@ -26,5 +26,29 @@ An object with the following attributes
       * rezultate_import = import's results
 * total = total number of imports
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/3.getImportHistory.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/3.getImportHistory.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    "date_start": "01-01-2018",
+    "date_stop": "01-01-2018",
+    "import_type": 1,
+    "page": 0
+  },
+  
+  "response": {
+    "imports": [
+      "id": 1,
+      "data_import": "01-01-2018",
+      "tip_import": 1,
+      "fisier": "x",
+      "status": 1,
+      "rezultate_import": "x"
+    ],
+    "total": 1
+  }
+}
+```

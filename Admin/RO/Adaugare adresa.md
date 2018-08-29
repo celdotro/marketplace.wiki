@@ -17,5 +17,24 @@ Un obiect cu urmatoarele atribute
 * address = adresa
 * courier = curierul folosit
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/4.addAddress.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/4.addAddress.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    "address": "x",
+    "id_curier": 0,
+    "accData": [
+      "prop1": "val1",
+      "prop2": "val2"
+    ]
+  },
+  
+  "response": {
+    "address": "x",
+    "courier": 0
+  }
+}
+```

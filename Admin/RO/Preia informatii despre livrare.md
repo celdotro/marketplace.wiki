@@ -22,5 +22,23 @@ Un obiect cu urmatoarele atribute
   * \> 0 = taxa perceputa
 * baza = pretul de baza pentru transport
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/17.getDeliveryInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/17.getDeliveryInformation.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "minimTara": 1,
+      "minimBucuresti": 1,
+      "kgIncluse": 1,
+      "pretKgInPlus": 1,
+      "deschidere colet": 0,
+      "baza": 0  
+  }
+}
+```

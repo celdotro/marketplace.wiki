@@ -22,5 +22,23 @@ updateDeliveryInformation
 An object with the following attributes
 * success = 1 - operation was successfully executed
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/16.updateDeliveryInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/16.updateDeliveryInformation.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "minimTara": 1,
+   "minimBucuresti": 1,
+   "kgIncluse": 1,
+   "pretKgInPlus": 1,
+   "deschidere colet": 0,
+   "baza": 0 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

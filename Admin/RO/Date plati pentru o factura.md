@@ -21,5 +21,25 @@ Un obiect cu urmatoarele atribute
 * paidAmount = totalul sumelor platite
 * unpaidAmount = suma ramasa de plata
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/2.showPayments.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/2.showPayments.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    "numInvoice": 1,
+    "numOrder": 1
+  },
+  
+  "response": {
+    "payments": [
+      "data": "01-01-2018",
+      "suma": 1
+    ],
+    "invoiceValue": 1,
+    "paidAmount": 1,
+    "unpaidAmount": 1
+  }
+}
+```

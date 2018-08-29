@@ -15,5 +15,18 @@ deleteAddress
 Un obiect cu urmatoarele atribute
 * deleted = stergerea a fost efectuata cu succes
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/7.deleteAddress.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/7.deleteAddress.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "id": 1 
+  },
+  
+  "response": {
+    "deleted": 1
+  }
+}
+```
