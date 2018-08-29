@@ -120,5 +120,6 @@
   * Abonare la newsletter API [[RO](https://github.com/celdotro/marketplace/wiki/Abonare-la-newsletter-API)] | Subscribe to API newsletter [[EN](https://github.com/celdotro/marketplace/wiki/Subscribe-to-API-newsletter)]
   * Dezabonare de la newsletter API [[RO](https://github.com/celdotro/marketplace/wiki/Dezabonare-de-la-newsletter-API)] | Unsubscribe from API newsletter [[EN](https://github.com/celdotro/marketplace/wiki/Unsubscribe-from-API-newsletter)]
   * Status abonare newsletter API [[RO](https://github.com/celdotro/marketplace/wiki/Status-abonare-newsletter-API)] | Subscription status to API newsletter [[EN](https://github.com/celdotro/marketplace/wiki/Subscription-status-to-API-newsletter)]
+  * Preia informatii combinate [[RO](https://github.com/celdotro/marketplace/wiki/Preia-informatii-combinate)] | Get combined information [[EN](https://github.com/celdotro/marketplace/wiki/Get-information-combined)]
 * Rapoarte [[RO](https://github.com/celdotro/marketplace/wiki/Rapoarte)] | Reports [[EN](https://github.com/celdotro/marketplace/wiki/Reports)]
   * Plati cu cardul [[RO](https://github.com/celdotro/marketplace/wiki/Plati-cu-cardul)] | Card payments [[EN](https://github.com/celdotro/marketplace/wiki/Card-payments)]
