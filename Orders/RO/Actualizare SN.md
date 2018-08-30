@@ -18,5 +18,24 @@ updatesn
 Un obiect cu urmatoarele atribute
 * success = 1 -> operatiunea a fost executata cu succes
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/13.getOrderStatusList.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/13.getOrderStatusList.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    "id_disp_fact": 1,
+    "products": [
+      {
+        "model": "X",
+        "sn": "X"
+      }
+    ]
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

@@ -18,5 +18,19 @@ changeOrderProductStatus
 An object with the following attributes
 * status = 1 -> operation successfully executed
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/20.changeOrderProductStatus.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/20.changeOrderProductStatus.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "order_products_id": 1,
+   "status": 0 
+  },
+  
+  "response": {
+    "status": 1
+  }
+}
+```

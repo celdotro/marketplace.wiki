@@ -16,5 +16,18 @@ An object with the following attributes
   * 1 = has paid in full
   * 0 = hasn't paid in full
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/11.checkPaymentForOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/11.checkPaymentForOrder.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "order_id": 1 
+  },
+  
+  "response": {
+    "hasPaid": 0
+  }
+}
+```

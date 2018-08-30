@@ -3,8 +3,9 @@
 * If there are out of stock products, the invoice cannot be imported
 
 # Class
-celmarket\Invoices\InvoicesData
+celmarket\Invoices\InvoicesData - deprecated
 
+celmarket\Orders\OrdersUpdate
 # Method
 importInvoice
 

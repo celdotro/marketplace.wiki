@@ -16,5 +16,18 @@ Un obiect cu urmatoarele atribute
   * (cheie) = ID status
   * (valoare) = denumire status
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/13.getOrderStatusList.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/13.getOrderStatusList.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "1": "X"
+  }
+}
+```

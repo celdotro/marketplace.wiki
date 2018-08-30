@@ -16,5 +16,18 @@ An object with the following attributes
   * (name) = status ID
   * (value) = status name
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/13.getOrderStatusList.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/13.getOrderStatusList.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "1": "X"
+  }
+}
+```

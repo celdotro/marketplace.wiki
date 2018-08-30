@@ -17,5 +17,22 @@ An object with the following attributes
     * status_nume = status' name
     * frontend_visible = visible in frontend
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/21.listOrderStatuses.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/21.listOrderStatuses.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "1": {
+    "status": 1,
+    "status_nume": "X",
+    "frontend_visible": "X"
+   } 
+  }
+}
+```

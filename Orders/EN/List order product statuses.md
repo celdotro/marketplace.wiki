@@ -16,5 +16,21 @@ An object with the following attributes
   * status = status' ID
   * denumire = status name
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/21.listOrderStatuses.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/21.listOrderStatuses.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "1": {
+    "status": 1,
+    "denumire": "X"
+   } 
+  }
+}
+```

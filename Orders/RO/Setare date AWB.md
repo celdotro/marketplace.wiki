@@ -21,8 +21,26 @@ setAwbInfo
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* success = daca modificarile au fost executate cu succes
-  * 1 = succes
+* success = 1 -> daca modificarile au fost executate cu succes
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/6.setAwbInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/6.setAwbInfo.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "cmd": 1,
+   "courier": "X",
+   "idAdresaRidicare": 1,
+   "plic": 0,
+   "packages": 1,
+   "kg": 1,
+   "sambata": 0 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

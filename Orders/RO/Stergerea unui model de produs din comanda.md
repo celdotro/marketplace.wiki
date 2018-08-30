@@ -18,4 +18,21 @@ Un obiect cu urmatoarele atribute
   * 1 produs a fost sters = stergerea unui produs a fost efectuata cu succes
   * X produse au fost sters = stergerea a X produse a fost efectuata cu success
 
-# Exemplu
+# Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/8.removeProductsFromOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/8.removeProductsFromOrder.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "order": 1,
+   "arrProducts":[
+    "X"
+   ] 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

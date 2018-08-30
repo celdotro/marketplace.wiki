@@ -12,7 +12,20 @@ confirmOrder
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* success
-  * 1 = confirmarea a fost efectuata cu succes
+* success = 1 -> confirmarea a fost efectuata cu succes
 
-# Exemplu
+# Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/9.confirmOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/9.confirmOrder.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "order": 1 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

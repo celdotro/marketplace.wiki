@@ -18,5 +18,21 @@ An object with the following attributes
   * 1 produs a fost adaugat = successfully added one product
   * X produse au fost adaugate = successfully added X products
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/7.addProductsToOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/7.addProductsToOrder.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "order": 1,
+   "arrProducts": [
+    "X"
+   ]
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

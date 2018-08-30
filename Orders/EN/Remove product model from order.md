@@ -18,4 +18,21 @@ An object with the following attributes
   * 1 produs a fost sters = successfully removed one product
   * X produse au fost sterse = successfully removed X products
 
-# Example
+# Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/8.removeProductsFromOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/8.removeProductsFromOrder.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "order": 1,
+   "arrProducts":[
+    "X"
+   ] 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

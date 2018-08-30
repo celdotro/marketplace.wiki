@@ -16,4 +16,20 @@ returProduct
 An object with the following attributes
 * status = 1, operation was successfully executed
 
-# Example
+# Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/28.returProduct.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/28.returProduct.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "orderId": 1,
+   "reason": "X",
+   "model": "X" 
+  },
+  
+  "response": {
+    "status": 1
+  }
+}
+```

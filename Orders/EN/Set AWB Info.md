@@ -21,8 +21,26 @@ setAwbInfo
 
 # Response
 An object with the following attributes
-* success = if the modifications were successfully made
-  * 1 = success
+* success = 1 -> if the modifications were successfully made
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/6.setAwbInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/6.setAwbInfo.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "cmd": 1,
+   "courier": "X",
+   "idAdresaRidicare": 1,
+   "plic": 0,
+   "packages": 1,
+   "kg": 1,
+   "sambata": 0 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

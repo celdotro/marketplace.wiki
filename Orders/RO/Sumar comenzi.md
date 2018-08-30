@@ -26,5 +26,34 @@ Un obiect cu urmatoarele atribute
   * 0 = nicio eroare
 
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/1.getOrdersSummary.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/1.getOrdersSummary.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "nrDays": 1 
+  },
+  
+  "response": {
+    "comenzi_noi":{
+      "nr": 0,
+      "valoare_totala": 0
+    },
+    "comenzi_intarziate":{
+      "nr": 0,
+      "valoare_totala": 0
+    },
+    "produse_neaprobate":{
+      "nr": 0,
+      "valoare_totala": 0
+    },
+    "produse_respinse":{
+      "nr": 0,
+      "valoare_totala": 0
+    },
+    "error": 0
+  }
+}
+```

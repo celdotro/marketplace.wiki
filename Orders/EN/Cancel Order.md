@@ -16,8 +16,21 @@ cancelOrder
 
 # Response
 An object with the following attributes
-* success
-  * 1 = successfully deleted
+* success = 1 -> successfully deleted
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/5.cancelOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/5.cancelOrder.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "order": 1,
+   "reason": "X" 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

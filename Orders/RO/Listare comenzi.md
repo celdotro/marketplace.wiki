@@ -57,5 +57,65 @@ Un obiect cu urmatoarele atribute
         * id_adresa_afiliat = ID-ul adresei de ridicare a comenzii de catre curier
         * source = site-ul de origine al comenzii
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/2.listOrders.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/2.listOrders.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "start": 0,
+   "limit": 1,
+   "arrOptions": {
+    "date": {
+      "from": "01-01-2018",
+      "to": "01-01-2018"
+    },
+    "customer": [
+      {
+        "name": "X",
+        "sign": "X"
+      }
+    ],
+    "product": [
+      {
+        "name": "X",
+        "sign": "X"
+      }
+    ],
+    "order": 1,
+    "invoice": 1,
+    "orders_status": 1,
+    "group_by_status": true,
+    "order_by_date_purchased": "X",
+    "min_order": 1,
+    "payment_method": "X"
+   } 
+  },
+  
+  "response": {
+    "moreavailable": "X",
+    "limit": 1,
+    "start": 0,
+    "list": [
+      {
+        "customers_name": "X",
+        "date_purchased": "01-01-2018",
+        "payment_method": "X",
+        "status_plata": 1,
+        "order_total": 1,
+        "delivery_company": "X",
+        "orders_id": 1,
+        "platit": 1,
+        "serie": "X",
+        "nr_fact": 1,
+        "awb": "X",
+        "customers_state": "X",
+        "status": 1,
+        "timestamp": 1
+      }
+    ],
+    "count": 1
+  }
+}
+```

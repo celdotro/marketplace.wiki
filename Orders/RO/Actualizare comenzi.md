@@ -29,5 +29,28 @@ updateProductsFromOrder
 Un obiect cu urmatoarele atribute
 * numUpdated = numarul produselor actualizate
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/4.updateProductsFromOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/4.updateProductsFromOrder.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    "order": 1,
+    "data": [
+      {
+        "products_price": 1,
+        "cantitate": 1,
+        "tva": 1,
+        "id_prod_com": 1,
+        "deschidere_colet": 0,
+        "status_livrare": 0
+      }
+    ]
+  },
+  
+  "response": {
+    "numUpdated": 0
+  }
+}
+```

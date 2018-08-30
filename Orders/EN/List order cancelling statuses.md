@@ -17,4 +17,21 @@ An object with the following attributes
     * id = status ID
     * value = status value
 
-# Example
+# Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/10.listCancellingReasons.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/10.listCancellingReasons.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+    "1": {
+      "id": 1,
+      "value": "X"
+    }
+  }
+}
+```

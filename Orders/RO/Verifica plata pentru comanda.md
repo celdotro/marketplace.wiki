@@ -16,5 +16,18 @@ Un obiect cu urmatoarele atribute
   * 1 = a platit integral
   * 0 = nu a platit integral
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/11.checkPaymentForOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/11.checkPaymentForOrder.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "order_id": 1 
+  },
+  
+  "response": {
+    "hasPaid": 0
+  }
+}
+```

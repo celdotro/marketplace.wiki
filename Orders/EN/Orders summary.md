@@ -26,5 +26,34 @@ An object with the following attributes
   * 0 = no error
 
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/1.getOrdersSummary.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/1.getOrdersSummary.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "nrDays": 1 
+  },
+  
+  "response": {
+    "comenzi_noi":{
+      "nr": 0,
+      "valoare_totala": 0
+    },
+    "comenzi_intarziate":{
+      "nr": 0,
+      "valoare_totala": 0
+    },
+    "produse_neaprobate":{
+      "nr": 0,
+      "valoare_totala": 0
+    },
+    "produse_respinse":{
+      "nr": 0,
+      "valoare_totala": 0
+    },
+    "error": 0
+  }
+}
+```

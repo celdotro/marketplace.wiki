@@ -93,5 +93,87 @@ An object with the following attributes
     * at = date
     * msg = message
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "order": 1 
+  },
+  
+  "response": {
+    "id_comanda": 1,
+    "customers_id": 1,
+    "date_purchased": "01-01-2018",
+    "payment_method": "X",
+    "customers_company": "X",
+    "billing_company": "X",
+    "customers_cui": "X",
+    "customers_j": "X",
+    "status": 1,
+    "delivery_company": "X",
+    "delivery_name": "X",
+    "customers_telephone": "X",
+    "customers_state": "X",
+    "id_adresa_afiliat": 1,
+    "data_factura": "01-01-2018",
+    "motiv_respingere": "X",
+    "mod_contact": 1,
+    "platit": 1,
+    "po_total": 1,
+    "value": 1,
+    "delivery_info": {
+      "strada": "X",
+      "suburbie": "X",
+      "judet": "X",
+      "oras": "X"
+    },
+    "billing_info": {
+      "strada": "X",
+      "suburbie": "X",
+      "judet": "X",
+      "oras": "X",
+      "cui": "X",
+      "j": "X",
+      "company": "X",
+    },
+    "motiv": "X",
+    "products": [
+      {
+        "products_model": "X",
+        "products_name": "X",
+        "products_price": 1,
+        "final_price": 1,
+        "tva": 1,
+        "deschidere_colet": 1,
+        "products_quantity": 1,
+        "orders_products_id": 1,
+        "status_livrare": 1,
+        "status_prod": 1,
+        "url": "X",
+        "is_retur": 0,
+        "motiv_retur": "X",
+        "qtyReturned": 1,
+        "returQty": 1,
+        "hasReturRequest": 0
+      }
+    ],
+    "taxa_deschidere_colet":[],
+    "comments": "X",
+    "serie": "X",
+    "awb": "X",
+    "all_invoices":[
+      {
+        "nr_fact": 1,
+        "serie": "X",
+        "status": 1,
+        "platit": 0
+      }
+    ],
+    "observations": "X",
+    "payment_messages": "X"
+  }
+}
+```

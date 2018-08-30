@@ -31,5 +31,33 @@ finishOrderCombined
 Un obiect cu urmatoarele atribute
 * success = 1 => operatiunea a fost executata cu succes 
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/29.finishOrderCombined.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/29.finishOrderCombined.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "orders_id": 1,
+   "serie": "X",
+   "nr_fact": 1,
+   "awb": "X",
+   "idAdresaRidicare": 1,
+   "observations": "X",
+   "products": [
+    {
+      "products_price": 1,
+      "cantitate": 1,
+      "tva": 1,
+      "id_prod_com": 1,
+      "deschidere_colet": 1,
+      "status": 0
+    }
+   ] 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

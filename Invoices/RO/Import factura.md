@@ -3,8 +3,9 @@
 * Daca exista produse fara stoc, factura nu va putea fi importata
 
 # Clasa
-celmarket\Invoices\InvoicesData
+celmarket\Invoices\InvoicesData - deprecated
 
+celmarket\Orders\OrdersUpdate
 # Metoda
 importInvoice
 

@@ -17,4 +17,21 @@ Un obiect cu urmatoarele atribute
     * id = ID-ul statusului
     * value = valoarea statusului
 
-# Exemplu
+# Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/10.listCancellingReasons.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/10.listCancellingReasons.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+    "1": {
+      "id": 1,
+      "value": "X"
+    }
+  }
+}
+```
