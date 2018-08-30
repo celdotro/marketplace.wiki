@@ -17,5 +17,20 @@ importInvoice
 Un obiect cu urmatoarele atribute
 * status = 1 - operatiunea a fost executata cu succes
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/16.importInvoice.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/16.importInvoice.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "orders_id": 1,
+   "serie": "X",
+   "nr": 1 
+  },
+  
+  "response": {
+    "status": 1
+  }
+}
+```

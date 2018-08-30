@@ -14,5 +14,18 @@ removeInvoice
 Un obiect cu urmatoarele atribute
 * success = 1 -> stergerea a fost realizata cu succes
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Invoices/2.removeInvoice.php](https://github.com/celdotro/marketplace_examples/blob/master/Invoices/2.removeInvoice.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "orders_id": 1 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```
