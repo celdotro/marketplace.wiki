@@ -103,5 +103,113 @@ Un obiect cu urmatoarele atribute
       * manufacturers_name = numele producatorului
   * count = numarul total de produse care corespund regulilor
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/3.readCampaign.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/3.readCampaign.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    "numecampanie": "X",
+    "products":{
+      "start": 0,
+      "limit": 1,
+      "search":{
+      "byName": "X"
+      }
+    },
+    "availableProducts": {
+      "start": 0,
+      "limit": 1,
+      "search":{
+        "byName": "X"
+      }
+    }
+  },
+  
+  "response": {
+    "campaign": {
+      "found": 0,
+      "data": {
+        "numecampanie": "X",
+        "reducere": "X",
+        "datacreare": "01-01-2018",
+        "datastart": "01-01-2018",
+        "dataend": "01-01-2018"    
+      }
+    },
+    "products": {
+      "limit": 1,
+      "start": 0,
+      "moreavailable": 0,
+      "data": [
+        {
+          "id_furnizor": 1,
+          "pretf": 1,
+          "moneda": "X",
+          "pretlei": 1,
+          "adaos": 1,
+          "products_model": "X",
+          "principal": 0,
+          "bonus":[
+            {
+              "products_name": "X",
+              "products_model": "X"
+            }
+          ],
+          "stoc": 0,
+          "cand": "01-01-2018",
+          "pret_vechi": 1,
+          "id_campanie": 1,
+          "pret_promo": 1,
+          "start": "01-01-2018",
+          "end": "01-01-2018",
+          "procesare_in": "X",
+          "comType": "X",
+          "status": 0,
+          "pret_promo": 1,
+          "products_name": "X",
+          "manufacturers_name": "X"
+        }
+      ],
+      "count": 1
+    },
+    "availableProducts":{
+      "limit": 1,
+            "start": 0,
+            "moreavailable": 0,
+            "data": [
+              {
+                "id_furnizor": 1,
+                "pretf": 1,
+                "moneda": "X",
+                "pretlei": 1,
+                "adaos": 1,
+                "products_model": "X",
+                "principal": 0,
+                "bonus":[
+                  {
+                    "products_name": "X",
+                    "products_model": "X"
+                  }
+                ],
+                "stoc": 0,
+                "cand": "01-01-2018",
+                "pret_vechi": 1,
+                "id_campanie": 1,
+                "pret_promo": 1,
+                "start": "01-01-2018",
+                "end": "01-01-2018",
+                "procesare_in": "X",
+                "comType": "X",
+                "status": 0,
+                "pret_promo": 1,
+                "products_name": "X",
+                "manufacturers_name": "X"
+              }
+            ],
+            "count": 1
+    }
+  }
+}
+```

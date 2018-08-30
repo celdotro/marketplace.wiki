@@ -20,5 +20,22 @@ An object with the following attributes
 * status
   * ok = successfully modified campaign data
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/2.saveCampaign.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/2.saveCampaign.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "name": "X",
+   "datastart": "2018-01-01",
+   "dataend": "2018-01-01",
+   "reducere": 1
+   
+  },
+  
+  "response": {
+    "status": "ok"
+  }
+}
+```

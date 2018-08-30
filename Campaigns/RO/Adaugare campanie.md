@@ -19,5 +19,20 @@ Un obiect cu urmatoarele atribute
 * status
   * ok = adaugarea a fost efectuata cu succes
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/1.newCampaign.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/1.newCampaign.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    "name": "X",
+    "dateStart": "2018-01-01",
+    "dateEnd": "2018-01-01" 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

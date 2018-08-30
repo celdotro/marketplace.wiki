@@ -16,5 +16,20 @@ saveProduct
 An object with the following attributes
 * message = Produsul a fost adaugat -> successfully added, Produsul nu a fost adaugat -> failed to add the product
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/5.saveProduct.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/5.saveProduct.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "numecampanie": "X",
+   "model": "X",
+   "promo": 1 
+  },
+  
+  "response": {
+    "message": "Produsul a fost adaugat"
+  }
+}
+```

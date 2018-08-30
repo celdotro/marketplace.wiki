@@ -15,5 +15,19 @@ removeProduct
 Un obiect cu urmatoarele atribute
 * message = Produsul a fost sters -> stergerea a fost efectuata cu succes, Produsul nu a fost sters -> stergerea a esuat
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/6.removeProduct.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/6.removeProduct.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "numecampanie": "X",
+   "model": "X" 
+  },
+  
+  "response": {
+    "message": "Produsul a fost sters"
+  }
+}
+```

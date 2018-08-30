@@ -27,5 +27,34 @@ Un obiect cu urmatoarele atribute
   * data_end = data de sfarsit a campaniei
 * count = numarul total de campanii care respecta regulile de filtrare
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/7.listActiveCampaigns.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/7.listActiveCampaigns.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "start": 0,
+   "limit": 1,
+   "date_from": "01-01-2018",
+   "date_to": "01-01-2018",
+   "search": "X"
+  },
+  
+  "response": {
+    "limit": 1,
+    "start": 0,
+    "moreavailable": 1,
+    "data": [
+      {
+        "nume_campanie": "X",
+        "discount": 1,
+        "data_creare": "01-01-2018",
+        "data_start": "01-01-2018",
+        "data_end": "01-01-2018"
+      }
+    ],
+    "count": 1 
+  }
+}
+```

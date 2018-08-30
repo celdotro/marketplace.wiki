@@ -19,5 +19,20 @@ An object with the following attributes
 * status
   * ok = successfully added a new campaign
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/1.newCampaign.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/1.newCampaign.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    "name": "X",
+    "dateStart": "2018-01-01",
+    "dateEnd": "2018-01-01"
+  },
+
+  "response": {
+    "success": 1
+  }
+}
+```
