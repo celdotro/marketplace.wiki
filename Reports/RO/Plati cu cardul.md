@@ -23,5 +23,27 @@ Un obiect cu urmatoarele atribute
       * month = anul si luna raportului (format AAAALL)
       * paymentDate = data platii
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Reports/1.cardPayments.php](https://github.com/celdotro/marketplace_examples/blob/master/Reports/1.cardPayments.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "dateMin": "01-01-2018",
+   "dateMax": "01-01-2018" 
+  },
+  
+  "response": {
+    "monthlyReports": {
+      "201801": {
+        "toPay": 0,
+        "paid": 0,
+        "paymentDate": "01-01-2018",
+        "remainder": 0,
+        "month": "201801"
+      }
+    }
+  }
+}
+```

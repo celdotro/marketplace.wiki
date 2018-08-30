@@ -23,5 +23,27 @@ An object with the following attributes
       * month = year and month of the report (YYYYMM format)
       * paymentDate = date of payment
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Reports/1.cardPayments.php](https://github.com/celdotro/marketplace_examples/blob/master/Reports/1.cardPayments.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "dateMin": "01-01-2018",
+   "dateMax": "01-01-2018" 
+  },
+  
+  "response": {
+    "monthlyReports": {
+      "201801": {
+        "toPay": 0,
+        "paid": 0,
+        "paymentDate": "01-01-2018",
+        "remainder": 0,
+        "month": "201801"
+      }
+    }
+  }
+}
+```
