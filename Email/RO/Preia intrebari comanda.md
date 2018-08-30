@@ -23,6 +23,26 @@ Un obiect cu urmatoarele atribute
        * pentru type = 1
           * message = mesajul afiliatului
           * data = data mesajului
-          * type = tipul mesajului`
+          * type = tipul mesajului
 
-# Exemplu
+# Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Email/17.getOrderContact.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/17.getOrderContact.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "orders_id": 1 
+  },
+  
+  "response": {
+    "0": {
+      "id": 1,
+      "client": "X",
+      "message": "X",
+      "date": "01-01-2018",
+      "type": 0
+    }
+  }
+}
+```

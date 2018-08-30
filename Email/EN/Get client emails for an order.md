@@ -2,7 +2,7 @@
 Returns a graph with the conversations made through the email with the client
 
 # Class
-use celmarket\Email\EmailOrder
+celmarket\Email\EmailOrder
 
 # Method
 getClientEmailsForOrder
@@ -31,5 +31,35 @@ An object with the following attributes
       * (array element) = object that describes an email (contains the attributes presented so far)
     * hasAttachments = number of attachments
     * id_email = email's ID
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/2.getClientEmailsForOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/2.getClientEmailsForOrder.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "cmd": 1 
+  },
+  
+  "response": {
+    "1" : {
+      "date": "01-01-2018",
+      "subject": "X",
+      "body": "X",
+      "type": {
+        "to": "X",
+        "from": "X"
+      },
+      "in_reply_to": "X",
+      "message_id": "X",
+      "clientName": "X",
+      "affiliateName": "X",
+      "references": "X",
+      "generated": "01-01-2018",
+      "children": [],
+      "hasAttachments": 1,
+      "id_email": 1
+    }
+  }
+}
+```

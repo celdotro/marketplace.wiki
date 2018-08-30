@@ -16,5 +16,20 @@ An object with the following attributes
 * subject = email's subject
 * body = email's body
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/3.sendOrderEmail.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/3.sendOrderEmail.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    "cmd": 1,
+    "idEmail": "X"
+  },
+  
+  "response": {
+    "subject": "X",
+    "body": "X"
+  }
+}
+```

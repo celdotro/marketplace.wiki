@@ -18,5 +18,23 @@ Un obiect cu urmatoarele atribute
   * intrebare = continutul intrebarii
   * data = data intrebarii
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/6.getProductEmails.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/6.getProductEmails.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    "product_model": "X"
+  },
+  
+  "response": {
+    "0": {
+      "id": 1,
+      "nume": "X",
+      "intrebare": "X",
+      "data": "01-01-2018"
+    }
+  }
+}
+```

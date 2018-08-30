@@ -14,5 +14,18 @@ countProductEmails
 An object with the following attributes
 * number of unanswered return requests
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/15.countReturnRequests.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/15.countReturnRequests.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "1": 1 
+  }
+}
+```

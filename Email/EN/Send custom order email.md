@@ -18,5 +18,21 @@ sendOrderCustomEmail
 An object with the following attributes
 * success = 1 => the operation was successful
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/4.sendOrderCustomEmail.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/4.sendOrderCustomEmail.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    "cmd": 1,
+    "subject": "X",
+    "body": "X",
+    "replyID": "X"
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

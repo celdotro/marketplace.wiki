@@ -19,5 +19,23 @@ An object with the following attributes
   * intrebare = question's content
   * data = question's date
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/6.getProductEmails.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/6.getProductEmails.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    "product_model": "X"
+  },
+  
+  "response": {
+    "0": {
+      "id": 1,
+      "nume": "X",
+      "intrebare": "X",
+      "data": "01-01-2018"
+    }
+  }
+}
+```

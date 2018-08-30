@@ -18,5 +18,22 @@ An object with the following attributes
 * attachment = attachment's contents encoded in base64
 * mime = attachment's mime type
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/19.downloadOrderEmailAttachment.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/19.downloadOrderEmailAttachment.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "emailID": 1,
+   "attachmentNumber": 1 
+  },
+  
+  "response": {
+    "type": "X",
+    "filename": "X",
+    "attachment": "X",
+    "mime": "X"
+  }
+}
+```

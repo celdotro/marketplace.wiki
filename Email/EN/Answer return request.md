@@ -16,5 +16,20 @@ answerServiceRequest
 An object with the following attributes
 * success = 1 -> operation was successfully executed
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/11.answerReturnRequests.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/11.answerReturnRequests.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "id": 1,
+   "answer": "X",
+   "images": "X" 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

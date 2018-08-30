@@ -25,4 +25,24 @@ An object with the following attributes
           * data = message's date
           * type = message's type
 
-# Example
+# Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Email/17.getOrderContact.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/17.getOrderContact.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "orders_id": 1 
+  },
+  
+  "response": {
+    "0": {
+      "id": 1,
+      "client": "X",
+      "message": "X",
+      "date": "01-01-2018",
+      "type": 0
+    }
+  }
+}
+```

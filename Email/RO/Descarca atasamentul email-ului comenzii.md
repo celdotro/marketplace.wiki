@@ -18,5 +18,22 @@ Un obiect cu urmatoarele atribute
 * attachment = continutul atasamentului encodat in base64
 * mime = tipul mime al fisierului
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/19.downloadOrderEmailAttachment.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/19.downloadOrderEmailAttachment.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "emailID": 1,
+   "attachmentNumber": 1 
+  },
+  
+  "response": {
+    "type": "X",
+    "filename": "X",
+    "attachment": "X",
+    "mime": "X"
+  }
+}
+```

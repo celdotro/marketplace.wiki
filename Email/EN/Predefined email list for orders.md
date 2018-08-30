@@ -16,5 +16,18 @@ An object with the following attributes
   * (attribute's name) = message's ID
   * (attribute's value) = message's name
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/1.getOrderEmailList.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/1.getOrderEmailList.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+    "1": "X"
+  }
+}
+```

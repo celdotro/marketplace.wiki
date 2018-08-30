@@ -32,5 +32,38 @@ Un obiect cu urmatoarele atribute
 * limit = numarul de produse listat
 * step = numarul de produse pe pagina
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/8.getServiceRequests.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/8.getServiceRequests.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    "minDate": "01-01-2018",
+    "maxDate": "01-01-2018",
+    "product_model": "X",
+    "start": 1
+  },
+  
+  "response": {
+    "requests": [
+      {
+        "id_unic": 1,
+        "id_prod_com": 1,
+        "nume": "X",
+        "nrfactura": 1,
+        "data": "01-01-2018",
+        "obs": "X",
+        "products_model": "X",
+        "products_name": "X",
+        "products_url": "X",
+        "raspuns": "X"
+      }
+    ],
+    "count": 1,
+    "start": 0,
+    "limit": 1,
+    "step": 1
+  }
+}
+```

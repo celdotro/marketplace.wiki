@@ -32,5 +32,35 @@ Un obiect cu urmatoarele atribute
     * hasAttachments = numarul de atasamente
     * id_email = ID-ul email-ului
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/2.getClientEmailsForOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/2.getClientEmailsForOrder.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "cmd": 1 
+  },
+  
+  "response": {
+    "1" : {
+      "date": "01-01-2018",
+      "subject": "X",
+      "body": "X",
+      "type": {
+        "to": "X",
+        "from": "X"
+      },
+      "in_reply_to": "X",
+      "message_id": "X",
+      "clientName": "X",
+      "affiliateName": "X",
+      "references": "X",
+      "generated": "01-01-2018",
+      "children": [],
+      "hasAttachments": 1,
+      "id_email": 1
+    }
+  }
+}
+```

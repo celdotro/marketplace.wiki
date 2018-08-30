@@ -15,5 +15,19 @@ sendBugReport
 Un obiect cu urmatoarele atribute
 * success = 1 - operatiunea a fost executata cu succes
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/5.sendBugReport.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/5.sendBugReport.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    "message": "X",
+    "debug": "X"
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

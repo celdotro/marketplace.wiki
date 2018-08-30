@@ -2,7 +2,7 @@
 Returneaza o lista cu ID-uri si denumirea mesajelor predefinite pentru anumite actiuni legate de comanda
 
 # Clasa
-use celmarket\Email\EmailOrder
+celmarket\Email\EmailOrder
 
 # Metoda
 getOrderEmailList
@@ -16,5 +16,18 @@ Un obiect cu urmatoarele atribute
   * (nume atribut) = ID-ul mesajului
   * (valoare atribut) = Denumirea mesajului
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Email/1.getOrderEmailList.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/1.getOrderEmailList.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+    "1": "X"
+  }
+}
+```
