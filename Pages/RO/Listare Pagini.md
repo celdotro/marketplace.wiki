@@ -27,5 +27,25 @@ Un obiect cu urmatoarele atribute
   * nume_pagina = numele paginii
   * continut_pagina = continutul paginii
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Pages/1.getPages.php](https://github.com/celdotro/marketplace_examples/blob/master/Pages/1.getPages.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "pages": [
+    {
+      "id": 1,
+      "pkey": "X",
+      "nume_pagina": "X",
+      "continut_pagina": "X"
+    }
+   ] 
+  }
+}
+```

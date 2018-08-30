@@ -18,5 +18,23 @@ savePage
 An object with the following attributes
 message = in case of success, the following text will be returned: "Pagina salvata";
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Pages/2.savePages.php](https://github.com/celdotro/marketplace_examples/blob/master/Pages/2.savePages.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "id": 1,
+   "data": {
+    "pkey": "X",
+    "ctnp": "X",
+    "pg_n": "X"
+   } 
+  },
+  
+  "response": {
+    "message": "X"
+  }
+}
+```

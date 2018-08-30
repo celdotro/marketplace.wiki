@@ -27,5 +27,25 @@ An object with the following attributes
   * nume_pagina = page name
   * continut_pagina = page contents
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Pages/1.getPages.php](https://github.com/celdotro/marketplace_examples/blob/master/Pages/1.getPages.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "pages": [
+    {
+      "id": 1,
+      "pkey": "X",
+      "nume_pagina": "X",
+      "continut_pagina": "X"
+    }
+   ] 
+  }
+}
+```
