@@ -65,6 +65,7 @@
   * Adauga o noua oferta unui produs existent [[RO](https://github.com/celdotro/marketplace/wiki/Adauga-o-noua-oferta-unui-produs-existent)] | Add offer to existing product [[EN](https://github.com/celdotro/marketplace/wiki/Add-offer-to-existing-product)]
   * Preia produsele live pe categorii [[RO](https://github.com/celdotro/marketplace/wiki/Preia-produsele-live-pe-categorii)] | Get live products categories [[EN](https://github.com/celdotro/marketplace/wiki/Get-live-products-categories)]
   * Actualizeaza status produs [[RO](https://github.com/celdotro/marketplace/wiki/Actualizare-status-produs)] | Update products status [[EN](https://github.com/celdotro/marketplace/wiki/Update-product-status)]
+  * Exporta produse [[RO](https://github.com/celdotro/marketplace/wiki/Export-produse)] | Export products [[EN](https://github.com/celdotro/marketplace/wiki/Export-products)]
 * Email [[RO](https://github.com/celdotro/marketplace/wiki/Email-(RO))] | Email [[EN](https://github.com/celdotro/marketplace/wiki/Email-(EN))]
   * Listare email-uri predefinite pentru comenzi [[RO](https://github.com/celdotro/marketplace/wiki/Listare-email-uri-predefinite-pentru-comenzi)] | Predefined email list for orders [[EN](https://github.com/celdotro/marketplace/wiki/Predefined-email-list-for-orders)]
   * Preia email-urile unui client pentru o comanda [[RO](https://github.com/celdotro/marketplace/wiki/Preia-email-urile-unui-client-pentru-o-comanda)] | Get client emails for an order [[EN](https://github.com/celdotro/marketplace/wiki/Get-client-emails-for-an-order)]

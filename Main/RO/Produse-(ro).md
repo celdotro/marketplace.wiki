@@ -18,3 +18,4 @@ Dupa import, un produs va trece prin procesul de aprobare.
 * [Adauga o noua oferta unui produs existent](https://github.com/celdotro/marketplace/wiki/Adauga-o-noua-oferta-unui-produs-existent)
 * [Preia produsele live pe categorii](https://github.com/celdotro/marketplace/wiki/Preia-produsele-live-pe-categorii)
 * [Actualizeaza status produs](https://github.com/celdotro/marketplace/wiki/Actualizare-status-produs)
+* [Exporta produse](https://github.com/celdotro/marketplace/wiki/Export-produse)
