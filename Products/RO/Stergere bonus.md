@@ -14,8 +14,23 @@ deleteBonus
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* success
-  * 1 = stergerea a fost efectuata cu succes
+* success = 1 -> stergerea a fost efectuata cu succes
   
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/6.deleteBonus.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/6.deleteBonus.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "model": "X",
+   "bonus": [
+    "X"
+   ] 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

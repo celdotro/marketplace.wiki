@@ -16,5 +16,18 @@ Un obiect cu urmatoarele atribute
   * (nume) = id-ul caracteristicii
   * (valoare) = numele caracteristicii
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/11.getCategoryMandatoryCharacteristics.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/11.getCategoryMandatoryCharacteristics.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "categ_id": 1 
+  },
+  
+  "response": {
+    "1": "X"
+  }
+}
+```

@@ -17,5 +17,21 @@ An object with the following attributes
     * products_name = product's name
     * products_model = product's model
   
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/5.getBonus.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/5.getBonus.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "model": "X" 
+  },
+  
+  "response": {
+    "0": {
+      "products_name": "X",
+      "products_model": "X"
+    }
+  }
+}
+```

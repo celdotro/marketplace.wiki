@@ -36,5 +36,51 @@ Un obiect cu urmatoarele atribute
 * promo = array cu produsele promotionale disponibile -> array
   * (element din array) = produs promotional
   
-# Exemplu
+# Exemplu - PHP
 [https://github.com/celdotro/marketplace_examples/blob/master/Products/10.listFilters.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/10.listFilters.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "filters": [
+    {
+      "keyword": "X",
+      "manufacturer": [
+        "X"
+      ],
+      "status": [
+        1
+      ],
+      "categories_id": [
+        "X"
+      ]
+    }
+   ] 
+  },
+  
+  "response": {
+    "categories": [
+      {
+        "cid": 1,
+        "name": "X",
+        "count": 1
+      }
+    ],
+    "manufacturers": [
+      { 
+        "mid": 1,
+        "name": "X",
+        "count": 1
+      }
+    ],
+    "status": [
+      {
+        "sid": 0,
+        "count": 0
+      }
+    ],
+    "promo": [  ]
+  }
+}
+```

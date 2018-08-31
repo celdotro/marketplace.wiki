@@ -43,5 +43,63 @@ Un obiect cu urmatoarele atribute
 * error = produse care nu au ajuns pana la interogare -> array
   * (element din array) = modelul produsului
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/7.UpdateData.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/7.UpdateData.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    "0": {
+      "model": "X",
+      "pretf": 1,
+      "moneda": "X",
+      "status": 1,
+      "adaos": 1,
+      "bonus": 1,
+      "pret_vechi": 1,
+      "pret_promo": 1,
+      "start": "01-01-2018",
+      "end": "01-01-2018",
+      "hasTVA": true,
+      "garantie": 1,
+      "garantie_pj": 1,
+      "data_minima": "01-01-2018",
+      "stoc": 1
+    },
+    
+    "1": {
+          "model": "X",
+          "pretlei": 1,
+          "moneda": "X",
+          "status": 1,
+          "adaos": 1,
+          "bonus": 1,
+          "pret_vechi": 1,
+          "pret_promo": 1,
+          "start": "01-01-2018",
+          "end": "01-01-2018",
+          "hasTVA": true,
+          "garantie": 1,
+          "garantie_pj": 1,
+          "data_minima": "01-01-2018",
+          "stoc": 1
+        }
+  },
+  
+  "response": {
+    "updated": [
+      "X"
+    ],
+    "notUpdated": [
+      "X"
+    ],
+    "exceptions": [
+      "X"
+    ],
+    "error": [
+      "X"
+    ]
+  }
+}
+```

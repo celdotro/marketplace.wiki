@@ -14,8 +14,23 @@ addBonus
 
 # Response
 An object with the following attributes
-* success
-  * 1 = successfully added
+* success = 1 -> successfully added
   
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/4.addBonus.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/4.addBonus.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "model": "X",
+   "bonus":[
+    "x"
+   ] 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

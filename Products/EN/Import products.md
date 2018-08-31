@@ -93,5 +93,81 @@ An object with the following attributes
       * msg = error message
       * column = name of the column where the error occured
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/3.importProducts.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/3.importProducts.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    "0" :
+      {
+        "products_name": "X",
+        "products_model": "X",
+        "manufacturers_name": "X",
+        "categories_id": 1,
+        "stoc": 1,
+        "pretf": 1,
+        "products_image": "X",
+        "products_description": "X",
+        "moneda": "X",
+        "garantie": 1,
+        "garantie_pj": 1,
+        "products_url": "X",
+        "image": [
+          {
+            "id": 1,
+            "url": "X"
+          }
+        ],
+        "charact": {
+          "X": [
+            "X"
+          ]
+        },
+        "products_weight": 1,
+        "status": 0,
+        "import_code": 1,
+        "products_quantity": 1,
+        "adaos": 1,
+        "bonus": [
+          "X"
+        ],
+        "recomandate": 1,
+        "procesare_in": 1,
+        "cand": "2018-01-01 00:00:00",
+        "pret_vechi": 1,
+        "status": 1,
+        "hasTVA": 1,
+        "type": "insert",
+        "procesare_in": 1
+      },
+      
+      "1" : {
+        "products_model": "X",
+        "pretf": 1,
+        "stoc": 1,
+        "hasTVA": 1,
+        "procesare_in": 1,
+        "type": "update",
+        "status": 1
+      },
+      
+      "hasTVA": 0
+  },
+  
+  "response": {
+    "message": "X",
+    "failed": [
+      {
+        "line": 1,
+        "products_model": "X",
+        "columns": {
+          "msg": "X",
+          "column": 1
+        }
+      }
+    ]
+  }
+}
+```

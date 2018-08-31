@@ -16,5 +16,18 @@ An object with the following attributes
   * (name) = characteristic's ID
   * (value) = characteristic's name
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/11.getCategoryMandatoryCharacteristics.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/11.getCategoryMandatoryCharacteristics.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "categ_id": 1 
+  },
+  
+  "response": {
+    "1": "X"
+  }
+}
+```

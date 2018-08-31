@@ -16,5 +16,21 @@ addOfferToExistingProduct
 An object with the following attributes
 * success = 1 - operation was successfully completed
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/13.addOfferToExistingProduct.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/13.addOfferToExistingProduct.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    "products_model": "",
+    "stoc": 1,
+    "pret": 1,
+    "overridePrice": 1
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

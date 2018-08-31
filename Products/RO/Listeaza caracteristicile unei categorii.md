@@ -19,5 +19,25 @@ Un obiect cu urmatoarele atribute
   * charact_value = valorile acceptate ale caracteristicii -> array daca exista, null daca este permisa orice valoare
     * (element din array) = valoare permisa
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/8.getCategoryCharacteristics.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/8.getCategoryCharacteristics.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "categ_id": 1 
+  },
+  
+  "response": {
+    "0": {
+      "charact_id": 1,
+      "charact_name": "X",
+      "priority": 1,
+      "charact_value": [
+        "X"
+      ]
+    }
+  }
+}
+```

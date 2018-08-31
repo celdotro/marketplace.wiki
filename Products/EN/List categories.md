@@ -20,5 +20,22 @@ An object with the following attributes
 
 *First category will be named 'parent' by default*
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/1.getCategories.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/1.getCategories.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "categories": {
+    "X" : {
+      "X": 1
+    }
+   } 
+  }
+}
+```

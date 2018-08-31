@@ -14,8 +14,23 @@ addBonus
 
 # Response
 An object with the following attributes
-* success
-  * 1 = successfully deleted
+* success = 1 -> successfully deleted
   
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/6.deleteBonus.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/6.deleteBonus.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "model": "X",
+   "bonus": [
+    "X"
+   ] 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```

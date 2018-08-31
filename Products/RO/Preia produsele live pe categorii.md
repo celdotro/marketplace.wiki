@@ -21,5 +21,23 @@ Un obiect cu urmatoarele atribute
 * exception = categorii exceptionale => array
    * (element din array) = categorie
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/14.getLiveProductsCategory.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/14.getLiveProductsCategory.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+    "categories": [
+      "X"
+    ],
+    "exception": [
+      "X"
+    ]
+  }
+}
+```

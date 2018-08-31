@@ -94,5 +94,95 @@ An object with the following attributes
     * data = date
 * count = total number of products whose names fit the filter'so pattern (optional)
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/2.listProducts.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/2.listProducts.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    "start": 0,
+    "limit": 0,
+    "search": "X",
+    "forceCount": true,
+    "filters": {
+      "keyword": "X",
+      "manufacturer": ["X"],
+      "status": "X",
+      "categories_id": [1],
+      "products_last_modified_min": "01-01-2018",
+      "products_last_modified_min": "01-01-2018",
+      "products_date_added_min": "01-01-2018",
+      "products_date_added_max": "01-01-2018",
+      "products_model": ["X"]
+    }
+  },
+  
+  "response": {
+    "limit": 0,
+    "start": 0,
+    "moreavailable": 0,
+    "data": [
+      {
+        "pretf": 1,
+        "products_model": "X",
+        "bonus": [],
+        "stoc": 1,
+        "cand": "2018-01-01 00:00:00",
+        "pret_vechi": 1,
+        "id_campanie": 1,
+        "pret_promo": 1,
+        "start": 1,
+        "adaos": 1,
+        "pretlei": 1,
+        "moneda": "X",
+        "end": 0,
+        "procesare_in": 0,
+        "status": 0,
+        "products_status": 0,
+        "products_name": "X",
+        "products_url": "X",
+        "garantie": 1,
+        "garantie_pj": 1,
+        "url": "X",
+        "family_id": 1,
+        "principal": 1,
+        "categories_id": 1,
+        "products_last_modified": "2018-01-01 00:00:00",
+        "products_date_added": "2018-01-01 00:00:00",
+        "vendor_ext_id": 0,
+        "products_description": "X",
+        "family_name": "X",
+        "family_characts": [
+          {
+            "charact": "X",
+            "mode": 1
+          }
+        ],
+        "link": "X",
+        "formattedCategory": {
+          "1": {
+            "parents_name": "X",
+            "current_id": 1
+          }
+        },
+        "tva": 1,
+        "charact": [],
+        "weight": 0,
+        "main_image": "X",
+        "manufacturer": "X",
+        "categs": {
+          "1": "X"
+        },
+        "formattedCategories": {
+          "1": {
+            "parents_name": "X",
+            "current_id": 1
+          }
+        },
+        "secondary_images": []
+      }
+    ]
+  }
+}
+```

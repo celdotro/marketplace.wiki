@@ -20,5 +20,22 @@ Un obiect cu urmatoarele atribute
 
 *Prima categorie va avea implicit numele "parent"*
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/1.getCategories.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/1.getCategories.php)
+
+# Exmemplu - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+   "categories": {
+    "X" : {
+      "X": 1
+    }
+   } 
+  }
+}
+```

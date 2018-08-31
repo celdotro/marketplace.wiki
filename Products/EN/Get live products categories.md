@@ -21,5 +21,23 @@ An object with the following attributes
 * exception = exception categories => array
    * (array element) = category
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/14.getLiveProductsCategory.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/14.getLiveProductsCategory.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+    
+  },
+  
+  "response": {
+    "categories": [
+      "X"
+    ],
+    "exception": [
+      "X"
+    ]
+  }
+}
+```

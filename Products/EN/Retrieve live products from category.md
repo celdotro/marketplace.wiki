@@ -26,5 +26,29 @@ An object with the following attributes
     * manufacturers_name = manufacturer's name
 * products_count = total number of filtered products (optional - listed only when the retrieved list starts from 0) 
 
-# Example
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/12.getLiveProductsFromCategory.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/12.getLiveProductsFromCategory.php)
+
+# Example - JSON
+```JSON
+{
+  "request": {
+   "category": 1,
+   "start": 0,
+   "limit": 1,
+   "keyword": "X" 
+  },
+  
+  "response": {
+    "product_list": [
+      {
+        "products_model": "X",
+        "products_name": "X",
+        "pret_f":  1,
+        "manufacturers_name": "X"
+      }
+    ],
+    "product_count": 1
+  }
+}
+```

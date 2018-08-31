@@ -26,5 +26,29 @@ Un obiect cu urmatoarele atribute
         * manufacturers_name = numele producatorului
 * product_count = numarul de produse (optional - listat numai daca se incepe de la 0)
 
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/12.getLiveProductsFromCategory.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/12.getLiveProductsFromCategory.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "category": 1,
+   "start": 0,
+   "limit": 1,
+   "keyword": "X" 
+  },
+  
+  "response": {
+    "product_list": [
+      {
+        "products_model": "X",
+        "products_name": "X",
+        "pret_f":  1,
+        "manufacturers_name": "X"
+      }
+    ],
+    "product_count": 1
+  }
+}
+```

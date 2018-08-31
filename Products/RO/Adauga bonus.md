@@ -14,8 +14,23 @@ addBonus
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* success
-  * 1 = adaugarea a fost efectuata cu succes
+* success = 1 -> adaugarea a fost efectuata cu succes
   
-# Exemplu
+# Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Products/4.addBonus.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/4.addBonus.php)
+
+# Exemplu - JSON
+```JSON
+{
+  "request": {
+   "model": "X",
+   "bonus":[
+    "x"
+   ] 
+  },
+  
+  "response": {
+    "success": 1
+  }
+}
+```
