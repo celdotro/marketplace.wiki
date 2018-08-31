@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Metoda
 getAccountInformation
 
+# API
+* metoda: admininfo
+* actiune: getAccountInformation
+ 
 # Parametri
 * (niciun parametru)
 

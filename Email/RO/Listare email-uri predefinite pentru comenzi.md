@@ -7,6 +7,10 @@ celmarket\Email\EmailOrder
 # Metoda
 getOrderEmailList
 
+# API
+* metoda: email
+* actiune: getOrderEmailList
+ 
 # Parametri
 (niciun parametru)
 

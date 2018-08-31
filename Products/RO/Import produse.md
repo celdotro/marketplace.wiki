@@ -18,6 +18,10 @@ celmarket\Products\ProductsInsert
 # Metoda
 importProducts
 
+# API
+* metoda: import
+* actiune: importer
+ 
 # Parametri
 * forceInsert = insereaza produsele, iar daca mai exista, le adauga prefix
 * overridePrice = insereaza chiar daca diferenta este mai mare de 10%

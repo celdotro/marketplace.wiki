@@ -7,6 +7,10 @@ celmarket\Products\ProductsList
 # Method
 getCategories
 
+# API
+* method: import
+* action: getSupplierCategories
+ 
 # Parameters
 (none)  
 *Even if there is no parameter being sent to the API wrapper's method, a meaningless parameter will be added to the API call. Be aware of this if you plan on using the API directly!*  

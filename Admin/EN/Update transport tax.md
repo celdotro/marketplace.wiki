@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Method
 updateTransportTax
 
+# API
+* method: admininfo
+* action: updateTransportTax
+ 
 # Parameters
 * id = category's ID
 * newValue = new tax value

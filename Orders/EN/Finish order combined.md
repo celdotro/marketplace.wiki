@@ -7,6 +7,10 @@ celmarket\Orders\OrdersData
 # Method
 finishOrderCombined
 
+# API
+* method: orders
+* action: finishOrderCombined
+ 
 # Parameters
 * orders_id = order's ID
 * serie = invoice series

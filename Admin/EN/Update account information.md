@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Method
 updateAccountInformation
 
+# API
+* method: admininfo
+* action: updateAccountInformation
+ 
 # Parameters
 (at least 1 parameter is mandatory)
 * cif = fiscal identification code / unique identification number

@@ -7,6 +7,10 @@ celmarket\Campaigns\CampaignsInfo
 # Metoda
 listActiveCampaigns
 
+# API
+* metoda: campaign
+* actiune: listActiveCampaigns
+ 
 # Parametri
 * start = pozitia de pornire a listei de campanii returnate
 * limit = numarul maxim de campanii returnate

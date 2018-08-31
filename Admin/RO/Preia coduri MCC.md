@@ -9,6 +9,10 @@ celmarket\Admin\AdminInformation
 # Metoda
 getMccCodes
 
+# API
+* metoda: admininfo
+* actiune: getMccCodes
+ 
 # Parametri
 * filters = array cu filtrele necesare -> array
   * mcc = MCC-ul intreg sau doar o parte a sa

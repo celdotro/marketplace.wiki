@@ -7,6 +7,10 @@ celmarket\Orders\OrdersUpdate
 # Metoda
 removeProductsFromOrder
 
+# API
+* metoda: orders
+* actiune: removeProductsFromOrder
+ 
 # Parametri
 * order = ID-ul comenzii
 * arrProducts = array cu modelele produselor ce se doresc a fi sterse -> array

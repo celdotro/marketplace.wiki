@@ -7,6 +7,10 @@ celmarket\Orders\OrdersList
 # Metoda
 listOrders
 
+# API
+* metoda: orders
+* actiune: listOrders
+ 
 # Parametri
 * start = pozitia de pornire a listei de comenzi returnate
 * limit = numarul maxim de comenzi returnate

@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Method
 confirmOrder
 
+# API
+* method: orders
+* action: confirmOrder
+ 
 # Parameters
 * order = order's id
 

@@ -7,6 +7,10 @@ OrdersData
 # Metoda
 updatesn
 
+# API
+* metoda: orders
+* actiune:  updatesn
+ 
 # Parametri
 * id_disp_fact = ID-ul dispozitiei de facturare
 * products = array cu produsele -> array

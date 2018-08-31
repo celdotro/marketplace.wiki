@@ -7,6 +7,10 @@ celmarket\Pages\PagesImport
 # Method
 savePage
 
+# API
+* method: settings
+* action: savePage
+ 
 # Parameters
 * id = page id
 * data = page's data

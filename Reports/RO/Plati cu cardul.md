@@ -7,6 +7,10 @@ celmarket\Reports\FinancialReports
 # Metoda
 cardPayments
 
+# API
+* metoda: reports
+* actiune: cardPayments
+ 
 # Parametri
 * dateMin = data minima
 * dateMax = data maxima

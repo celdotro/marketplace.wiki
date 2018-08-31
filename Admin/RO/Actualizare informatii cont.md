@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Metoda
 updateAccountInformation
 
+# API
+* metoda: admininfo
+* actiune: updateAccountInformation
+ 
 # Parametri
 (este obligatoriu sa introduceti cel putin 1 parametru)
 * cif = codul de identificare fiscala / codul unuic de inregistrare

@@ -7,6 +7,10 @@ celmarket\Email\EmailOrder
 # Method
 downloadOrderEmailAttachment
 
+# API
+* method: email
+* action: downloadOrderEmailAttachment
+ 
 # Parameters
 * emailID = email's ID
 * attachmentNumber = attachment's number

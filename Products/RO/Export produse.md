@@ -7,6 +7,10 @@ celmarket\Products\ProductsList
 # Metoda
 exportProducts
 
+# API
+* metoda: products
+* actiune: exportProducts
+ 
 # Parametri
 (niciun parametru)
 

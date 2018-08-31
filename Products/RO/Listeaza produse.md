@@ -8,6 +8,10 @@ celmarket\Products\ProductsList
 # Metoda
 listProducts
 
+# API
+* metoda: products
+* actiune: listProducts
+ 
 # Parametri
 * start = pozitia de start a listarii
 * limit = numarul de produse din lista

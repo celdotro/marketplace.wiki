@@ -7,6 +7,10 @@ celmarket\Orders\OrdersUpdate
 # Method
 removeProductsFromOrder
 
+# API
+* method: orders
+* action:  removeProductFromOrder
+ 
 # Parameters
 * order = order's ID
 * arrProducts = array containg the model of products to be removed -> array

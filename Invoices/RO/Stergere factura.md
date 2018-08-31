@@ -7,6 +7,10 @@ celmarket\Invoices\InvoicesData
 # Metoda
 removeInvoice
 
+# API
+* metoda: orders
+* actiunea: removeInvoice
+ 
 # Parametri
 * orders_id = id-ul comenzii
 

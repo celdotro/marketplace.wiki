@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Metoda
 getCategoriesAccess
 
+# API
+* metoda: admininfo
+* actiune: getCategoriesAccess
+ 
 # Parametri
 * (niciun parametru)
 

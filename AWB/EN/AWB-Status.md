@@ -7,6 +7,10 @@ celmarket\AWB\AWBInfo
 # Method
 statusAwb
 
+# API
+* method: orders
+* action: statusAwb
+ 
 # Parameters
 * cmd = order's number
 

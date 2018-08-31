@@ -7,6 +7,10 @@ celmarket\Admin\AdminAddress
 # Metoda
 addAddress
 
+# API
+* metoda: admininfo
+* actiune: editAddress
+ 
 # Parametri
 * address = noua adresa
 * id_curier = ID-ul curierului (optional)

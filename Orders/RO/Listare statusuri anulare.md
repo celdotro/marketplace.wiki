@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Metoda
 listCancellingStatuses
 
+# API
+* metoda: orders
+* actiune: listCancellingStatuses
+ 
 # Parametri
 (niciun parametru)
 

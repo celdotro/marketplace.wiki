@@ -7,6 +7,10 @@ celmarket\Products\ProductsList
 # Method
 getLiveProductsCategory
 
+# API
+* method: products
+* action: getLiveProductsCategory
+ 
 # Parameters
 * (none)
 

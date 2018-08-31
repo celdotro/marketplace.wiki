@@ -7,6 +7,10 @@ celmarket\Campaigns\CampaignsEdit
 # Metoda
 removeProduct
 
+# API
+* metoda: campaign
+* actiune: removeProduct
+ 
 # Parametri
 * numecampanie = numele campaniei
 * model = modelul produslui

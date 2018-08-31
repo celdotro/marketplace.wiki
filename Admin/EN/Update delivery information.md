@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Method
 updateDeliveryInformation
 
+# API
+* method: admininfo
+* action: updateDeliveryInformation
+ 
 # Parameters
 * minimTara = minimum sum for free delivery inside the country
 * minimBucuresti = minimum sum for delivery in Bucharest

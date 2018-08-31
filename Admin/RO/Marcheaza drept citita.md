@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Metoda
 markAsSeen
 
+# API
+* metoda: admininfo
+* actiune: markAsSeen
+ 
 # Parametri
 * id = notification's ID
 

@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Method
 getAccountInformation
 
+# API
+* method: admininfo
+* action: getAccountInformation
+ 
 # Parameters
 * (none)
 

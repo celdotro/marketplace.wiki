@@ -7,6 +7,10 @@ celmarket\Email\EmailContact
 # Metoda
 sendBugReport
 
+# API
+* metoda: email
+* actiune: sendBugReport
+ 
 # Parametri
 * message = mesajul transmis de catre afiliat
 * debug = parametrii de debug -> array (structura personalizata)

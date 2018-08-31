@@ -7,6 +7,10 @@ celmarket\Admin\AdminPayments
 # Method
 showPayments
 
+# API
+* method: admininfo
+* action: showPayments
+ 
 # Parameters
 * numInvoice = invoice's number
 * numOrder = order's number

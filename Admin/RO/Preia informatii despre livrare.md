@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Metoda
 getDeliveryInformation
 
+# API
+* metoda: admininfo
+* actiune: getDeliveryInformation
+ 
 # Parametri
 * (niciun parametru) = un parametru de tip dummy va fi trimis automat catre server
 

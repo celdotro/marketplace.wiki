@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Method
 getCategoriesFaq
 
+# API
+* method: admininfo
+* action: getCategoriesFaq
+ 
 # Parameters
 (none)
 

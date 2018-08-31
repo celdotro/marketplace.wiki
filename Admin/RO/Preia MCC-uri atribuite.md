@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Metoda
 getCurrentMcc
 
+# API
+* metoda: admininfo
+* actiune: getCurrentMcc
+ 
 # Parametri
 * (niciun parametru)
 

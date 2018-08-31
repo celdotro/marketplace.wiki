@@ -5,8 +5,12 @@
 celmarket\Products\ProductsBonus
 
 # Method
-addBonus
+deleteBonus
 
+# API
+* method: products
+* action: deleteBonus
+ 
 # Parameters
 * model = product's model
 * bonus = bonus' models -> array

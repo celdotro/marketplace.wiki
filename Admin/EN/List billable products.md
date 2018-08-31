@@ -7,6 +7,10 @@ celmarket\Admin\AdminReports
 # Method
 getBillableProducts
 
+# API
+* method: admininfo
+* action: getBillableProducts
+ 
 # Parameters
 (none)
 

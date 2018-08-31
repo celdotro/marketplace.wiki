@@ -7,6 +7,10 @@ celmarket\Email\EmailOrder
 # Metoda
 notifyAWBRemoval
 
+# API
+* metoda: email
+* actiune: notifyAWBRemoval
+ 
 # Parametri
 * orders_id = ID-ul comenzii
 * reason = motivul stergerii

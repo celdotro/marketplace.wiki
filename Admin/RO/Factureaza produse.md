@@ -9,6 +9,10 @@ celmarket\Admin\AdminReports
 # Metoda
 billProducts
 
+# API
+* metoda: admininfo
+* actiune: billProducts
+ 
 # Parametri
 * (array) = produsele de facturat
   * (element din array) = produs

@@ -7,6 +7,10 @@ celmarket\AWB\AWBDelete
 # Metoda
 deleteAwb
 
+# API
+* metoda: orders
+* actiune: deleteAwb 
+ 
 # Parametri
 * cmd = ID-ul comenzii
 

@@ -7,6 +7,10 @@ celmarket\Email\EmailOrder
 # Metoda
 sendOrderCustomEmail
 
+# API
+* metoda: email
+* actiune: sendOrderCustomEmail
+ 
 # Parametri
 (campurile scrise cu caractere aldine sunt obligatorii)
 * **cmd** = ID-ul comenzii

@@ -7,6 +7,10 @@ celmarket\Admin\AdminAddress
 # Method
 listAddresses
 
+# API
+* method: admininfo
+* action: listAddresses
+ 
 # Parameters
 (No parameters)
 

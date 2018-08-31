@@ -7,6 +7,10 @@ celmarket\Orders\OrdersData
 # Metoda
 getOrderInfo
 
+# API
+* metoda: orders
+* actiune:  getOrderInfo
+ 
 # Parametri
 * order = id-ul comenzii
 

@@ -9,6 +9,10 @@ celmarket\Orders\OrdersUpdate
 # Metoda
 importInvoice
 
+# API
+* metoda: orders
+* actiunea: importInvoice
+ 
 # Parametri
 * orders_id = id-ul comenzii
 * serie = seria facturii

@@ -7,6 +7,10 @@ celmarket\Campaigns\CampaignsInfo
 # Method
 listActiveCampaigns
 
+# API
+* method: campaign
+* action: listActiveCampaigns
+ 
 # Parameters
 * start = start position for the list
 * limit = maximum number of returned values

@@ -7,6 +7,10 @@ celmarket\Orders\OrdersUpdate
 # Metoda
 changeOrderProductStatus
 
+# API
+* metoda: orders
+* actiune: changeOrderProductStatus
+ 
 # Parametri
 * orders_products_id = ID-ul produsului din comanda
 * status = noul status

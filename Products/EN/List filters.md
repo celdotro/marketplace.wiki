@@ -7,6 +7,10 @@ celmarket\Products\ProductsList
 # Method
 listFilters
 
+# API
+* method: products
+* action: listFilters
+ 
 # Parameters
 * filters = applied filters -> JSON type object
   * keyword = search products by name

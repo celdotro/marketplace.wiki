@@ -10,6 +10,10 @@ celmarket\Campaigns\CampaignsInfo
 # Metoda
 readCampaign
 
+# API
+* metoda: campaign
+* actiune: readCampaign
+ 
 # Parametri
 * numecampanie = numele campaniei
 * products = produse din campanie -> array

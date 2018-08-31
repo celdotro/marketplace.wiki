@@ -7,6 +7,10 @@ celmarket\AWB\AWBImport
 # Metoda
 importAwb
 
+# API
+* metoda: orders
+* actiune: importAwb
+ 
 # Parametri
 * cmd = ID-ul comenzii
 * awb = codul AWB-ului

@@ -7,6 +7,10 @@ celmarket\Email\EmailCommunication
 # Metoda
 answerOrderContact
 
+# API
+* metoda: email
+* actiune: answerOrderContact
+ 
 # Parametri
 * id = ID-ul intrebarii
 * answer = raspuns

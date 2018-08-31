@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Method
 setReadyForDelivery
 
+# API
+* method: orders
+* action:  setReadyForDelivery
+ 
 # Parameters
 * cmd = order's number
 

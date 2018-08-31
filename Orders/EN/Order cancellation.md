@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Method
 stornareComanda
 
+# API
+* method: orders
+* action: stornareComanda
+ 
 # Parameters
 * orders_id = order's ID
 * reason = cancellation's reason

@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Metoda
 finishOrder
 
+# API
+* metoda: orders
+* actiune: finishOrder
+ 
 # Parametri
 * orders_id = ID-ul comenzii
 

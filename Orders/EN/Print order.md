@@ -7,6 +7,10 @@ celmarket\Orders\OrdersData
 # Method
 printOrder
 
+# API
+* method: orders
+* action: printOrder
+ 
 # Parameters
 * orders_id = order's ID
 

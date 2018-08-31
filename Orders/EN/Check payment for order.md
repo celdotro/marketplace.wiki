@@ -7,6 +7,10 @@ celmarket\Orders\OrdersData
 # Method
 checkPaymentForOrder
 
+# API
+* method: orders
+* action: checkPaymentForOrder
+ 
 # Parameters
 * order_id = order's ID
 

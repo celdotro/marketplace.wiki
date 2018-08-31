@@ -7,6 +7,10 @@ celmarket\Admin\AdminPayments
 # Method
 getInvoicesData
 
+# API
+* method: admininfo
+* action: getInvoicesData
+ 
 # Parameters
 (fields written in bold characters are mandatory)
 * **paymentStatus** = payment status

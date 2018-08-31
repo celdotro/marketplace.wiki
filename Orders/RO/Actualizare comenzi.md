@@ -9,6 +9,10 @@ celmarket\Orders\OrdersUpdate
 # Metoda
 updateProductsFromOrder
 
+# API
+* metoda: orders
+* actiune: updateProductsFromOrder 
+ 
 # Parametri
 * order = id-ul comenzii
 * data = datele produselor ce se doresc a fi modificate -> array

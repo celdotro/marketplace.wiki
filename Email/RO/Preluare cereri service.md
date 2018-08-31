@@ -7,6 +7,10 @@ celmarket\Email\EmailCommunication
 # Metoda
 getServiceRequests
 
+# API
+* metoda: email
+* actiune: getServiceRequests
+ 
 # Parametri
 * minDate = data minima
 * maxDate = data maxima

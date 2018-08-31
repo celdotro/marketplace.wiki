@@ -7,6 +7,10 @@ celmarket\Products\ProductsBonus
 # Metoda
 deleteBonus
 
+# API
+* metoda: products
+* actiune: deleteBonus
+ 
 # Parametri
 * model = modelul produslui
 * bonus = array cu modelele bonusurilor -> array

@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Method
 getAffiliateData
 
+# API
+* method: admininfo
+* action: getAffiliateData
+ 
 # Parameters
 * (none)
 

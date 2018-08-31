@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Method
 listStatuses
 
+# API
+* method: orders
+* action: listStatuses
+ 
 # Parameters
 * (none)
 

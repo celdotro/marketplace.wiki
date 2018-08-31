@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Metoda
 markAllAsSeen
 
+# API
+* metoda: admininfo
+* actiune: markAllAsSeen
+ 
 # Parametri
 * (niciun parametru)
 

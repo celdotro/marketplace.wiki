@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Metoda
 subscribeToApiNewsletter
 
+# API
+* metoda: admininfo
+* actiune: subscribeToApiNewsletter
+ 
 # Parametri
 * (niciunul)
 

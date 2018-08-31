@@ -9,6 +9,10 @@ celmarket\Products\ProductsList
 # Metoda
 getLiveProductsFromCategory
 
+# API
+* metoda: products
+* actiune: getLiveProductsFromCategory
+ 
 # Parametri
 (Parametrii scrisi cu caractere aldine sunt obligatorii)
 * **category** = categoria selectata

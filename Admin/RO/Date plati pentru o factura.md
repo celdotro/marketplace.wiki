@@ -7,6 +7,10 @@ celmarket\Admin\AdminPayments
 # Metoda
 showPayments
 
+# API
+* metoda: admininfo
+* actiune: showPayments
+ 
 # Parametri
 * numInvoice = numarul facturii
 * numOrder = numarul comenzii

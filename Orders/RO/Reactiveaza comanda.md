@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Metoda
 reactivateOrder
 
+# API
+* metoda: orders
+* actiune: reactivateOrder
+ 
 # Parametri
 * cmd = numarul comenzii
 

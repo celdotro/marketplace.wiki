@@ -7,6 +7,10 @@ EmailCommunication
 # Method
 getProductEmails
 
+# API
+* method: email
+* action: getProductEmails
+ 
 # Parameters
 (optionally) product_model = product's model to be searched
 

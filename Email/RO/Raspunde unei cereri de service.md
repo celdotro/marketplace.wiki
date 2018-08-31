@@ -7,6 +7,10 @@ celmarket\Email\EmailCommunication
 # Metoda
 answerServiceRequest
 
+# API
+* metoda: email
+* actiune: answerServiceRequest
+ 
 # Parametri
 * id = ID-ul cererii la care se ofera raspuns
 * answer = raspunsul

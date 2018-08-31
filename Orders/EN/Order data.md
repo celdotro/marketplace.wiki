@@ -7,6 +7,10 @@ celmarket\Orders\OrdersData
 # Method
 getOrderInfo
 
+# API
+* method: orders
+* action: getOrderInfo
+ 
 # Parameters
 * order = order's id
 

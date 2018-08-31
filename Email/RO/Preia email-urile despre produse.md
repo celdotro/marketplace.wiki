@@ -7,6 +7,10 @@ EmailCommunication
 # Metoda
 getProductEmails
 
+# API
+* metoda: email
+* actiune: getProductEmails
+ 
 # Parametri
 (optional) product_model = modelul produsului cautat
 

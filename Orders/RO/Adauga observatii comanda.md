@@ -7,6 +7,10 @@ celmarket\Orders\OrdersData
 # Metoda
 addOrderObservations
 
+# API
+* metoda: orders
+* actiune:  addOrderObservations
+ 
 # Parametri
 * orders_id = ID-ul comenzii
 * observations = observatii

@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Metoda
 getAffiliateData
 
+# API
+* metoda: admininfo
+* actiune: getAffiliateData
+ 
 # Parametri
 * (niciunul)
 

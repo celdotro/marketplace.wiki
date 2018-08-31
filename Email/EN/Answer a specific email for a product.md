@@ -7,6 +7,10 @@ EmailCommunication
 # Method
 answerProductEmail
 
+# API
+* method: email
+* action: answerProductEmail
+ 
 # Parameters
 * questionID = the ID of the question to be answered
 * answer = the answer

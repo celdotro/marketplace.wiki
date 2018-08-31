@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Metoda
 getNotifications
 
+# API
+* metoda: admininfo
+* actiune: getNotifications
+ 
 # Parametri
 * (niciun parametru)
 

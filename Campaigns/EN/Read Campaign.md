@@ -10,6 +10,10 @@ celmarket\Campaigns\CampaignsInfo
 # Method
 readCampaign
 
+# API
+* method: campaign
+* action: readCampaign
+ 
 # Parameters
 * numecampanie = campaign's name
 * products = campaign's products -> array

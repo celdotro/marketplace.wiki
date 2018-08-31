@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Metoda
 getInformationCombined
 
+# API
+* metoda: admininfo
+* actiune: getInformationCombined
+ 
 # Parametri
 * filters = filtre -> array
   * mcc = codul MCC

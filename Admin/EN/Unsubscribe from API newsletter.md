@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Method
 removeSubscriptionToApiNewsletter
 
+# API
+* method: admininfo
+* action: removeSubscriptionToApiNewsletter
+ 
 # Parameters
 * (none)
 

@@ -9,6 +9,10 @@ celmarket\Products\ProductsList
 # Method
 getLiveProductsFromCategory
 
+# API
+* method: products
+* action: getLiveProductsFromCategory
+ 
 # Parameters
 (Parameters written in bold are mandatory)
 * **category** = category's ID

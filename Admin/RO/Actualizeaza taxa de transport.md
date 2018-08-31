@@ -5,8 +5,12 @@ Actualizeaza o taxa de transport
 celmarket\Admin\AdminInformation
 
 # Metoda
-AdminInformation
+updateTransportTax
 
+# API
+* metoda: admininfo
+* actiune: updateTransportTax
+ 
 # Parametri
 * id = ID-ul categoriei
 * newValue = noua valoare a taxei

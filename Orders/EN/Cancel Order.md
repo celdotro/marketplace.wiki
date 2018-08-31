@@ -9,6 +9,10 @@ celmarket\Orders\OrdersStatus
 # Method
 cancelOrder
 
+# API
+* method: orders
+* action: cancelOrder
+ 
 # Parameters
 * order = order's id
 * reason = reason for cancelling

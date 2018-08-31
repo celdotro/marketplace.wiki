@@ -7,6 +7,10 @@ celmarket\Campaigns\CampaignsEdit
 # Method
 removeProduct
 
+# API
+* method: campaign
+* action: removeProduct
+ 
 # Parameters
 * numecampanie = campaign's name
 * model = product's model

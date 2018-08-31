@@ -7,6 +7,10 @@ celmarket\AWB\AWBInfo
 # Metoda
 printAwb
 
+# API
+* metoda: orders
+* actiune: printAwb
+ 
 # Parametri
 * cmd = ID-ul comenzii
 

@@ -9,6 +9,10 @@ celmarket\Products\ProductsUpdate
 # Method
 saveProducts
 
+# API
+* method: products
+* action: saveProducts
+ 
 # Parameters
 *Fields written in bold are mandatory*  
 * products = array with products as sub-array -> array

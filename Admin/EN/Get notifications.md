@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Method
 getNotifications
 
+# API
+* method: admininfo
+* action: getNotifications
+ 
 # Parameters
 * (none)
 

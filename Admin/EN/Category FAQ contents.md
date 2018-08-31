@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Method
 getCategoryFaqContent
 
+# API
+* method: admininfo
+* action: getCategoryFaqContent
+ 
 # Parameters
 * category = category's ID
 

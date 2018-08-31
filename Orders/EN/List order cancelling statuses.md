@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Method
 listCancellingStatuses
 
+# API
+* method: orders
+* action: listCancellingStatuses
+ 
 # Parameters
 (no parameters)
 

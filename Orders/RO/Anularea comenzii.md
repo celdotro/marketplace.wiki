@@ -9,6 +9,10 @@ celmarket\Orders\OrdersStatus
 # Metoda
 cancelOrder
 
+# API
+* metoda: orders
+* actiune: cancelOrder 
+ 
 # Parametri
 * order = id-ul comenzii
 * reason = motivul stergerii

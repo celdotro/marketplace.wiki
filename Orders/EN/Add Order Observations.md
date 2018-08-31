@@ -7,6 +7,10 @@ celmarket\Orders\OrdersData
 # Method
 addOrderObservations
 
+# API
+* method: orders
+* action: addOrderObservations
+ 
 # Parameters
 * orders_id = order's ID
 * observations = observations

@@ -7,6 +7,10 @@ celmarket\Orders\OrdersSummary
 # Metoda
 getOrdersSummary
 
+# API
+* metoda: orders
+* actiune: getOrdersSummary
+ 
 # Parametri
 * nrDays = numarul de zile din urma
 

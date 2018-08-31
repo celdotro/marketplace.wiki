@@ -7,6 +7,10 @@ celmarket\Email\EmailCommunication;
 # Method
 countProductEmails
 
+# API
+* method: email
+* action: countProductEmails
+ 
 # Parameters
 * (none)
 

@@ -7,6 +7,10 @@ celmarket\Products\ProductsList
 # Method
 exportProducts
 
+# API
+* method: products
+* action: exportProducts
+ 
 # Parameters
 (none)
 

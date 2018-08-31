@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Metoda
 getCategoryFaqContent
 
+# API
+* metoda: admininfo
+* actiune: getCategoryFaqContent
+ 
 # Parametri
 * category = ID-ul categoriei
 

@@ -7,6 +7,10 @@ celmarket\Email\EmailOrder
 # Metoda
 notifyInvoiceRemoval
 
+# API
+* metoda: email
+* actiune: notifyInvoiceRemoval
+ 
 # Parametri
 * orders_id = ID-ul comenzii
 * reason = motivul eliminarii

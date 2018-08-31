@@ -7,6 +7,10 @@ celmarket\Email\EmailOrder
 # Method
 sendOrderCustomEmail
 
+# API
+* method: email
+* action: sendOrderCustomEmail
+ 
 # Parameters
 (parameters written in bold are mandatory)
 * **cmd** = order's ID

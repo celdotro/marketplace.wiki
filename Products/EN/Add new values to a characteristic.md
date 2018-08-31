@@ -7,6 +7,10 @@ celmarket\Products\ProductsInsert
 # Method
 addValuesToCharacteristic
 
+# API
+* method: products
+* action: addValuesToCharacteristic
+ 
 # Parameters
 * categID = category's ID
 * charactID = characteristic's ID

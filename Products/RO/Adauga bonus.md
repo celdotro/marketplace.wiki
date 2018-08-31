@@ -7,6 +7,10 @@ celmarket\Products\ProductsBonus
 # Metoda
 addBonus
 
+# API
+* metoda: products
+* actiune: addBonus
+ 
 # Parametri
 * model = modelul produslui
 * bonus = array cu modelele bonusurilor -> array

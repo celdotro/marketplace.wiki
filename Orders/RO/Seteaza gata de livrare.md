@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Metoda
 setReadyForDelivery
 
+# API
+* metoda: orders
+* actiune: setReadyForDelivery
+ 
 # Parametri
 * cmd = numarul comenzii
 

@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Method
 getPaymentMethods
 
+# API
+* method: orders
+* action: getPaymentMethods
+ 
 # Parameters
 * (none)
 

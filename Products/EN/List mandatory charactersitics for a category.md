@@ -7,6 +7,10 @@ celmarket\Products\ProductsList
 # Method
 listCategoryMandatoryCharacteristics
 
+# API
+* method: products
+* action: listCategoryMandatoryCharacteristics
+ 
 # Parameters
 * categ_id = category ID
 

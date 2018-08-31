@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Metoda
 confirmOrder
 
+# API
+* metoda: orders
+* actiune: confirmOrder
+ 
 # Parametri
 * order = id-ul comenzii
 

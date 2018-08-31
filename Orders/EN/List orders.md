@@ -7,6 +7,10 @@ celmarket\Orders\OrdersList
 # Method
 listOrders
 
+# API
+* method: orders
+* action: listOrders
+ 
 # Parameters
 * start = start position for the list
 * limit = maximum number of returned values

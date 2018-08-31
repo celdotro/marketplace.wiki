@@ -7,6 +7,10 @@ celmarket\Orders\OrdersUpdate
 # Metoda
 addProductsToOrder
 
+# API
+* metoda: orders
+* actiune:  addProductsToOrder
+ 
 # Parametri
 * order = ID-ul comenzii
 * arrProducts = array cu modelele produselor ce se doresc a fi adaugate -> array

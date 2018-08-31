@@ -7,6 +7,10 @@ celmarket\AWB\AWBInfo
 # Metoda
 statusAwb
 
+# API
+* metoda: orders
+* actiune: statusAwb
+ 
 # Parametri
 * cmd = numarul comenzii
 

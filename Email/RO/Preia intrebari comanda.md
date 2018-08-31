@@ -7,6 +7,10 @@ celmarket\Email\EmailCommunication
 # Metoda
 getOrderContact
 
+# API
+* metoda: email
+* actiune: getOrderContact
+ 
 # Parametri
 * orders_id = ID-ul comenzii
 

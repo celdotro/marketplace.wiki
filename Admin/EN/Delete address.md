@@ -8,6 +8,10 @@ celmarket\Admin\AdminAddress
 # Method
 deleteAddress
 
+# API
+* method: admininfo
+* action: deleteAddress
+ 
 # Parameters
 * id = ID of the address to be deleted
 

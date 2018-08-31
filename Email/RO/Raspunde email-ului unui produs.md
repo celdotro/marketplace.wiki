@@ -11,6 +11,10 @@ answerProductEmail
 * questionID = ID-ul intrebarii
 * answer = raspunsul
 
+# API
+* metoda: email
+* actiune: answerProductEmail
+ 
 # Raspuns
 Un obiect cu urmatoarele atribute
 * success = 1 - operatiunea a fost executata cu succes

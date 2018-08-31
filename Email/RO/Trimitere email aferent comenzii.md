@@ -7,6 +7,10 @@ celmarket\Email\EmailOrder
 # Metoda
 sendOrderEmail
 
+# API
+* metoda: email
+* actiune: sendOrderDetail
+ 
 # Parametri
 * cmd = ID-ul comenzii
 * idEmail = ID-ul email-ului predefinit

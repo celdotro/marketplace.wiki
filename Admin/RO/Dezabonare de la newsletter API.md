@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Metoda
 removeSubscriptionToApiNewsletter
 
+# API
+* metoda: admininfo
+* actiune: removeSubscriptionToApiNewsletter
+ 
 # Parametri
 * (niciun parametru)
 

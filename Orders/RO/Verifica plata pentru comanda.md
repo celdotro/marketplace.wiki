@@ -7,6 +7,10 @@ celmarket\Orders\OrdersData;
 # Metoda
 checkPaymentForOrder
 
+# API
+* metoda: orders
+* actiune: checkPaymentForOrder
+ 
 # Parametri
 order_id = numarul comenzii
 

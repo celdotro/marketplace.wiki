@@ -7,6 +7,10 @@ celmarket\Products\ProductsList
 # Metoda
 getLiveProductsCategory
 
+# API
+* metoda: products
+* actiune: getLiveProductsCategory
+ 
 # Parametri
 * (niciun parametru)
 

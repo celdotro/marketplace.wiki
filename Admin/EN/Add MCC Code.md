@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Method
 addMccCode
 
+# API
+* method: admininfo
+* action: addMccCode
+ 
 # Parameters
 * mcc = MCC
 

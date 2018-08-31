@@ -5,8 +5,12 @@ Actualizeaza in grup toate taxele de transport pentru categoriile disponibile
 celmarket\Admin\AdminInformation
 
 # Metoda
-AdminInformation
+insertTaxForAllCategories
 
+# API
+* metoda: admininfo
+* actiune: insertTaxForAllCategories
+ 
 # Parametri
 * newValue = noua valoare a taxei de transport pentru toate categoriile disponibile
 * newLimit = noua valoare a limitei pentru toate categoriile

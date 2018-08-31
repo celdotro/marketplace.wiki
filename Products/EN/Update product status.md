@@ -7,6 +7,10 @@ celmarket\Products\ProductsUpdate
 # Method
 updateStatus
 
+# API
+* method: products
+* action: updateStatus
+ 
 # Parameters
 * model = product's model
 * status = product's status

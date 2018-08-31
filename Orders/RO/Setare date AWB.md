@@ -8,6 +8,10 @@ celmarket\Orders\OrdersAWBInfo
 # Metoda
 setAwbInfo
 
+# API
+* metoda: orders
+* actiune: setAwbInfo
+ 
 # Parametri
 * cmd = id-ul comenzii
 * courier = curierul

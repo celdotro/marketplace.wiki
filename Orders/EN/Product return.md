@@ -7,6 +7,10 @@ celmarket\Orders\OrdersUpdate
 # Method
 returProduct
 
+# API
+* method: orders
+* action: returProduct
+ 
 # Parameters
 * orderId = orders' ID
 * reason = reason

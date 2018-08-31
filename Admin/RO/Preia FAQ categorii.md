@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Metoda
 getCategoriesFaq
 
+# API
+* metoda: admininfo
+* actiune: getCategoriesFaq
+ 
 # Parametri
 (niciun parametru)
 

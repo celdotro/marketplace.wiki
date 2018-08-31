@@ -9,6 +9,10 @@ celmarket\Products\ProductsUpdate
 # Metoda
 saveProducts
 
+# API
+* metoda: products
+* actiune: saveProducts
+ 
 # Parametri
 *Campurile scrise cu caractere aldine sunt obligatorii*  
   

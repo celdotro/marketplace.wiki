@@ -8,6 +8,10 @@ celmarket\Products\ProductsList
 # Method
 listProducts
 
+# API
+* method: products
+* action: listProducts
+ 
 # Parameters
 * start = start position
 * limit = maximum number of products

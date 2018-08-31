@@ -7,6 +7,10 @@ celmarket\Admin\AdminAddress
 # Metoda
 listAddresses
 
+# API
+* metoda: admininfo
+* actiune: listAddresses
+ 
 # Parametri
 (Niciun parametru)
 

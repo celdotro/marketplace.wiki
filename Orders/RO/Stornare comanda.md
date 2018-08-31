@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Metoda
 stornareComanda
 
+# API
+* metoda: orders
+* actiune: stornareComanda
+ 
 # Parametri
 * orders_id = ID-ul comenzii
 * reason = motivul stornarii

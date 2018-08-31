@@ -7,6 +7,10 @@ celmarket\Products\ProductsList
 # Metoda
 getCategoryCharacteristics
 
+# API
+* metoda: products
+* actiune: getCategoryCharacteristics
+ 
 # Parametri
 * categ_id = numarul categoriei
 

@@ -7,6 +7,10 @@ celmarket\Pages\PagesImport
 # Metoda
 savePage
 
+# API
+* metoda: settings
+* actiune: savePage
+ 
 # Parametri
 * id = id-ul paginii
 * data = datele paginii

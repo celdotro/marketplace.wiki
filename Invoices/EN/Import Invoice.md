@@ -9,6 +9,10 @@ celmarket\Orders\OrdersUpdate
 # Method
 importInvoice
 
+# API
+* method: orders
+* action: importInvoice
+ 
 # Parameters
 * orders_id = order's id
 * serie = invoice's series

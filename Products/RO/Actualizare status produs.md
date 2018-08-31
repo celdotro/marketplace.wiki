@@ -7,6 +7,10 @@ celmarket\Products\ProductsUpdate
 # Metoda
 updateStatus
 
+# API
+* metoda: products
+* actiune: updateStatus
+ 
 # Parametri
 * model = modelul produsului
 * status = noul status

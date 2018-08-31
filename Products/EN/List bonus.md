@@ -7,6 +7,10 @@ celmarket\Products\ProductsBonus
 # Method
 getBonus
 
+# API
+* method: products
+* action: getBonus
+ 
 # Parameters
 * model = product's model
 

@@ -7,6 +7,10 @@ celmarket\Orders\OrdersUpdate
 # Metoda
 returProduct
 
+# API
+* metoda: orders
+* actiune: returProduct
+ 
 # Parametri
 * orderId = ID-ul comenzii
 * reason = motivul

@@ -7,6 +7,10 @@ celmarket\Orders\OrdersSummary
 # Method
 getOrdersSummary
 
+# API
+* method: orders
+* action: getOrdersSummary
+ 
 # Parameters
 * nrDays = previous number of days
 

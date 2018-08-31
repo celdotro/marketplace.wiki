@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Metoda
 getPaymentMethods
 
+# API
+* metoda: orders
+* actiune: getPaymentMethods
+ 
 # Parametri
 * (niciun parametru)
 

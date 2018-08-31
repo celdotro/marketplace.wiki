@@ -7,6 +7,10 @@ celmarket\Orders\OrdersUpdate
 # Method
 changeOrderPaymentMethod
 
+# API
+* method: orders
+* action: changeOrderPaymentMethod
+ 
 # Parameters
 * order = order's ID
 * paymentMethod = payment method

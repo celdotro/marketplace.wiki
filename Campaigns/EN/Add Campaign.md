@@ -9,6 +9,10 @@ celmarket\Campaigns\CampaignsCreate
 # Method
 newCampaign
 
+# API
+* method: campaign
+* action: newCampaign
+
 # Parameters
 * numecampanie = campaign name
 * datastart = start date

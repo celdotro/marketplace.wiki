@@ -7,6 +7,10 @@ OrdersData
 # Method
 updatesn
 
+# API
+* method: orders
+* action:  updatesn
+ 
 # Parameters
 * id_disp_fact = invoice disposition's number
 * products = array of products -> array

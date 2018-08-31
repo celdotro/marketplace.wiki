@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Metoda
 getCouriers
 
+# API
+* metoda: admininfo
+* actiune: getCouriers
+ 
 # Parametri
 * (niciun parametru)
 

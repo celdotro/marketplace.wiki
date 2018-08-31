@@ -7,6 +7,10 @@ celmarket\AWB\AWBInfo
 # Method
 printAwb
 
+# API
+* method: orders
+* action: printAwb
+ 
 # Parameters
 * cmd = order's ID
 

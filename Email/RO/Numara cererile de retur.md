@@ -7,6 +7,10 @@ celmarket\Email\EmailCommunication;
 # Metoda
 countProductEmails
 
+# API
+* metoda: email
+* actiune: countProductEmails
+ 
 # Parametri
 * (niciun parametru)
 

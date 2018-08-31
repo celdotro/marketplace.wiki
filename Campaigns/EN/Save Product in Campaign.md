@@ -7,6 +7,10 @@ celmarket\Campaigns\CampaignsEdit
 # Method
 saveProduct
 
+# API
+* method: campaign
+* action: saveProduct
+ 
 # Parameters
 * numecampanie = campaign's name
 * model = product's model

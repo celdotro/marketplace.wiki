@@ -7,6 +7,10 @@ celmarket\Email\EmailCommunication
 # Method
 getServiceRequests
 
+# API
+* method: email
+* action: getServiceRequests
+ 
 # Parameters
 * minDate = minimum date
 * maxDate = maximum date

@@ -7,6 +7,10 @@ celmarket\Admin\AdminAddress
 # Method
 addAddress
 
+# API
+* method: admininfo
+* action: editAddress
+ 
 # Parameters
 * address = new pick-up address
 * id_curier = courier's ID (optional)

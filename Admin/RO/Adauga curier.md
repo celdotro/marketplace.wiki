@@ -7,6 +7,10 @@ celmarket\Admin\AdminAddress
 # Metoda
 addCourier
 
+# API
+* metoda: admininfo
+* actiune: addCourier
+ 
 # Parametri
 * name = numele curierului
 

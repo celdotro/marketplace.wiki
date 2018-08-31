@@ -7,6 +7,10 @@ celmarket\Products\ProductsInsert
 # Method
 addOfferToExistingProduct
 
+# API
+* method: products
+* action: addOfferToExistingProduct
+ 
 # Parameters
 * products_model = product's model
 * stoc = product's stock

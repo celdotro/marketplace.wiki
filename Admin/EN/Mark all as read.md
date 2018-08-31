@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Method
 markAllAsSeen
 
+# API
+* method: admininfo
+* action: markAllAsSeen
+ 
 # Parameters
 * (none)
 

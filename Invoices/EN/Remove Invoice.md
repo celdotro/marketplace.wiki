@@ -7,6 +7,10 @@ celmarket\Invoices\InvoicesData
 # Method
 removeInvoice
 
+# API
+* method: orders
+* action: removeInvoice
+ 
 # Parameters
 * orders_id = order's id
 

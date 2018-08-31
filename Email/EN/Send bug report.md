@@ -7,6 +7,10 @@ celmarket\Email\EmailContact
 # Method
 sendBugReport
 
+# API
+* method: email
+* action: sendBugReport
+ 
 # Parameters
 * message = affiliate's message
 * debug = debug information -> array (custom structure)

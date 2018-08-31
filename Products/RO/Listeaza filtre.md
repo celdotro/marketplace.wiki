@@ -7,6 +7,10 @@ celmarket\Products\ProductsList
 # Metoda
 listFilters
 
+# API
+* metoda: products
+* actiune: listFilters
+ 
 # Parametri
 * filters = filtrele aplicate -> obiect de tip JSON
   * keyword = denumirea produsului

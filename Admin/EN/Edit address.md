@@ -9,6 +9,10 @@ celmarket\Admin\AdminAddress
 # Method
 editAddress
 
+# API
+* method: admininfo
+* action: editAddress
+ 
 # Parameters
 * id = ID of the address to be edited
 * address = new pick-up address

@@ -5,8 +5,12 @@
 celmarket\Email\EmailCommunication
 
 # Method
-getServiceRequests
+getReturnRequest
 
+# API
+* method: email
+* action: getReturnRequest
+ 
 # Parameters
 * minDate = minimum date
 * maxDate = maximum date

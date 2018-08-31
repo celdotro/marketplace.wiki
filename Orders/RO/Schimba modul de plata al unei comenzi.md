@@ -7,6 +7,10 @@ celmarket\Orders\OrdersUpdate
 # Metoda
 changeOrderPaymentMethod
 
+# API
+* metoda: orders
+* actiune: changeOrderPaymentMethod
+ 
 # Parametri
 * order = ID-ul comenzii
 * paymentMethod = metoda de plata

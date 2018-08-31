@@ -7,6 +7,10 @@ celmarket\Email\EmailOrder
 # Method
 sendOrderEmail
 
+# API
+* method: email
+* action: sendOrderEmail
+ 
 # Parameters
 * cmd = order's ID
 * idEmail = ID of the predefined email

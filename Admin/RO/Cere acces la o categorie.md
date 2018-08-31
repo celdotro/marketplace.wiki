@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Metoda
 requestCategoryAccess
 
+# API
+* metoda: admininfo
+* actiune: requestCategoryAccess
+ 
 # Parametri
 * categ_id = ID-ul categoriei
 

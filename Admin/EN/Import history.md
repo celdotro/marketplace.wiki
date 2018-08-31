@@ -7,6 +7,10 @@ celmarket\Admin\AdminHistory
 # Method
 getImportHistory
 
+# API
+* method: admininfo
+* action: getImportHistory
+ 
 # Parameters
 (all parameters are optional)
 * date_start = start date

@@ -7,6 +7,11 @@ celmarket\Admin\AdminAccount
 # Method
 markAsSeen
 
+# API
+* method: admininfo
+* action: markAsSeen 
+ 
+
 # Parameters
 * id = notification's ID
 

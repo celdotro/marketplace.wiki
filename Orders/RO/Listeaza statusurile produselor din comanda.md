@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Metoda
 listProductStatuses
 
+# API
+* metoda: orders
+* actiune: listProductStatuses
+ 
 # Parametri
 * (niciun parametru)
 

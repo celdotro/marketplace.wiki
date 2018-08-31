@@ -7,6 +7,10 @@ celmarket\Email\EmailOrder
 # Method
 getClientEmailsForOrder
 
+# API
+* method: email
+* action: getClientEmailsForOrder
+ 
 # Parameters
 * cmd = order's ID
 

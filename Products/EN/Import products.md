@@ -18,6 +18,10 @@ celmarket\Products\ProductsInsert
 # Method
 importProducts
 
+# API
+* method: import
+* action: importer
+ 
 # Parameters
 * forceInsert = inserts products and if they exists, then it adds a prefix
 * overridePrice = inserts even if the price difference is greater than 10%

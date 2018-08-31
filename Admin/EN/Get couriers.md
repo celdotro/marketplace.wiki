@@ -7,6 +7,10 @@ celmarket\Admin\AdminAccount
 # Method
 getCouriers
 
+# API
+* method: admininfo
+* action: getCouriers
+ 
 # Parameters
 * (none)
 

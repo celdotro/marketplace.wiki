@@ -10,6 +10,10 @@ requestCategoryAccess
 # Parameters
 * categ_id = category's ID
 
+# API
+* method: admininfo
+* action: requestCategoryAccess
+ 
 # Response
 An object with the following attributes
 * success = 1 -> operation was successfully executed

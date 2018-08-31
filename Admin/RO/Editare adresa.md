@@ -9,6 +9,10 @@ celmarket\Admin\AdminAddress
 # Metoda
 editAddress
 
+# API
+* metoda: admininfo
+* actiune: editAddress
+ 
 # Parametri
 * id = ID-ul adresei ce va fi editata
 * address = noua adresa

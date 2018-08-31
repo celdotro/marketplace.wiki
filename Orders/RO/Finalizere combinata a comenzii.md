@@ -7,6 +7,10 @@ celmarket\Orders\OrdersData
 # Metoda
 finishOrderCombined
 
+# API
+* metoda: orders
+* actiune: finishOrderCombined
+ 
 # Parametri
 * orders_id = ID-ul comenzii
 * serie = seria facturii

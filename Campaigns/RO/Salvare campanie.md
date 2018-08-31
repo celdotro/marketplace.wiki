@@ -7,6 +7,10 @@ celmarket\Campaigns\CampaignsEdit
 # Metoda
 saveCampaign
 
+# API
+* metoda: campaign
+* actiune: saveCampaign
+ 
 # Parametri
 * numecampanie = numele campaniei
 * CampaignData = datele campaniei -> array

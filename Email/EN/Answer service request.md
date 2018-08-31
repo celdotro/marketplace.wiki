@@ -7,6 +7,10 @@ celmarket\Email\EmailCommunication
 # Method
 answerServiceRequest
 
+# API
+* method: email
+* action: answerServiceRequest
+ 
 # Parameters
 * id = answered request ID
 * answer = answer to send

@@ -7,7 +7,11 @@ celmarket\Campaigns\CampaignsEdit
 # Method
 addProduct
 
-# Metoda
+# API
+* metoda: campaign
+* actiune: addProduct
+ 
+# Parametri
 * numecampanie = numele campaniei
 * model = modelul produslui
 

@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Metoda
 getApiNewsletterSubscriptionStatus
 
+# API
+* metoda: admininfo
+* actiune: getApiNewsletterSubscriptionStatus
+ 
 # Parametri
 * (niciun parametru)
 

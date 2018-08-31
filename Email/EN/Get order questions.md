@@ -7,6 +7,10 @@ celmarket\Email\EmailCommunication
 # Method
 getOrderContact
 
+# API
+* method: email
+* action: getOrderContact
+ 
 # Parameters
 * orders_id = order's ID
 

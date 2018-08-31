@@ -15,6 +15,10 @@ celmarket\Pages\PagesData
 # Metoda
 getPages
 
+# API
+* metoda: settings
+* actiune: getPages
+ 
 # Parametri
 (lipsa)  
 *Desi nu se trimite niciun parametru metodei din API wrapper, aceasta va adauga un parametru fara semnificatie la apelul metodei din API. Asadar atentie daca doriti sa folositi direct API-ul!* 

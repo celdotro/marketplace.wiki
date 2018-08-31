@@ -8,6 +8,10 @@ celmarket\Admin\AdminPayments
 # Metoda
 getInvoicesData
 
+# API
+* metoda: admininfo
+* actiune: getInvociesData
+ 
 # Parametri
 (campurile scrise cu caractere aldine sunt obligatorii)
 * **paymentStatus** = statusul platii

@@ -7,6 +7,10 @@ celmarket\Email\EmailOrder;
 # Metoda
 downloadOrderEmailAttachment
 
+# API
+* metoda: email
+* actiune: downloadOrderEmailAttachment
+ 
 # Parametri
 * emailID = ID-ul email-ului
 * attachmentNumber = numarul atasamentului

@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Method
 removeMccCode
 
+# API
+* method: admininfo
+* action: removeMccCode
+ 
 # Parameters
 * mcc = MCC
 

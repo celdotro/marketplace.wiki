@@ -7,6 +7,10 @@ use celmarket\Email\EmailOrder
 # Metoda
 getClientEmailsForOrder
 
+# API
+* metoda: email
+* actiune: getClientEmailsForOrder
+ 
 # Parametri
 * cmd = ID-ul comenzii
 

@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Method
 getInformationCombined
 
+# API
+* method: admininfo
+* action: getInformationCombined
+ 
 # Parameters
 * filters = filters -> array
   * mcc = MCC code

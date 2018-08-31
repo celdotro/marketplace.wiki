@@ -7,6 +7,10 @@ celmarket\Pages\PagesDelete
 # Metoda
 deletePage
 
+# API
+* metoda: settings
+* actiune: deletePage
+ 
 # Parametri
 * id = id-ul paginii
 

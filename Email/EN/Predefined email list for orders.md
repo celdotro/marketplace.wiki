@@ -7,6 +7,10 @@ use celmarket\Email\EmailOrder
 # Method
 getOrderEmailList
 
+# API
+* method: email
+* action: getOrderEmailList
+ 
 # Parameters
 (no parameter)
 

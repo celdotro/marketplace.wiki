@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Method
 subscribeToApiNewsletter
 
+# API
+* method: admininfo
+* action: subscribeToApiNewsletter
+ 
 # Parameters
 * (none)
 

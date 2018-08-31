@@ -7,6 +7,10 @@ celmarket\Orders\OrdersUpdate
 # Method
 changeOrderProductStatus
 
+# API
+* method: orders
+* action: changeOrderProductStatus
+ 
 # Parameters
 * orders_products_id = ID of the order's product
 * status = new status

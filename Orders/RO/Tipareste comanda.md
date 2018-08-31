@@ -7,6 +7,10 @@ celmarket\Orders\OrdersData
 # Metoda
 printOrder
 
+# API
+* metoda: orders
+* actiune: printOrder
+ 
 # Parametri
 * orders_id = ID-ul comenzii
 

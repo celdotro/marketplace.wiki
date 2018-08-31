@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Metoda
 getTransportTax
 
+# API
+* metoda: admininfo
+* actiune: getTransportTax
+ 
 # Parametri
 * (optional) id = ID-ul categoriei
 

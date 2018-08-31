@@ -5,8 +5,12 @@ Updates all transport taxes for available categories
 celmarket\Admin\AdminInformation
 
 # Method
-AdminInformation
+insertTaxForAllCategories
 
+# API
+* method: admininfo
+* action: insertTaxForAllCategories
+ 
 # Parameters
 * newValue = new value for all taxes
 * newLimit = new limit for all taxes

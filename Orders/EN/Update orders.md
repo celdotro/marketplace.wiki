@@ -9,6 +9,10 @@ celmarket\Orders\OrdersUpdate
 # Method
 updateProductsFromOrder
 
+# API
+* method: orders
+* action:  updateProductsFromOrder
+ 
 # Parameters
 * order = order's id
 * data = products' data -> array

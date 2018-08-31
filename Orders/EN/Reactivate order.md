@@ -7,6 +7,10 @@ celmarket\Orders\OrdersStatus
 # Method
 reactivateOrder
 
+# API
+* method: orders
+* action: reactivateOrder 
+ 
 # Parameters
 * cmd = order's ID
 

@@ -7,6 +7,10 @@ celmarket\Email\EmailOrder
 # Method
 notifyAWBRemoval
 
+# API
+* method: email
+* action: notifyAWBRemoval
+ 
 # Parameters
 * orders_id = order's ID
 * reason = removal reason

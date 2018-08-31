@@ -7,6 +7,10 @@ celmarket\Admin\AdminReports
 # Metoda
 getBillableProducts
 
+# API
+* metoda: admininfo
+* actiune: getBillableProducts
+ 
 # Parametri
 (niciun parametru)
 

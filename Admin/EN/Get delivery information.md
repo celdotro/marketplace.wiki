@@ -7,6 +7,10 @@ celmarket\Admin\AdminInformation
 # Method
 getDeliveryInformation
 
+# API
+* method: admininfo
+* action: getDeliveryInformation
+ 
 # Parameters
 * (none) = a dummy parameter will be sent
 

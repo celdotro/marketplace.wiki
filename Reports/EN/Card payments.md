@@ -7,6 +7,10 @@ celmarket\Reports\FinancialReports
 # Method
 cardPayments
 
+# API
+* method: reports
+* action: cardPayments
+ 
 # Parameters
 * dateMin = minimum date
 * dateMax = maximum date

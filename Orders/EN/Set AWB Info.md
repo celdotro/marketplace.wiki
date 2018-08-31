@@ -8,6 +8,10 @@ celmarket\Orders\OrdersAWBInfo
 # Method
 setAwbInfo
 
+# API
+* method: orders
+* action:  setAwbInfo
+ 
 # Parameters
 * cmd = order's id
 * courier = courier's name

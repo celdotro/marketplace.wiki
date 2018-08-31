@@ -7,6 +7,10 @@ celmarket\AWB\AWBImport
 # Method
 importAwb
 
+# API
+* method: orders
+* action: importAwb
+ 
 # Parameters
 * cmd = order's ID
 * awb = AWB's number

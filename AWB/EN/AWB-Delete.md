@@ -7,6 +7,10 @@ celmarket\AWB\AWBDelete
 # Method
 deleteAwb
 
+# API
+* method: orders
+* action: deleteAwb
+ 
 # Parameters
 * cmd = order's ID
 

@@ -9,6 +9,10 @@ celmarket\Admin\AdminReports
 # Method
 billProducts
 
+# API
+* method: admininfo
+* action: billProducts
+ 
 # Parameters
 * (array) = products to bill
   * (array element) = product
