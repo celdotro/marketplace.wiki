@@ -13,10 +13,9 @@ savePage
  
 # Parameters
 * id = page id
-* data = page's data
-  * pkey = page key
-  * ctnp = page content
-  * pg_n = page number
+* pkey = page key
+* ctnp = page content
+* pg_n = page number
 
 # Response
 An object with the following attributes
@@ -30,11 +29,9 @@ message = in case of success, the following text will be returned: "Pagina salva
 {
   "request": {
    "id": 1,
-   "data": {
-    "pkey": "X",
-    "ctnp": "X",
-    "pg_n": "X"
-   } 
+   "pkey": "X",
+   "ctnp": "X",
+   "pg_n": "X"
   },
   
   "response": {

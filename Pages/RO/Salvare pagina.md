@@ -13,10 +13,9 @@ savePage
  
 # Parametri
 * id = id-ul paginii
-* data = datele paginii
-  * pkey = cheia paginii
-  * ctnp = continutul paginii
-  * pg_n = numarul paginii
+* pkey = cheia paginii
+* ctnp = continutul paginii
+* pg_n = numarul paginii
 
 # Raspuns
 Un obiect cu urmatoarele atribute
@@ -30,11 +29,9 @@ Un obiect cu urmatoarele atribute
 {
   "request": {
    "id": 1,
-   "data": {
-    "pkey": "X",
-    "ctnp": "X",
-    "pg_n": "X"
-   } 
+   "pkey": "X",
+   "ctnp": "X",
+   "pg_n": "X"
   },
   
   "response": {
