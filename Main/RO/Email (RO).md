@@ -27,3 +27,4 @@ Din punct de vedere al **continutului** exista 2 categorii de email-uri:
 * [Descarca atasamentul email-ului comenzii](https://github.com/celdotro/marketplace/wiki/Descarca-atasamentul-email-ului-comenzii)
 * [Numara cererile de retur](https://github.com/celdotro/marketplace/wiki/Numara-cererile-de-retur)
 * [Trimitere notificare de stergere a AWB-ului](https://github.com/celdotro/marketplace/wiki/Trimite-notificare-de-stergere-a-AWB-ului)
+* [Preia cerere retur](https://github.com/celdotro/marketplace/wiki/Preia-cerere-retur)

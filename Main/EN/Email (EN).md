@@ -27,3 +27,4 @@ According to their **contents**, emails can be split into 2 categories:
 * [Download order email attachment](https://github.com/celdotro/marketplace/wiki/Download-order-email-attachment)
 * [Count return requests](https://github.com/celdotro/marketplace/wiki/Count-return-requests)
 * [Send AWB notification removal](https://github.com/celdotro/marketplace/wiki/Send-notification-for-AWB-removal)
+* [Get return request](https://github.com/celdotro/marketplace/wiki/Get-return-request)

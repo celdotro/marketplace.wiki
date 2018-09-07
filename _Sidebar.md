@@ -84,6 +84,7 @@
   * Descarca atasamentul email-ului comenzii [[RO](https://github.com/celdotro/marketplace/wiki/Descarca-atasamentul-email-ului-comenzii)] | Download order email attachment [[EN](https://github.com/celdotro/marketplace/wiki/Download-order-email-attachment)]
   * Numara cererile de retur [[RO](https://github.com/celdotro/marketplace/wiki/Numara-cererile-de-retur)] | Count return requests [[EN](https://github.com/celdotro/marketplace/wiki/Count-return-requests)]
   * Trimitere notificare de stergere a AWB-ului [[RO](https://github.com/celdotro/marketplace/wiki/Trimite-notificare-de-stergere-a-AWB-ului)] | Send AWB notification removal [[EN](https://github.com/celdotro/marketplace/wiki/Send-notification-for-AWB-removal)]
+  * Preia cerere retur [[RO](https://github.com/celdotro/marketplace/wiki/Preia-cerere-retur)] | Get return request [[EN](https://github.com/celdotro/marketplace/wiki/Get-return-request)]
 * Informatii administrative [[RO](https://github.com/celdotro/marketplace/wiki/Informatii-administrative)] | Administrative information [[EN](https://github.com/celdotro/marketplace/wiki/Administrative-information)]
   * Date plati facturi [[RO](https://github.com/celdotro/marketplace/wiki/Date-plati-facturi)] | Invoices payment data [[EN](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)]
   * Date plati pentru o factura [[RO](https://github.com/celdotro/marketplace/wiki/Date-plati-pentru-o-factura)] | Detailed payment data for an invoice [[EN](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)]
