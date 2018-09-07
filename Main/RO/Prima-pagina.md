@@ -93,6 +93,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Listeaza familiile de produse](https://github.com/celdotro/marketplace/wiki/Listeaza-familiile-de-produse)
   * [Adauga produs in familie](https://github.com/celdotro/marketplace/wiki/Adauga-produs-in-familie)
   * [Preia produs din familie](https://github.com/celdotro/marketplace/wiki/Preia-produse-din-familie)
+  * [Elimina produs din familie](https://github.com/celdotro/marketplace/wiki/Elimina-produs-din-familie)
 * [Email](https://github.com/celdotro/marketplace/wiki/Email-(RO))
   * [Listare email-uri predefinite pentru comenzi](https://github.com/celdotro/marketplace/wiki/Listare-email-uri-predefinite-pentru-comenzi)
   * [Preia email-urile unui client pentru o comanda](https://github.com/celdotro/marketplace/wiki/Preia-email-urile-unui-client-pentru-o-comanda)

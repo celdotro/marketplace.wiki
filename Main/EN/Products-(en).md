@@ -22,3 +22,4 @@ After import, a product will be submitted for approval.
 * [List product families](https://github.com/celdotro/marketplace/wiki/List-product-families)
 * [Add product to family](https://github.com/celdotro/marketplace/wiki/Add-product-to-family)
 * [Get product from family](https://github.com/celdotro/marketplace/wiki/Get-product-from-family)
+* [Remove product from family](https://github.com/celdotro/marketplace/wiki/Remove-product-from-family)
