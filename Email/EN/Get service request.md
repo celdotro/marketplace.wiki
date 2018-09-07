@@ -38,6 +38,7 @@ An object with the following attributes
       * 1 => affiliate
       
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Email/21.getServiceRequest.php](https://github.com/celdotro/marketplace_examples/blob/master/Email/21.getServiceRequest.php)
 
 # Example - JSON
 ```JSON
