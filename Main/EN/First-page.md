@@ -108,6 +108,7 @@ The WIKI has a 2 level structure:
   * [Count return requests](https://github.com/celdotro/marketplace/wiki/Count-return-requests)
   * [Send AWB notification removal](https://github.com/celdotro/marketplace/wiki/Send-notification-for-AWB-removal)
   * [Get return request](https://github.com/celdotro/marketplace/wiki/Get-return-request)
+  * [Get service request](https://github.com/celdotro/marketplace/wiki/Get-service-request)
 * [Administrative information](https://github.com/celdotro/marketplace/wiki/Administrative-information)
   * [Invoices payment data](https://github.com/celdotro/marketplace/wiki/Invoices-payment-data)
   * [Detailed payments for an invoice](https://github.com/celdotro/marketplace/wiki/Detailed-payment-data-for-an-invoice)
