@@ -20,3 +20,4 @@ Dupa import, un produs va trece prin procesul de aprobare.
 * [Actualizeaza status produs](https://github.com/celdotro/marketplace/wiki/Actualizare-status-produs)
 * [Exporta produse](https://github.com/celdotro/marketplace/wiki/Export-produse)
 * [Listeaza familiile de produse](https://github.com/celdotro/marketplace/wiki/Listeaza-familiile-de-produse)
+* [Adauga produs in familie](https://github.com/celdotro/marketplace/wiki/Adauga-produs-in-familie)
