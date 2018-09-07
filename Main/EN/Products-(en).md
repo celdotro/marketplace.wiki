@@ -19,3 +19,4 @@ After import, a product will be submitted for approval.
 * [Get live products categories](https://github.com/celdotro/marketplace/wiki/Get-live-products-categories)
 * [Update products status](https://github.com/celdotro/marketplace/wiki/Update-product-status)
 * [Export products](https://github.com/celdotro/marketplace/wiki/Export-products)
+* [List product families](https://github.com/celdotro/marketplace/wiki/List-product-families)
