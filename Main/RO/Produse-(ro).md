@@ -21,3 +21,4 @@ Dupa import, un produs va trece prin procesul de aprobare.
 * [Exporta produse](https://github.com/celdotro/marketplace/wiki/Export-produse)
 * [Listeaza familiile de produse](https://github.com/celdotro/marketplace/wiki/Listeaza-familiile-de-produse)
 * [Adauga produs in familie](https://github.com/celdotro/marketplace/wiki/Adauga-produs-in-familie)
+* [Preia produs din familie](https://github.com/celdotro/marketplace/wiki/Preia-produse-din-familie)
