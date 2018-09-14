@@ -1,5 +1,5 @@
 # About
-* Retrieve information about card payments
+* Retrieve information about monthly card payments
 
 # Class
 celmarket\Payments\PaymentsReports

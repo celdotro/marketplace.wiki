@@ -1,5 +1,5 @@
 # Despre
-* Preia informatii aferente platilor cu cardul
+* Preia informatii aferente platilor lunare cu cardul
 
 # Clasa
 celmarket\Payments\PaymentsReports

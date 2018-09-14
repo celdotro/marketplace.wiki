@@ -130,6 +130,8 @@
   * [Preia informatii combinate](https://github.com/celdotro/marketplace/wiki/Preia-informatii-combinate)
 * [Rapoarte](https://github.com/celdotro/marketplace/wiki/Rapoarte)
   * [Plati cu cardul](https://github.com/celdotro/marketplace/wiki/Plati-cu-cardul)
+* [Plati](https://github.com/celdotro/marketplace/wiki/Plati)
+  * [Preia platile lunare cu cardul](https://github.com/celdotro/marketplace/wiki/Preia-platile-cu-cardul)
 
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -262,3 +264,5 @@
   * [Get combined information](https://github.com/celdotro/marketplace/wiki/Get-information-combined)
 * [Reports](https://github.com/celdotro/marketplace/wiki/Reports)
   * [Card payments](https://github.com/celdotro/marketplace/wiki/Card-payments)
+* [Payments](https://github.com/celdotro/marketplace/wiki/Payments)
+  * [Monthly card payments](https://github.com/celdotro/marketplace/wiki/Card-payments)
