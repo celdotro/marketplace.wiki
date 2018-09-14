@@ -30,9 +30,7 @@ Un obiect cu urmatoarele atribute
   },
   
   "response": {
-    [
-      "X"
-    ]
+    0: "X"
   }
 }
 ```

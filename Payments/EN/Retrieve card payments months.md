@@ -30,9 +30,7 @@ An object with the following attributes
   },
   
   "response": {
-    [
-      "X"
-    ]
+    0: "X"
   }
 }
 ```

@@ -155,3 +155,4 @@ The WIKI has a 2 level structure:
   * [Card payments](https://github.com/celdotro/marketplace/wiki/Card-payments)
 * [Payments](https://github.com/celdotro/marketplace/wiki/Payments)
   * [Monthly card payments](https://github.com/celdotro/marketplace/wiki/Card-payments)
+  * [Card payments months](https://github.com/celdotro/marketplace/wiki/Retrieve-card-payments-months)

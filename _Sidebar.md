@@ -132,3 +132,4 @@
   * Plati cu cardul [[RO](https://github.com/celdotro/marketplace/wiki/Plati-cu-cardul)] | Card payments [[EN](https://github.com/celdotro/marketplace/wiki/Card-payments)]
 * Plati [[RO](https://github.com/celdotro/marketplace/wiki/Plati)] | Payments [[EN](https://github.com/celdotro/marketplace/wiki/Payments)]
   * Preia platile lunare cu cardul [[RO](https://github.com/celdotro/marketplace/wiki/Preia-platile-cu-cardul)] | Monthly card payments [[EN](https://github.com/celdotro/marketplace/wiki/Card-payments)]
+  * Lunile platilor cu cardul [[RO](https://github.com/celdotro/marketplace/wiki/Preia-lunile-platilor-cu-cardul)] | Card payments months [[EN](https://github.com/celdotro/marketplace/wiki/Retrieve-card-payments-months)]
