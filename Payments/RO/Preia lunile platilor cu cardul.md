@@ -21,6 +21,7 @@ Un obiect cu urmatoarele atribute
   * (valoarea atributului) = luna (format MM/YYYY, unde MM reprezinta luna, iar YYYY anul)
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/2.getCardPaymentMonths.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/2.getCardPaymentMonths.php)
 
 # Exemplu - JSON
 ```JSON

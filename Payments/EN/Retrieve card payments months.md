@@ -21,6 +21,7 @@ An object with the following attributes
   * (attribute's value) = month
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/2.getCardPaymentMonths.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/2.getCardPaymentMonths.php)
 
 # Example - JSON
 ```JSON
