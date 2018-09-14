@@ -28,6 +28,7 @@ An object with the following attributes
 * total = orders' total
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/1.getCardPayments.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/1.getCardPayments.php)
 
 # Example - JSON
 ```JSON

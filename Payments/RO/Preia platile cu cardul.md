@@ -28,6 +28,7 @@ Un obiect cu urmatoarele atribute
 * total = totalul comenzilor
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/1.getCardPayments.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/1.getCardPayments.php)
 
 # Exemplu - JSON
 ```JSON
