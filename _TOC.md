@@ -135,6 +135,7 @@
   * [Lunile platilor cu cardul](https://github.com/celdotro/marketplace/wiki/Preia-lunile-platilor-cu-cardul)
   * [Lunile borderourilor](https://github.com/celdotro/marketplace/wiki/Preia-lunile-borderourilor)
   * [Comisioane nefacturate](https://github.com/celdotro/marketplace/wiki/Preia-comisioanele-nefacturate)
+  * [Comisioane facturate](https://github.com/celdotro/marketplace/wiki/Preia-comisioane-facturate)
 
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -272,3 +273,4 @@
   * [Card payments months](https://github.com/celdotro/marketplace/wiki/Retrieve-card-payments-months)
   * [Payments summary months](https://github.com/celdotro/marketplace/wiki/Get-summary-months)
   * [Unbilled commissions](https://github.com/celdotro/marketplace/wiki/Get-unbilled-commissions)
+  * [Billed commissions](https://github.com/celdotro/marketplace/wiki/Retrieve-billed-commissions)

@@ -158,3 +158,4 @@ The WIKI has a 2 level structure:
   * [Card payments months](https://github.com/celdotro/marketplace/wiki/Retrieve-card-payments-months)
   * [Payments summary months](https://github.com/celdotro/marketplace/wiki/Get-summary-months)
   * [Unbilled commissions](https://github.com/celdotro/marketplace/wiki/Get-unbilled-commissions)
+  * [Billed commissions](https://github.com/celdotro/marketplace/wiki/Retrieve-billed-commissions)

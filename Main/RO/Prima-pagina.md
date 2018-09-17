@@ -159,3 +159,4 @@ WIKI-ul este structurat pe 2 nivele:
   * [Lunile platilor cu cardul](https://github.com/celdotro/marketplace/wiki/Preia-lunile-platilor-cu-cardul)
   * [Lunile borderourilor](https://github.com/celdotro/marketplace/wiki/Preia-lunile-borderourilor)
   * [Comisioane nefacturate](https://github.com/celdotro/marketplace/wiki/Preia-comisioanele-nefacturate)
+  * [Comisioane facturate](https://github.com/celdotro/marketplace/wiki/Preia-comisioane-facturate)
