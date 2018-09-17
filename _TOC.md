@@ -133,6 +133,7 @@
 * [Plati](https://github.com/celdotro/marketplace/wiki/Plati)
   * [Preia platile lunare cu cardul](https://github.com/celdotro/marketplace/wiki/Preia-platile-cu-cardul)
   * [Lunile platilor cu cardul](https://github.com/celdotro/marketplace/wiki/Preia-lunile-platilor-cu-cardul)
+  * [Lunile borderourilor](https://github.com/celdotro/marketplace/wiki/Preia-lunile-borderourilor)
 
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -268,3 +269,4 @@
 * [Payments](https://github.com/celdotro/marketplace/wiki/Payments)
   * [Monthly card payments](https://github.com/celdotro/marketplace/wiki/Card-payments)
   * [Card payments months](https://github.com/celdotro/marketplace/wiki/Retrieve-card-payments-months)
+  * [Payments summary months](https://github.com/celdotro/marketplace/wiki/Get-summary-months)

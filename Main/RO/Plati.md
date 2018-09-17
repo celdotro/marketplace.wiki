@@ -4,3 +4,4 @@ Informatii aferente platilor
 ## API-ul permite urmatoarele operatiuni:
 * [Preia platile lunare cu cardul](https://github.com/celdotro/marketplace/wiki/Preia-platile-cu-cardul)
 * [Lunile platilor cu cardul](https://github.com/celdotro/marketplace/wiki/Preia-lunile-platilor-cu-cardul)
+* [Lunile borderourilor](https://github.com/celdotro/marketplace/wiki/Preia-lunile-borderourilor)
