@@ -38,6 +38,7 @@ An object with the following attributes
 * cardPay = paid by card
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/4.getUnbilledCommissions.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/4.getUnbilledCommissions.php)
 
 # Example - JSON
 ```JSON

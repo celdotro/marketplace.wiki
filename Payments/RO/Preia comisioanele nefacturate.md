@@ -38,6 +38,7 @@ Un obiect cu urmatoarele atribute
 * cardPay = platit cu cardul
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/4.getUnbilledCommissions.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/4.getUnbilledCommissions.php)
 
 # Exemplu - JSON
 ```JSON
