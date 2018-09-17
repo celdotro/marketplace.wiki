@@ -134,3 +134,4 @@
   * Preia platile lunare cu cardul [[RO](https://github.com/celdotro/marketplace/wiki/Preia-platile-cu-cardul)] | Monthly card payments [[EN](https://github.com/celdotro/marketplace/wiki/Card-payments)]
   * Lunile platilor cu cardul [[RO](https://github.com/celdotro/marketplace/wiki/Preia-lunile-platilor-cu-cardul)] | Card payments months [[EN](https://github.com/celdotro/marketplace/wiki/Retrieve-card-payments-months)]
   * Lunile borderourilor [[RO](https://github.com/celdotro/marketplace/wiki/Preia-lunile-borderourilor)] | Payments summary months [[EN](https://github.com/celdotro/marketplace/wiki/Get-summary-months)]
+  * Comisioane nefacturate [[RO](https://github.com/celdotro/marketplace/wiki/Preia-comisioanele-nefacturate)] | Unbilled commissions [[EN](https://github.com/celdotro/marketplace/wiki/Get-unbilled-commissions)]

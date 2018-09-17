@@ -5,3 +5,4 @@ Informatii aferente platilor
 * [Preia platile lunare cu cardul](https://github.com/celdotro/marketplace/wiki/Preia-platile-cu-cardul)
 * [Lunile platilor cu cardul](https://github.com/celdotro/marketplace/wiki/Preia-lunile-platilor-cu-cardul)
 * [Lunile borderourilor](https://github.com/celdotro/marketplace/wiki/Preia-lunile-borderourilor)
+* [Comisioane nefacturate](https://github.com/celdotro/marketplace/wiki/Preia-comisioanele-nefacturate)
