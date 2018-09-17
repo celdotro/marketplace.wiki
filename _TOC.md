@@ -137,6 +137,7 @@
   * [Comisioane nefacturate](https://github.com/celdotro/marketplace/wiki/Preia-comisioanele-nefacturate)
   * [Comisioane facturate](https://github.com/celdotro/marketplace/wiki/Preia-comisioane-facturate)
   * [Aproba comanda](https://github.com/celdotro/marketplace/wiki/Aproba-comanda)
+  * [Respinge comanda](https://github.com/celdotro/marketplace/wiki/Respinge-comanda)
 
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -276,3 +277,4 @@
   * [Unbilled commissions](https://github.com/celdotro/marketplace/wiki/Get-unbilled-commissions)
   * [Billed commissions](https://github.com/celdotro/marketplace/wiki/Retrieve-billed-commissions)
   * [Approve order](https://github.com/celdotro/marketplace/wiki/Approve-order)
+  * [Reject order](https://github.com/celdotro/marketplace/wiki/Reject-order)

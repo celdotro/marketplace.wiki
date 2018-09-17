@@ -160,3 +160,4 @@ The WIKI has a 2 level structure:
   * [Unbilled commissions](https://github.com/celdotro/marketplace/wiki/Get-unbilled-commissions)
   * [Billed commissions](https://github.com/celdotro/marketplace/wiki/Retrieve-billed-commissions)
   * [Approve order](https://github.com/celdotro/marketplace/wiki/Approve-order)
+  * [Reject order](https://github.com/celdotro/marketplace/wiki/Reject-order)
