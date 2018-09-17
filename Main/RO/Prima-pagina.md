@@ -162,3 +162,4 @@ WIKI-ul este structurat pe 2 nivele:
   * [Comisioane facturate](https://github.com/celdotro/marketplace/wiki/Preia-comisioane-facturate)
   * [Aproba comanda](https://github.com/celdotro/marketplace/wiki/Aproba-comanda)
   * [Respinge comanda](https://github.com/celdotro/marketplace/wiki/Respinge-comanda)
+  * [Genereaza factura](https://github.com/celdotro/marketplace/wiki/Genereaza-factura)

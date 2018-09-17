@@ -138,3 +138,4 @@
   * Comisioane facturate [[RO](https://github.com/celdotro/marketplace/wiki/Preia-comisioane-facturate)] | Billed commissions [[EN](https://github.com/celdotro/marketplace/wiki/Retrieve-billed-commissions)]
   * Aproba comanda [[RO](https://github.com/celdotro/marketplace/wiki/Aproba-comanda)] | Approve order [[EN](https://github.com/celdotro/marketplace/wiki/Approve-order)]
   * Respinge comanda [[RO](https://github.com/celdotro/marketplace/wiki/Respinge-comanda)] | Reject order [[EN](https://github.com/celdotro/marketplace/wiki/Reject-order)]
+  * Genereaza factura [[RO](https://github.com/celdotro/marketplace/wiki/Genereaza-factura)] | Generate invoice [[EN](https://github.com/celdotro/marketplace/wiki/Generate-invoice)]
