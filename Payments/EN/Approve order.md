@@ -19,6 +19,7 @@ approveOrder
 An object with the following attributes
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/6.approveOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/6.approveOrder.php)
 
 # Example - JSON
 ```JSON

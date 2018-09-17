@@ -19,6 +19,7 @@ approveOrder
 Un obiect cu urmatoarele atribute
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/6.approveOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/6.approveOrder.php)
 
 # Exemplu - JSON
 ```JSON

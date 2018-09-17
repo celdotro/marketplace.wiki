@@ -136,3 +136,4 @@
   * Lunile borderourilor [[RO](https://github.com/celdotro/marketplace/wiki/Preia-lunile-borderourilor)] | Payments summary months [[EN](https://github.com/celdotro/marketplace/wiki/Get-summary-months)]
   * Comisioane nefacturate [[RO](https://github.com/celdotro/marketplace/wiki/Preia-comisioanele-nefacturate)] | Unbilled commissions [[EN](https://github.com/celdotro/marketplace/wiki/Get-unbilled-commissions)]
   * Comisioane facturate [[RO](https://github.com/celdotro/marketplace/wiki/Preia-comisioane-facturate)] | Billed commissions [[EN](https://github.com/celdotro/marketplace/wiki/Retrieve-billed-commissions)]
+  * Aproba comanda [[RO](https://github.com/celdotro/marketplace/wiki/Aproba-comanda)] | Approve order [[EN](https://github.com/celdotro/marketplace/wiki/Approve-order)]
