@@ -52,6 +52,7 @@ Un obiect cu urmatoarele atribute
 * lastMonth = ultima luna
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/5.getBilledCommissions.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/5.getBilledCommissions.php)
 
 # Exemplu - JSON
 ```JSON

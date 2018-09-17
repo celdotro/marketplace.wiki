@@ -52,6 +52,7 @@ An object with the following attributes
 * lastMonth = last month
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/5.getBilledCommissions.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/5.getBilledCommissions.php)
 
 # Example - JSON
 ```JSON
