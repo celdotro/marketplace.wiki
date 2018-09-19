@@ -20,6 +20,7 @@ An object with the following attributes
 * data = base64 encoded invoice
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/9.downloadInvoice.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/9.downloadInvoice.php)
 
 # Example - JSON
 ```JSON

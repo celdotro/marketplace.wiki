@@ -20,6 +20,7 @@ Un obiect cu urmatoarele atribute
 * data = factura encodata in base64
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/9.downloadInvoice.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/9.downloadInvoice.php)
 
 # Exemplu - JSON
 ```JSON
