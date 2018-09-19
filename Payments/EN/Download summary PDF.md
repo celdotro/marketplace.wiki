@@ -19,6 +19,7 @@ An object with the following attributes
 * base64 encoded summary's pdf file
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/11.downloadSummaryPDF.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/11.downloadSummaryPDF.php)
 
 # Example - JSON
 ```JSON

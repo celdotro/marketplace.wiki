@@ -20,7 +20,7 @@ Un obiect cu urmatoarele atribute
 * data = fisierul pdf al borderoului encodat in base64
 
 # Exemplu - PHP
-> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/10.downloadSummaryXlsx.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/10.downloadSummaryXlsx.php)
+> [https://github.com/celdotro/marketplace_examples/blob/master/Payments/11.downloadSummaryPDF.php](https://github.com/celdotro/marketplace_examples/blob/master/Payments/11.downloadSummaryPDF.php)
 
 # Exemplu - JSON
 ```JSON
