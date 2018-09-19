@@ -11,3 +11,4 @@ Payments information
 * [Reject order](https://github.com/celdotro/marketplace/wiki/Reject-order)
 * [Generate invoice](https://github.com/celdotro/marketplace/wiki/Generate-invoice)
 * [Download invoice](https://github.com/celdotro/marketplace/wiki/Download-invoice)
+* [Download summary XLSX](https://github.com/celdotro/marketplace/wiki/Download-summary-XLSX)

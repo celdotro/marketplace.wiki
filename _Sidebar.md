@@ -140,3 +140,4 @@
   * Respinge comanda [[RO](https://github.com/celdotro/marketplace/wiki/Respinge-comanda)] | Reject order [[EN](https://github.com/celdotro/marketplace/wiki/Reject-order)]
   * Genereaza factura [[RO](https://github.com/celdotro/marketplace/wiki/Genereaza-factura)] | Generate invoice [[EN](https://github.com/celdotro/marketplace/wiki/Generate-invoice)]
   * Descarca factura [[RO](https://github.com/celdotro/marketplace/wiki/Descarca-factura)] | Download invoice [[EN](https://github.com/celdotro/marketplace/wiki/Download-invoice)]
+  * Descarca borderou XLSX [[RO](https://github.com/celdotro/marketplace/wiki/Descarca-borderou-XLSX)] | Download summary XLSX [[EN](https://github.com/celdotro/marketplace/wiki/Download-summary-XLSX)]
