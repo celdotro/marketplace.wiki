@@ -163,3 +163,4 @@ WIKI-ul este structurat pe 2 nivele:
   * [Aproba comanda](https://github.com/celdotro/marketplace/wiki/Aproba-comanda)
   * [Respinge comanda](https://github.com/celdotro/marketplace/wiki/Respinge-comanda)
   * [Genereaza factura](https://github.com/celdotro/marketplace/wiki/Genereaza-factura)
+  * [Descarca factura](https://github.com/celdotro/marketplace/wiki/Descarca-factura)

@@ -162,3 +162,4 @@ The WIKI has a 2 level structure:
   * [Approve order](https://github.com/celdotro/marketplace/wiki/Approve-order)
   * [Reject order](https://github.com/celdotro/marketplace/wiki/Reject-order)
   * [Generate invoice](https://github.com/celdotro/marketplace/wiki/Generate-invoice)
+  * [Download invoice](https://github.com/celdotro/marketplace/wiki/Download-invoice)

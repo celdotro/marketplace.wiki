@@ -139,6 +139,7 @@
   * [Aproba comanda](https://github.com/celdotro/marketplace/wiki/Aproba-comanda)
   * [Respinge comanda](https://github.com/celdotro/marketplace/wiki/Respinge-comanda)
   * [Genereaza factura](https://github.com/celdotro/marketplace/wiki/Genereaza-factura)
+  * [Descarca factura](https://github.com/celdotro/marketplace/wiki/Descarca-factura)
 
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -280,3 +281,4 @@
   * [Approve order](https://github.com/celdotro/marketplace/wiki/Approve-order)
   * [Reject order](https://github.com/celdotro/marketplace/wiki/Reject-order)
   * [Generate invoice](https://github.com/celdotro/marketplace/wiki/Generate-invoice)
+  * [Download invoice](https://github.com/celdotro/marketplace/wiki/Download-invoice)
