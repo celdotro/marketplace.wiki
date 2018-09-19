@@ -141,6 +141,7 @@
   * [Genereaza factura](https://github.com/celdotro/marketplace/wiki/Genereaza-factura)
   * [Descarca factura](https://github.com/celdotro/marketplace/wiki/Descarca-factura)
   * [Descarca borderou XLSX](https://github.com/celdotro/marketplace/wiki/Descarca-borderou-XLSX)
+  * [Descarca borderou PDF](https://github.com/celdotro/marketplace/wiki/Descarca-borderou-PDF)
 
 # [EN]
 * [Install](https://github.com/celdotro/marketplace/wiki/Install)
@@ -284,3 +285,4 @@
   * [Generate invoice](https://github.com/celdotro/marketplace/wiki/Generate-invoice)
   * [Download invoice](https://github.com/celdotro/marketplace/wiki/Download-invoice)
   * [Download summary XLSX](https://github.com/celdotro/marketplace/wiki/Download-summary-XLSX)
+  * [Download summary PDF](https://github.com/celdotro/marketplace/wiki/Download-summary-PDF)

@@ -12,3 +12,4 @@ Informatii aferente platilor
 * [Genereaza factura](https://github.com/celdotro/marketplace/wiki/Genereaza-factura)
 * [Descarca factura](https://github.com/celdotro/marketplace/wiki/Descarca-factura)
 * [Descarca borderou XLSX](https://github.com/celdotro/marketplace/wiki/Descarca-borderou-XLSX)
+* [Descarca borderou PDF](https://github.com/celdotro/marketplace/wiki/Descarca-borderou-PDF)

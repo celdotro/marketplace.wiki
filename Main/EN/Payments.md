@@ -12,3 +12,4 @@ Payments information
 * [Generate invoice](https://github.com/celdotro/marketplace/wiki/Generate-invoice)
 * [Download invoice](https://github.com/celdotro/marketplace/wiki/Download-invoice)
 * [Download summary XLSX](https://github.com/celdotro/marketplace/wiki/Download-summary-XLSX)
+* [Download summary PDF](https://github.com/celdotro/marketplace/wiki/Download-summary-PDF)
