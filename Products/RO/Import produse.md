@@ -51,7 +51,7 @@ importProducts
            * (element din array) => valoare caracteristica (noile valori sunt adaugate automat)
      * products_weight = greutatea produsului
      * status = statusul produsului
-     * import_code = codul de import
+     * import_code = codul de import **DEPRECATED**
      * products_quantity = cantitatea produsului
      * adaos = adaos comercial
      * bonus = produsele bonus -> array

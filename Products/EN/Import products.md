@@ -50,7 +50,7 @@ importProducts
            * (array element) => a value of a characteristic (new characteristics are automatically added) 
      * products_weight = product's weight
      * status = product's status
-     * import_code = import code
+     * import_code = import code **DEPRECATED**
      * products_quantity = product's quantity
      * adaos = added value`
      * bonus = bonus products -> array
