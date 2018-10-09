@@ -96,6 +96,10 @@ An object with the following attributes
   * date_views = number of views for each date from the last 5 days
     * products_views = number of views for each date
     * data = date
+  * promotion = product's promotion
+    * 0 = normal
+    * 2 = promotion
+    * 3 = stock clearing
 * count = total number of products whose names fit the filter'so pattern (optional)
 
 # Example - PHP

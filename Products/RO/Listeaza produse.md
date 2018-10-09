@@ -97,6 +97,10 @@ Un obiect cu urmatoarele atribute
     * date_views = numarul de vizualizari pe fiecare data in ultimele 5 zile
       * products_views = numaruld e vizualizari pe data
       * data = data
+    * promotion = promotia produsului
+      * 0 = normal
+      * 1 = promotie
+      * 2 = lichidare
 * count = numarul total de produse care indeplinesc conditiile din filtru
 
 # Exemplu - PHP
