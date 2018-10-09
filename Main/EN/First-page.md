@@ -93,6 +93,7 @@ The WIKI has a 2 level structure:
   * [Add product to family](https://github.com/celdotro/marketplace/wiki/Add-product-to-family)
   * [Get product from family](https://github.com/celdotro/marketplace/wiki/Get-product-from-family)
   * [Remove product from family](https://github.com/celdotro/marketplace/wiki/Remove-product-from-family)
+  * [Update product promotion](https://github.com/celdotro/marketplace/wiki/Update-product-promotion)
 * [Email](https://github.com/celdotro/marketplace/wiki/Email-(EN))
   * [Predefined email list for orders](https://github.com/celdotro/marketplace/wiki/Predefined-email-list-for-orders)
   * [Get client emails for an order](https://github.com/celdotro/marketplace/wiki/Get-client-emails-for-an-order)

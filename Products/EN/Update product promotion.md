@@ -23,6 +23,7 @@ An object with the following attributes
 * success = 1 -> operation was successfully executed
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/21.updatePromotion.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/21.updatePromotion.php)
 
 # Example - JSON
 ```JSON
