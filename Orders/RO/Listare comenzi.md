@@ -17,18 +17,14 @@ listOrders
 * filters = filtrele aplicate listarii -> array
   * minDate = data de inceput
   * maxDate = data de sfarsit
-  * customer = filtru aplicat clientului -> array
-    * (element array) = primul filtru -> array
-      * name = parte componenta a numelui / nume partial
-      * sign = semn de comparare cu numele
-        * ee = egal
-        * ne = diferit
-  * product = filtru aplicat produsului -> array
-    * (element array) = primul filtru -> array
-      * name = parte componenta a numelui / nume partial
-      * sign = semn de comparare cu numele
-        * ee = egal
-        * ne = diferit
+  * customer = parte componenta a numelui / nume partial
+  * customerSign = semn de comparare cu numele
+    * ee = egal
+    * ne = diferit
+  * product = parte componenta a numelui / nume partial
+  * productSign = semn de comparare cu numele
+    * ee = egal
+    * ne = diferit
   * order = numarul comenzii
     * null, 0 sau sirul vid duc la neaplicarea filtrului
   * invoice = numarul facturii

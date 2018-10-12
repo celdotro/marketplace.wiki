@@ -21,12 +21,10 @@ listOrders
   * customerSign = comparison sign
     * ee = equal
     * ne = not equal
-  * product = product's filter -> array
-    * (array element) = first filter -> array
-      * name = partial name
-      * sign = comparison sign
-        * ee = equal
-        * ne = not equal
+  * product = partial name
+  * productSign = comparison sign
+    * ee = equal
+    * ne = not equal
   * order = order's id
     * null, 0 or empty string will render the filter not applicable
   * invoice = invoice's number
