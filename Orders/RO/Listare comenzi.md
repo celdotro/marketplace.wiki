@@ -15,9 +15,8 @@ listOrders
 * start = pozitia de pornire a listei de comenzi returnate
 * limit = numarul maxim de comenzi returnate
 * filters = filtrele aplicate listarii -> array
-  * date = filtru aplicat datei -> array
-    * from = data de inceput
-    * to = data de sfarsit
+  * minDate = data de inceput
+  * maxDate = data de sfarsit
   * customer = filtru aplicat clientului -> array
     * (element array) = primul filtru -> array
       * name = parte componenta a numelui / nume partial
@@ -71,22 +70,12 @@ Un obiect cu urmatoarele atribute
    "start": 0,
    "limit": 1,
    "arrOptions": {
-    "date": {
-      "from": "01-01-2018",
-      "to": "01-01-2018"
-    },
-    "customer": [
-      {
-        "name": "X",
-        "sign": "X"
-      }
-    ],
-    "product": [
-      {
-        "name": "X",
-        "sign": "X"
-      }
-    ],
+    "minDate": "01-01-2018",
+    "maxDate": "01-01-2018",
+    "customer": "X",
+    "customerSign": "X",
+    "product": "X",
+    "productSign": "X",
     "order": 1,
     "invoice": 1,
     "orders_status": 1,

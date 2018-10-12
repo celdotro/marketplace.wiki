@@ -15,15 +15,12 @@ listOrders
 * start = start position for the list
 * limit = maximum number of returned values
 * filters = list filters -> array
-  * date = date filter -> array
-    * from = starting date
-    * to = end date
-  * customer = client's filter -> array
-    * (array element) = first filter -> array
-      * name = partial name
-      * sign = comparison sign
-        * ee = equal
-        * ne = not equal
+  * minDate = starting date
+  * maxDate = end date
+  * customer = partial name
+  * customerSign = comparison sign
+    * ee = equal
+    * ne = not equal
   * product = product's filter -> array
     * (array element) = first filter -> array
       * name = partial name
@@ -71,22 +68,12 @@ An object with the following attributes
    "start": 0,
    "limit": 1,
    "arrOptions": {
-    "date": {
-      "from": "01-01-2018",
-      "to": "01-01-2018"
-    },
-    "customer": [
-      {
-        "name": "X",
-        "sign": "X"
-      }
-    ],
-    "product": [
-      {
-        "name": "X",
-        "sign": "X"
-      }
-    ],
+    "minDate": "01-01-2018",
+    "maxDate": "01-01-2018",
+    "customer": "X",
+    "customerSign": "X",
+    "product": "X",
+    "productSign": "X",
     "order": 1,
     "invoice": 1,
     "orders_status": 1,
