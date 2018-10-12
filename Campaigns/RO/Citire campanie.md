@@ -37,6 +37,7 @@ Un obiect cu urmatoarele atribute
     * data creare = data crearii campaniei
     * datastart = data de inceput
     * dataend = data de sfarsit
+    * id_campanie = ID-ul campaniei
 * products = produsele din campanie
   * limit = numarul maxim de produse returnate
   * start = pozitia de inceput a listarii

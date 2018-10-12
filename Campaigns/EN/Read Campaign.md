@@ -37,6 +37,7 @@ An object with the following attributes
     * data creare = campaing's creation date
     * datastart = start date
     * dataend = end date
+    * id_campanie = campaign's ID
 * products = campaign's products
   * limit = maximum number of returned products
   * start = returned list's start position

@@ -29,6 +29,7 @@ Un obiect cu urmatoarele atribute
   * data_creare = data de creare a campaniei
   * data_start = data de inceput a campaniei
   * data_end = data de sfarsit a campaniei
+  * id_campanie = ID-ul campaniei
 * count = numarul total de campanii care respecta regulile de filtrare
 
 # Exemplu - PHP
