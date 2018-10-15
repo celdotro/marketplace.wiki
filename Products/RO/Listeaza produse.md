@@ -80,7 +80,7 @@ Un obiect cu urmatoarele atribute
           * (element din array) = o valoare a unei caracteristici
     * weight = greutatea produsului
     * main_image = imaginea principala
-    * manufacturer = denumirea producatorului
+    * manufacturer = ID-ul producatorului
     * categs = categoriile din care produsul face parte -> array
       * (element din array) = categorie
         * (cheie) = ID-ul categoriei
@@ -116,7 +116,7 @@ Un obiect cu urmatoarele atribute
     "forceCount": true,
     "filters": {
       "keyword": "X",
-      "manufacturer": ["X"],
+      "manufacturer": [1],
       "status": "X",
       "categories_id": [1],
       "products_last_modified_min": "01-01-2018",

@@ -79,7 +79,7 @@ An object with the following attributes
         * (array element) = a specific value of a characteristic
   * weight = product's weight
   * main_image = product's main image
-  * manufacturer = manufacturer's name
+  * manufacturer = manufacturer's ID
   * categs = categories from which the product belongs
     * (array element) = category
       * (key) = category's ID
@@ -115,7 +115,7 @@ An object with the following attributes
     "forceCount": true,
     "filters": {
       "keyword": "X",
-      "manufacturer": ["X"],
+      "manufacturer": [1],
       "status": "X",
       "categories_id": [1],
       "products_last_modified_min": "01-01-2018",
