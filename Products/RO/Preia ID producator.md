@@ -21,6 +21,7 @@ Un array cu urmatoarele elemente
   * manufacturers_name = numele producatorului
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/22.getManufacturerID.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/22.getManufacturerID.php)
 
 # Exemplu - JSON
 ```JSON

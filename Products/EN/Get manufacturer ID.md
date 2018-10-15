@@ -21,6 +21,7 @@ An array with the following elements
   * manufacturers_name = manufacturer's name
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/22.getManufacturerID.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/22.getManufacturerID.php)
 
 # Example - JSON
 ```JSON
