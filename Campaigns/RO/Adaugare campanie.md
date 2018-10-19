@@ -17,6 +17,9 @@ newCampaign
 * numecampanie = numele campaniei
 * datastart = data de inceput
 * dataend = data de sfarsit
+* type = tipul campaniei
+  * 1 = promo
+  * 2 = lichidare
 
 # Raspuns
 Un obiect cu urmatoarele atribute

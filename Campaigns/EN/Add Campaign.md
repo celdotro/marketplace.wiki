@@ -17,6 +17,9 @@ newCampaign
 * numecampanie = campaign name
 * datastart = start date
 * dataend = end date
+* type = campaign type
+  * 1 = promotion
+  * 2 = clearing
 
 # Response
 An object with the following attributes
