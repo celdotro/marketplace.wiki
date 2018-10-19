@@ -18,6 +18,9 @@ saveCampaign
   * datastart = data de inceput
   * dataend = data de sfarsit
   * reducere = valoarea reducerii
+  * tip_campanie = tip campanie
+    * 1 = promotie
+    * 2 = lichidare
 
 # Raspuns
 Un obiect cu urmatoarele atribute

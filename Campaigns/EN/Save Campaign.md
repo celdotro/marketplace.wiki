@@ -18,6 +18,9 @@ saveCampaign
   * datastart = start date
   * dataend = end date
   * reducere = discount value
+  * tip_campanie = campaign type
+    * 1 = promotion
+    * 2 = clearing
 
 # Response
 An object with the following attributes
