@@ -30,6 +30,9 @@ Un obiect cu urmatoarele atribute
   * data_start = data de inceput a campaniei
   * data_end = data de sfarsit a campaniei
   * id_campanie = ID-ul campaniei
+  * tip_campanie = tipul campaniei
+    * 1 = promotie
+    * 2 = lichidare
 * count = numarul total de campanii care respecta regulile de filtrare
 
 # Exemplu - PHP

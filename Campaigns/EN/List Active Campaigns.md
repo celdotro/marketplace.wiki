@@ -30,6 +30,9 @@ An object with the following attributes
   * data_start = campaign's starting date
   * data_end = campaign's end date
   * id_campanie = campaign's ID
+  * tip_campanie = campaign type
+    * 1 = promotion
+    * 2 = clearing
 * count = the total number of campaigns that correspond to the filter rules
 
 # Example - PHP
