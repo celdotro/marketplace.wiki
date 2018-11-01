@@ -66,6 +66,7 @@ The WIKI has a 2 level structure:
   * [Print order](https://github.com/celdotro/marketplace/wiki/Print-order)
   * [Return product](https://github.com/celdotro/marketplace/wiki/Product-return)
   * [Finish combined](https://github.com/celdotro/marketplace/wiki/Finish-order-combined)
+  * [Add weight](https://github.com/celdotro/marketplace/wiki/Add-weight)
 * [Pages](https://github.com/celdotro/marketplace/wiki/Pages-(en))
   * [List](https://github.com/celdotro/marketplace/wiki/List-pages)
   * [Save](https://github.com/celdotro/marketplace/wiki/Save-pages)

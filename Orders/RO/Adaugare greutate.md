@@ -20,6 +20,7 @@ Un obiect cu urmatoarele atribute
 * success = 1 -> operatiunea a fost executata cu succes
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/31.addWeightToOrder.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/31.addWeightToOrder.php)
 
 # Exemplu - JSON
 ```JSON
