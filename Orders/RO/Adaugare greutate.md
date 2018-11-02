@@ -26,7 +26,7 @@ Un obiect cu urmatoarele atribute
 ```JSON
 {
   "request": {
-    "orders_id"": 1,
+    "orders_id": 1,
     "weight": -1
   },
   

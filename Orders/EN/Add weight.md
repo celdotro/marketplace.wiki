@@ -26,7 +26,7 @@ An object with the following attributes
 ```JSON
 {
   "request": {
-    "orders_id"": 1,
+    "orders_id": 1,
     "weight": -1
   },
   
