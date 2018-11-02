@@ -73,6 +73,8 @@ An object with the following attributes
       * products_name = product's name
       * products_status = product's status
       * manufacturers_name = manufacturer's name
+      * stoc = limited stock
+        * null = infinity
   * count = the number of total products that correspond to the filter rules
 * availableProducts = available products (other than those listed in the campaign)
   * limit = maximum number of returned products

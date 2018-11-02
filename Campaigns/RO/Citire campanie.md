@@ -73,6 +73,8 @@ Un obiect cu urmatoarele atribute
       * products_name = numele produsului
       * products_status = statusul produsului
       * manufacturers_name = numele producatorului
+      * stoc = stoc limitat
+        * -1 = infinit
   * count = numarul total de produse care corespund regulilor
 * availableProducts = produsele disponibile (altele decat cele din campanie)
   * limit = numarul maxim de produse returnate
