@@ -11,3 +11,4 @@ Usually the discount is the same for all products that belong to a specific camp
 * [Save product in campaign](https://github.com/celdotro/marketplace/wiki/Save-Product-in-Campaign)
 * [Remove product from campaign](https://github.com/celdotro/marketplace/wiki/Remove-Product-from-Campaign)
 * [List active campaigns](https://github.com/celdotro/marketplace/wiki/List-Active-Campaigns)
+* [Set limited stock](https://github.com/celdotro/marketplace/wiki/Set-limited-stock)

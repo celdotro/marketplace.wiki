@@ -14,6 +14,7 @@
   * Salvare produs in campanie [[RO](https://github.com/celdotro/marketplace/wiki/Salvare-produs-in-campanie)] | Save product in campaign [[EN](https://github.com/celdotro/marketplace/wiki/Save-Product-in-Campaign)]
   * Eliminare produs din campanie [[RO](https://github.com/celdotro/marketplace/wiki/Eliminare-produs-din-campanie)] | Remove product from campaign [[EN](https://github.com/celdotro/marketplace/wiki/Remove-Product-from-Campaign)]
   * Listare campanii active [[RO](https://github.com/celdotro/marketplace/wiki/Listare-campanii-active)] | List active campaigns [[EN](https://github.com/celdotro/marketplace/wiki/List-Active-Campaigns)]
+  * Setare stoc limitat [[RO](https://github.com/celdotro/marketplace/wiki/Setare-stoc-limitat)] | Set limited stock [[EN](https://github.com/celdotro/marketplace/wiki/Set-limited-stock)]
 * Facturi [[RO](https://github.com/celdotro/marketplace/wiki/Facturi-(ro))] | Invoices [[EN](https://github.com/celdotro/marketplace/wiki/Invoices-(en))]
   * Adaugare factura [[RO](https://github.com/celdotro/marketplace/wiki/Adaugare-factura)] | Add invoice [[EN](https://github.com/celdotro/marketplace/wiki/Add-invoice)]
   * Printare factura [[RO](https://github.com/celdotro/marketplace/wiki/Printare-factura)] | Print invoice [[EN](https://github.com/celdotro/marketplace/wiki/Print-Invoice)]

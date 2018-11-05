@@ -11,3 +11,4 @@ De obicei, aceeasi reducere este aplicata tuturor produselor. Prin exceptie, red
 * [Salvare produs in campanie](https://github.com/celdotro/marketplace/wiki/Salvare-produs-in-campanie)
 * [Eliminare produs din campanie](https://github.com/celdotro/marketplace/wiki/Eliminare-produs-din-campanie)
 * [Listare campanii active](https://github.com/celdotro/marketplace/wiki/Listare-campanii-active)
+* [Setare stoc limitat](https://github.com/celdotro/marketplace/wiki/Setare-stoc-limitat)
