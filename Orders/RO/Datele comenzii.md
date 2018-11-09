@@ -126,7 +126,6 @@ Un obiect cu urmatoarele atribute
     "motiv_respingere": "X",
     "mod_contact": 1,
     "platit": 1,
-    "po_total": 1,
     "value": 1,
     "delivery_info": {
       "strada": "X",
