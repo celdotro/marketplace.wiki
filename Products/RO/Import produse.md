@@ -72,6 +72,14 @@ importProducts
          * 1 = __are__ inclus TVA
      * **type** = insert => import de tip insert
      * procesare_in = numarul de zile maxim de livrare (intre 0 si 24) 
+     * family_id = ID-ul familiei
+          * family_name = numele familiei
+          * family_type = tipul familiei -> array
+            * (element din array) = familie
+              * charact = numele si ID-ul caracteristicii formatat ca: "__CharactName__ [__CharactID__]"
+              * mode = modul caracteristicii
+                * 1 = text
+                * 2 = imagine
   2. *import rapid* (campurile scrise cu caractere aldine sunt obligatorii) -> array
      * **products_model** = modelul produsului
      * *pretf* = pret furnizor (cel putin 1 dintre campurile "stoc" si "pretf" trebuie specificat)
@@ -147,7 +155,15 @@ In caz de succes, va fi afisat mesajul "Total updated: X", unde X este numarul t
         "status": 1,
         "hasTVA": 1,
         "type": "insert",
-        "procesare_in": 1
+        "procesare_in": 1,
+        "family_id": 1,
+        "family_name": 1,
+        "family_type": [
+          {
+          "charact": "CharactName [CharactID]",
+          "mode": 1
+          }
+        ]
       },
       
       "1" : {

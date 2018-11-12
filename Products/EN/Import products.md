@@ -71,6 +71,14 @@ importProducts
        * 1 = __has__ the VAT included
      * **type** = insert => insert type import
      * procesare_in = maximum delivery interval in days (between 0 and 24)
+     * family_id = family's ID
+     * family_name = family's name
+     * family_type = family's type -> array
+       * (array element) = family
+         * charact = characteristic's name and ID formatted as "__CharactName__ [__CharactID__]"
+         * mode = characteristic's mode
+           * 1 = text
+           * 2 = image 
   2. *short import* (fields written in bold characters are mandatory) -> array
      * **products_model** = product's model
      * *pretf* = supplier's price (at least 1 of 'stoc' or 'pretf' have to be specified)
@@ -144,7 +152,15 @@ An object with the following attributes
         "status": 1,
         "hasTVA": 1,
         "type": "insert",
-        "procesare_in": 1
+        "procesare_in": 1,
+        "family_id": 1,
+        "family_name": 1,
+        "family_type": [
+          {
+          "charact": "CharactName [CharactID]",
+          "mode": 1
+          }
+        ]
       },
       
       "1" : {
