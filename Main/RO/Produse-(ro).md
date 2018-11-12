@@ -25,3 +25,4 @@ Dupa import, un produs va trece prin procesul de aprobare.
 * [Elimina produs din familie](https://github.com/celdotro/marketplace/wiki/Elimina-produs-din-familie)
 * [Actualizare promotie produs](https://github.com/celdotro/marketplace/wiki/Actualizare-promotie-produs)
 * [Preia ID producator](https://github.com/celdotro/marketplace/wiki/Preia-ID-producator)
+* [Adauga familie de produse](https://github.com/celdotro/marketplace/wiki/Adauga-familie-de-produse)
