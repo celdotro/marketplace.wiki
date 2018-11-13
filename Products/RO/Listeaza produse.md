@@ -15,7 +15,7 @@ listProducts
 # Parametri
 * start = pozitia de start a listarii
 * limit = numarul de produse din lista
-* search = cautare in functie de nume
+* search = cautare in functie de nume / model
   * sirul de caractere va fi impartit in cuvinte si se vor cauta produsele care le contin in ordinea in care apar in sir
 * forceCount = returneaza numarul total de randuri indiferent de celelalte conditii
 * filters = array cu filtre ce vor fi aplicate produselor -> **json_encode**(array)

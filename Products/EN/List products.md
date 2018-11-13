@@ -15,7 +15,7 @@ listProducts
 # Parameters
 * start = start position
 * limit = maximum number of products
-* search = name based search
+* search = name / model based search
   * the string will be split into words and the products that contain the words in the specified order in their names will be returned
 * forceCount = return the total number of rows no matter what conditions are used
 * filters = array containing product filters -> **json_encode**(array)
