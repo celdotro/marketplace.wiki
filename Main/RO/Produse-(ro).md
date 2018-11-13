@@ -27,3 +27,4 @@ Dupa import, un produs va trece prin procesul de aprobare.
 * [Preia ID producator](https://github.com/celdotro/marketplace/wiki/Preia-ID-producator)
 * [Adauga familie de produse](https://github.com/celdotro/marketplace/wiki/Adauga-familie-de-produse)
 * [Preia lista produselor in asteptare](https://github.com/celdotro/marketplace/wiki/Preia-produse-in-asteptare)
+* [Preia lista produse respinse](https://github.com/celdotro/marketplace/wiki/Preia-produsele-respinse)

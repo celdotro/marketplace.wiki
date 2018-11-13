@@ -58,6 +58,7 @@ Un obiect cu urmatoarele atribute
     * vizualizat = daca a fost trecut in aprobari manuale
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Products/25.getRejectedProducts.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/25.getRejectedProducts.php)
 
 # Exemplu - JSON
 ```JSON

@@ -58,6 +58,7 @@ An object with the following attributes
     * vizualizat = whether it was changed to manual approval
 
 # Example - PHP
+>[https://github.com/celdotro/marketplace_examples/blob/master/Products/24.getWaitingProducts.php](https://github.com/celdotro/marketplace_examples/blob/master/Products/24.getWaitingProducts.php)
 
 # Example - JSON
 ```JSON

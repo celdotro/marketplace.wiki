@@ -99,6 +99,7 @@ The WIKI has a 2 level structure:
   * [Get manufacturer ID](https://github.com/celdotro/marketplace/wiki/Get-manufacturer-ID)
   * [Add products family](https://github.com/celdotro/marketplace/wiki/Add-products-family)
   * [Get waiting products list](https://github.com/celdotro/marketplace/wiki/Get-waiting-products)
+  * [Get rejected products list](https://github.com/celdotro/marketplace/wiki/Get-rejected-products)
 * [Email](https://github.com/celdotro/marketplace/wiki/Email-(EN))
   * [Predefined email list for orders](https://github.com/celdotro/marketplace/wiki/Predefined-email-list-for-orders)
   * [Get client emails for an order](https://github.com/celdotro/marketplace/wiki/Get-client-emails-for-an-order)
