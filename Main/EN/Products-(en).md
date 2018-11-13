@@ -26,3 +26,4 @@ After import, a product will be submitted for approval.
 * [Update product promotion](https://github.com/celdotro/marketplace/wiki/Update-product-promotion)
 * [Get manufacturer ID](https://github.com/celdotro/marketplace/wiki/Get-manufacturer-ID)
 * [Add products family](https://github.com/celdotro/marketplace/wiki/Add-products-family)
+* [Get waiting products list](https://github.com/celdotro/marketplace/wiki/Get-waiting-products)
