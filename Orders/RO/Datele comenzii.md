@@ -96,6 +96,7 @@ Un obiect cu urmatoarele atribute
   * (element din array) = mesaj legat de plata
     * at = data
     * msg = mesaj
+* customers_iban = IBAN-ul clientului
 
 # Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)
@@ -176,7 +177,8 @@ Un obiect cu urmatoarele atribute
       }
     ],
     "observations": "X",
-    "payment_messages": "X"
+    "payment_messages": "X",
+    "customers_iban": "X"
   }
 }
 ```

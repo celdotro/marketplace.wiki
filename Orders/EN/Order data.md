@@ -96,6 +96,7 @@ An object with the following attributes
   * (array element) = payment related message
     * at = date
     * msg = message
+* customers_iban = customer's IBAN
 
 # Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)
@@ -176,7 +177,8 @@ An object with the following attributes
       }
     ],
     "observations": "X",
-    "payment_messages": "X"
+    "payment_messages": "X",
+    "customers_iban": "X"
   }
 }
 ```
