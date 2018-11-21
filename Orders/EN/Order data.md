@@ -97,6 +97,9 @@ An object with the following attributes
     * at = date
     * msg = message
 * customers_iban = customer's IBAN
+* coupons = customer's coupons -> array
+  * (array element) = coupon
+    * coupon_id = coupon's ID
 
 # Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)
@@ -178,7 +181,12 @@ An object with the following attributes
     ],
     "observations": "X",
     "payment_messages": "X",
-    "customers_iban": "X"
+    "customers_iban": "X",
+    "coupons": [
+      {
+        "coupon_id" : "X"
+      }
+    ]
   }
 }
 ```

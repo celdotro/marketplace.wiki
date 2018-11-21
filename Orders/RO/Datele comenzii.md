@@ -97,6 +97,9 @@ Un obiect cu urmatoarele atribute
     * at = data
     * msg = mesaj
 * customers_iban = IBAN-ul clientului
+* coupons = cupoanele afiliatului -> array
+  * (element din array) = cupon
+    * coupon_id = ID-ul cuponului
 
 # Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)
@@ -178,7 +181,12 @@ Un obiect cu urmatoarele atribute
     ],
     "observations": "X",
     "payment_messages": "X",
-    "customers_iban": "X"
+    "customers_iban": "X",
+    "coupons": [
+          {
+            "coupon_id" : "X"
+          }
+        ]
   }
 }
 ```
