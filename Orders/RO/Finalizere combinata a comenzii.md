@@ -30,7 +30,9 @@ finishOrderCombined
           * 0 = neverificat
           * 4 = lipsa stoc
           * 5 = pregatit de livrare
-
+* autogenerateAwb = generarea automata a AWB-ului daca exista date in contul de curier
+  * true = string, se doreste generarea automata
+  * false = string, nu se doreste generarea automata
 # Raspuns
 Un obiect cu urmatoarele atribute
 * success = 1 => operatiunea a fost executata cu succes 
@@ -57,7 +59,8 @@ Un obiect cu urmatoarele atribute
       "deschidere_colet": 1,
       "status": 0
     }
-   ] 
+   ] ,
+   "autogenerateAwb": "True"
   },
   
   "response": {

@@ -30,6 +30,9 @@ finishOrderCombined
           * 0 = unverified
           * 4 = out of stock
           * 5 = ready for delivery
+* autogenerateAwb = automatically generate AWB if the courier's data was defined
+    * true = string, ask for automatic generation
+    * false = string, don't ask for automatic generation
 
 # Response
 An object with the following attributes
