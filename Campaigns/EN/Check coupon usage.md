@@ -25,6 +25,7 @@ An object with the following attributes
 
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/14.checkCouponUsage.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/14.checkCouponUsage.php)
 
 # Example - JSON
 ```JSON

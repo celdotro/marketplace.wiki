@@ -47,6 +47,7 @@ An object with the following attributes
     * uses = uses
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/10.getCouponCampaign.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/10.getCouponCampaign.php)
 
 # Example - JSON
 ```JSON

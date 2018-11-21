@@ -36,6 +36,7 @@ Un obiect cu urmatoarele atribute
 
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/9.getCouponCampaigns.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/9.getCouponCampaigns.php)
 
 # Exemplu - JSON
 ```JSON

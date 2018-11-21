@@ -47,6 +47,7 @@ Un obiect cu urmatoarele atribute
     * uses = utilizari
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/10.getCouponCampaign.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/10.getCouponCampaign.php)
 
 # Exemplu - JSON
 ```JSON

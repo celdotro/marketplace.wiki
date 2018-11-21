@@ -29,6 +29,7 @@ An object with the following attributes
 * status = 1 -> operation was successfully executed
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/11.saveCouponsCampaign.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/11.saveCouponsCampaign.php)
 
 # Example - JSON
 ```JSON

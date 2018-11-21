@@ -21,6 +21,7 @@ Un obiect cu urmatoarele atribute
 * success = 1 -> operatia a fost executata cu succes
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/13.toggleCouponStatus.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/13.toggleCouponStatus.php)
 
 # Exemplu - JSON
 ```JSON

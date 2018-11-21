@@ -35,6 +35,7 @@ An object with the following attributes
     * fid = affiliate's ID
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/9.getCouponCampaigns.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/9.getCouponCampaigns.php)
 
 # Example - JSON
 ```JSON
