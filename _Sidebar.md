@@ -21,6 +21,7 @@
   * Genereaza cupon [[RO](https://github.com/celdotro/marketplace/wiki/Genereaza-cupon)] | Generate coupon [[EN](https://github.com/celdotro/marketplace/wiki/Generate-coupon)]
   * Schimbare status cupon [[RO](https://github.com/celdotro/marketplace/wiki/Schimbare-status-cupon)] | Change coupon status [[EN](https://github.com/celdotro/marketplace/wiki/Change-coupon-status)]
   * Verifica utilizarea cuponului [[RO](https://github.com/celdotro/marketplace/wiki/Verifica-utilizarea-cuponului)] | Check coupon usage [[EN](https://github.com/celdotro/marketplace/wiki/Check-coupon-usage)]
+  * Date cupon [[RO](https://github.com/celdotro/marketplace/wiki/Date-cupon)] | Coupons data [[EN](https://github.com/celdotro/marketplace/wiki/Coupon-data)]
 * Facturi [[RO](https://github.com/celdotro/marketplace/wiki/Facturi-(ro))] | Invoices [[EN](https://github.com/celdotro/marketplace/wiki/Invoices-(en))]
   * Adaugare factura [[RO](https://github.com/celdotro/marketplace/wiki/Adaugare-factura)] | Add invoice [[EN](https://github.com/celdotro/marketplace/wiki/Add-invoice)]
   * Printare factura [[RO](https://github.com/celdotro/marketplace/wiki/Printare-factura)] | Print invoice [[EN](https://github.com/celdotro/marketplace/wiki/Print-Invoice)]

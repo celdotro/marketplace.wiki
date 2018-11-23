@@ -18,3 +18,4 @@ De obicei, aceeasi reducere este aplicata tuturor produselor. Prin exceptie, red
 * [Genereaza cupon](https://github.com/celdotro/marketplace/wiki/Genereaza-cupon)
 * [Schimbare status cupon](https://github.com/celdotro/marketplace/wiki/Schimbare-status-cupon)
 * [Verifica utilizarea cuponului](https://github.com/celdotro/marketplace/wiki/Verifica-utilizarea-cuponului)
+* [Date cupon](https://github.com/celdotro/marketplace/wiki/Date-cupon)
