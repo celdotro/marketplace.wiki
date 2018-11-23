@@ -33,6 +33,7 @@ An object with the following attributes
   * coupon_description = coupon's description
   
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/15.getCouponData.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/15.getCouponData.php)
 
 # Example - JSON
 ```JSON

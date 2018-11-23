@@ -33,6 +33,7 @@ Un obiect cu urmatoarele atribute
   * coupon_description = descrierea cuponului
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/15.getCouponData.php](https://github.com/celdotro/marketplace_examples/blob/master/Campaigns/15.getCouponData.php)
 
 # Exemplu - JSON
 ```JSON
