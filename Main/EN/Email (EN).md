@@ -29,3 +29,5 @@ According to their **contents**, emails can be split into 2 categories:
 * [Send AWB notification removal](https://github.com/celdotro/marketplace/wiki/Send-notification-for-AWB-removal)
 * [Get return request](https://github.com/celdotro/marketplace/wiki/Get-return-request)
 * [Get service request](https://github.com/celdotro/marketplace/wiki/Get-service-request)
+* [Get orders messages](https://github.com/celdotro/marketplace/wiki/Get-orders-messages)
+* [Get unanswered orders message number](https://github.com/celdotro/marketplace/wiki/Get-unanswered-orders-message-number)

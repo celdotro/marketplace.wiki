@@ -29,3 +29,5 @@ Din punct de vedere al **continutului** exista 2 categorii de email-uri:
 * [Trimitere notificare de stergere a AWB-ului](https://github.com/celdotro/marketplace/wiki/Trimite-notificare-de-stergere-a-AWB-ului)
 * [Preia cerere retur](https://github.com/celdotro/marketplace/wiki/Preia-cerere-retur)
 * [Preia cerere service](https://github.com/celdotro/marketplace/wiki/Preia-cerere-service)
+* [Preia mesajele comenzilor](https://github.com/celdotro/marketplace/wiki/Preia-mesajele-comenzilor)
+* [Preia numarul de mesaje fara raspuns ale comenzilor](https://github.com/celdotro/marketplace/wiki/Preia-numarul-de-mesaje-fara-raspuns-ale-comenzilor)
