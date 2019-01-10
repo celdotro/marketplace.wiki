@@ -13,6 +13,7 @@ getOrderInfo
  
 # Parameters
 * order = order's id
+* original_delivery = original delivery data
 
 # Response
 An object with the following attributes

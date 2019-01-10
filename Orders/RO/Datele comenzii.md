@@ -13,6 +13,7 @@ getOrderInfo
  
 # Parametri
 * order = id-ul comenzii
+* original_delivery = datele livrarii originale
 
 # Raspuns
 Un obiect cu urmatoarele atribute
