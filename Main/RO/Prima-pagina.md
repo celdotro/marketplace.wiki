@@ -170,6 +170,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Preia informatii combinate](https://github.com/celdotro/marketplace/wiki/Preia-informatii-combinate)
 * [Rapoarte](https://github.com/celdotro/marketplace/wiki/Rapoarte)
   * [Plati cu cardul](https://github.com/celdotro/marketplace/wiki/Plati-cu-cardul)
+  * [Diferenta pret](https://github.com/celdotro/marketplace/wiki/Diferenta-pret)
 * [Plati](https://github.com/celdotro/marketplace/wiki/Plati)
   * [Preia platile lunare cu cardul](https://github.com/celdotro/marketplace/wiki/Preia-platile-cu-cardul)
   * [Lunile platilor cu cardul](https://github.com/celdotro/marketplace/wiki/Preia-lunile-platilor-cu-cardul)

@@ -169,6 +169,7 @@ The WIKI has a 2 level structure:
   * [Get combined information](https://github.com/celdotro/marketplace/wiki/Get-information-combined)
 * [Reports](https://github.com/celdotro/marketplace/wiki/Reports)
   * [Card payments](https://github.com/celdotro/marketplace/wiki/Card-payments)
+  * [Price difference](https://github.com/celdotro/marketplace/wiki/Price-difference)
 * [Payments](https://github.com/celdotro/marketplace/wiki/Payments)
   * [Monthly card payments](https://github.com/celdotro/marketplace/wiki/Card-payments)
   * [Card payments months](https://github.com/celdotro/marketplace/wiki/Retrieve-card-payments-months)
