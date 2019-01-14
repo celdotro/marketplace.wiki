@@ -26,6 +26,7 @@ An object with the following attributes
     * categories_name = category's name
     
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Reports/2.priceDifference.php](https://github.com/celdotro/marketplace_examples/blob/master/Reports/2.priceDifference.php)
 
 # Example - JSON
 ```JSON

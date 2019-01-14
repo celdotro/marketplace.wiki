@@ -26,6 +26,7 @@ Un obiect cu urmatoarele atribute
     * categories_name = numele categoriei
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Reports/2.priceDifference.php](https://github.com/celdotro/marketplace_examples/blob/master/Reports/2.priceDifference.php)
 
 # Exemplu - JSON
 ```JSON
