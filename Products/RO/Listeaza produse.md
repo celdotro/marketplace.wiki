@@ -101,6 +101,7 @@ Un obiect cu urmatoarele atribute
       * 0 = normal
       * 1 = promotie
       * 2 = lichidare
+    * extprice = pret extern (optional)
 * count = numarul total de produse care indeplinesc conditiile din filtru
 
 # Exemplu - PHP

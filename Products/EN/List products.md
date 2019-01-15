@@ -100,6 +100,7 @@ An object with the following attributes
     * 0 = normal
     * 2 = promotion
     * 3 = stock clearing
+  * extprice = external price (optional)
 * count = total number of products whose names fit the filter'so pattern (optional)
 
 # Example - PHP
