@@ -24,6 +24,10 @@ An object with the following attributes
     * celurl = CEL link
     * products_id = product's ID
     * categories_name = category's name
+* categories = categories -> array
+  * (array element) = category
+    * id = category's ID
+    * name = category's name
     
 # Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Reports/2.priceDifference.php](https://github.com/celdotro/marketplace_examples/blob/master/Reports/2.priceDifference.php)

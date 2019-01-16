@@ -24,6 +24,10 @@ Un obiect cu urmatoarele atribute
     * celurl = link CEL
     * products_id = ID-ul produsului
     * categories_name = numele categoriei
+* categories = categorii -> array
+  * (element din array) = categorie
+    * id = ID-ul categoriei
+    * name = numele categoriei
 
 # Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Reports/2.priceDifference.php](https://github.com/celdotro/marketplace_examples/blob/master/Reports/2.priceDifference.php)
