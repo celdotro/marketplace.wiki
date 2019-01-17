@@ -91,6 +91,9 @@ Un obiect cu urmatoarele atribute
       * 0 = neverificat
       * 4 = lipsa stoc
       * 5 = pregatit de livrare
+  * usesSmartBill = daca foloseste Smart Bill
+    * 0 = nu foloseste
+    * 1 = foloseste
 * observations = observatiile comenzii
 * data_factura = data de import a facturii
 * payment_messages = mesaje legate de plata -> array

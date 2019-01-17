@@ -101,6 +101,9 @@ An object with the following attributes
 * coupons = customer's coupons -> array
   * (array element) = coupon
     * coupon_id = coupon's ID
+* usesSmartBill = whether the affiliate uses Smart Bill
+  * 0 = doesn't use Smart Bill
+  * 1 = uses Smart Bill
 
 # Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)
