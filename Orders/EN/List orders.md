@@ -33,7 +33,10 @@ listOrders
     * null, 0, **99** or empty string will render the filter not applicable
   * group_by_status = true or not set for the orders to be grouped by status (implicitly), false, otherwise
   * order_by_date_purchased = if it's not set, it will sort by orders_id, if it's set to ASC it will sort ascending by date_purchased and if it's set to DESC it will sort descending by date_purchased
-  * min_order = if it's unset or 0, it will not enforce a minimum value for the order and will sort descending by orders_id, otherwise it will impose a minimum limit on orders_id and sort the results ascending by orders_id  
+  * min_order = if it's unset or 0, it will not enforce a minimum value for the order and will sort descending by orders_id, otherwise it will impose a minimum limit on orders_id and sort the results ascending by orders_id
+  * last_changed = last change
+    * minDate = minimum date
+    * maxDate = maximum date  
 
 # Response
 An object with the following attributes
