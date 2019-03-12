@@ -30,7 +30,7 @@ importProducts
      * **products_name** = product's name
      * **products_model** = product's model
      * **manufacturers_name** = manufacturer's name
-     * **categories_id** = category's DI
+     * **categories_id** = category's ID
      * **stoc** = stock value (at least 1 of 'stoc' or 'pretf' have to be specified)
      * **pretf** = supplier's price (at least 1 of 'stoc' or 'pretf' have to be specified)
      * **products_image** = product's image
@@ -112,68 +112,71 @@ An object with the following attributes
 ```JSON
 {
   "request": {
-    "0" :
-      {
-        "products_name": "X",
-        "products_model": "X",
-        "manufacturers_name": "X",
-        "categories_id": 1,
-        "stoc": 1,
-        "pretf": 1,
-        "products_image": "X",
-        "products_description": "X",
-        "moneda": "X",
-        "garantie": 1,
-        "garantie_pj": 1,
-        "products_url": "X",
-        "image": [
-          {
-            "id": 1,
-            "url": "X"
+      "products": {
+          "0" :
+              {
+                "products_name": "X",
+                "products_model": "X",
+                "manufacturers_name": "X",
+                "categories_id": 1,
+                "stoc": 1,
+                "pretf": 1,
+                "products_image": "X",
+                "products_description": "X",
+                "moneda": "X",
+                "garantie": 1,
+                "garantie_pj": 1,
+                "products_url": "X",
+                "image": [
+                  {
+                    "id": 1,
+                    "url": "X"
+                  }
+                ],
+                "charact": {
+                  "X": [
+                    "X"
+                  ]
+                },
+                "products_weight": 1,
+                "status": 0,
+                "import_code": 1,
+                "products_quantity": 1,
+                "adaos": 1,
+                "bonus": [
+                  "X"
+                ],
+                "recomandate": 1,
+                "procesare_in": 1,
+                "cand": "2018-01-01 00:00:00",
+                "pret_vechi": 1,
+                "status": 1,
+                "hasTVA": 1,
+                "type": "insert",
+                "procesare_in": 1,
+                "family_id": 1,
+                "family_name": 1,
+                "family_type": [
+                  {
+                  "charact": "CharactName [CharactID]",
+                  "mode": 1
+                  }
+                ]
+              }
+              },
+              
+              "1" : {
+                "products_model": "X",
+                "pretf": 1,
+                "stoc": 1,
+                "hasTVA": 1,
+                "procesare_in": 1,
+                "type": "update",
+                "status": 1
+              },
+              
+              "hasTVA": 0
           }
-        ],
-        "charact": {
-          "X": [
-            "X"
-          ]
-        },
-        "products_weight": 1,
-        "status": 0,
-        "import_code": 1,
-        "products_quantity": 1,
-        "adaos": 1,
-        "bonus": [
-          "X"
-        ],
-        "recomandate": 1,
-        "procesare_in": 1,
-        "cand": "2018-01-01 00:00:00",
-        "pret_vechi": 1,
-        "status": 1,
-        "hasTVA": 1,
-        "type": "insert",
-        "procesare_in": 1,
-        "family_id": 1,
-        "family_name": 1,
-        "family_type": [
-          {
-          "charact": "CharactName [CharactID]",
-          "mode": 1
-          }
-        ]
-      },
-      
-      "1" : {
-        "products_model": "X",
-        "pretf": 1,
-        "stoc": 1,
-        "hasTVA": 1,
-        "procesare_in": 1,
-        "type": "update",
-        "status": 1
-      },
-      
-      "hasTVA": 0
   },
   
   "response": {
