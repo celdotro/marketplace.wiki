@@ -111,7 +111,7 @@ It is recommended though to not clone it and read it directly from github.
 Starting with version **1.18.0** we released a solution for devs who manage multiple affiliate accounts.<br>
 We added an optional 3rd parameter for **setUserDetails** method. <br>
 This parameter should be a class which extends the **[AuthProvider](https://github.com/celdotro/marketplace/blob/master/src/AuthProvider.php "AuthProvider")** class and has the required methods. <br>
-If no parameter is specified the default **[AuthProviderFile](https://github.com/celdotro/marketplace/blob/master/src/AuthProviderFile.php "AuthProviderFile")** will be used which saves the tokens for every affiliate account in separate files. <br>
+If no parameter is specified, the default **[AuthProviderFile](https://github.com/celdotro/marketplace/blob/master/src/AuthProviderFile.php "AuthProviderFile")** will be used which saves the tokens for each affiliate account in separate files. <br>
 For UNIX systems the tokens are saved by default in the **/tmp/** directory and for Windows, in the current script root directory.<br>
 We also added the **setProviderID** method which requires one parameter(string|object|array). This method helps devs which need a way to identify each affiliate by an unique ID.<br> 
 Example for **setProviderID** using the [AuthProviderFile](https://github.com/celdotro/marketplace/blob/master/src/AuthProviderFile.php) class: <br>
