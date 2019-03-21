@@ -92,7 +92,7 @@ Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o col
     ```
 ### Update 1.18.0
 Incepand cu versiunea **1.18.0** venim in ajutorul dezvoltatorilor ce administreaza mai multe conturi.<br>
-A fost adaugat inca un parametru, optional, in metoda **setUserDetails**. <br>
+A fost adaugat inca un parametru (**optional**) in metoda **setUserDetails**. <br>
 Acesta trebuie sa extinda clasa **[AuthProvider](https://github.com/celdotro/marketplace/blob/master/src/AuthProvider.php "AuthProvider")**, si sa contina metodele obligatorii din aceea clasa. <br>
 Daca nu este trimis acest parametru, se va utiliza implicit clasa **[AuthProviderFile](https://github.com/celdotro/marketplace/blob/master/src/AuthProviderFile.php "AuthProviderFile")** care va salva pentru fiecare cont token-ul in fisier diferit. <br>
 Pentru sisteme UNIX, token-urile vor fi salvate implicit in directorul **/tmp/**, iar **pentru Windows in directorul parinte al scriptului**.<br>
