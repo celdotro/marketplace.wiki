@@ -90,6 +90,22 @@ Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o col
     ```php
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
+
+2. Decide daca doresti sa folosesti serverul demo sau cel live. Daca vrei sa folosesti server-ul live, comenteaza linia de cod:
+   ```php
+   celmarket\Config::setDemo();
+   ```
+3. Deschide urmatorul link in browser si viziteaza pagina fisierului modificat la punctul 1 (inlocuieste asteriscurile cu adresa serverului)
+    ```
+    http://****/marketplace_examples/index.php
+    ```
+    
+# marketplace.wiki
+Pentru a clona acest wiki, folositi:
+   ```shell
+    git clone https://github.com/celdotro/marketplace.wiki
+   ```
+
 ### Update 1.18.0
 Incepand cu versiunea **1.18.0** venim in ajutorul dezvoltatorilor ce administreaza mai multe conturi.<br>
 A fost adaugat inca un parametru (**optional**) in metoda **setUserDetails**. <br>
@@ -106,19 +122,5 @@ Exemplu complet cu [AuthProviderFile](https://github.com/celdotro/marketplace/bl
  Auth::setUserDetails('test', '1234', AuthProviderFile::class);
  ```
 
-2. Decide daca doresti sa folosesti serverul demo sau cel live. Daca vrei sa folosesti server-ul live, comenteaza linia de cod:
-   ```php
-   celmarket\Config::setDemo();
-   ```
-3. Deschide urmatorul link in browser si viziteaza pagina fisierului modificat la punctul 1 (inlocuieste asteriscurile cu adresa serverului)
-    ```
-    http://****/marketplace_examples/index.php
-    ```
-    
-# marketplace.wiki
-Pentru a clona acest wiki, folositi:
-   ```shell
-    git clone https://github.com/celdotro/marketplace.wiki
-   ```
 Puteti citi fiserele asa cum sunt sau cu ajutorul unui interpretor de Markdown. 
 Cu toate acestea, este recomandat sa nu clonati acest wiki, ci sa-l cititi direct de pe github. 
