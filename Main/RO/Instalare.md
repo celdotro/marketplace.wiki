@@ -90,20 +90,21 @@ Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o col
     ```php
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
-*** UPDATE 1.18.0
-Incepand cu versiunea 1.18.0 venim in ajutorul dezvoltatorilor ce administreaza mai multe conturi.
-A fost adaugat inca un parametru, optional, in metoda setUserDetails. 
-Acesta trebuie sa extinda clasa AuthProvider, si sa contina metodele obligatorii din aceea clasa. 
-Daca nu este trimis acest parametru, se va utiliza implicit clasa AuthProviderFile care va salva pentru fiecare cont tokenul in fisier diferit in directorul /tmp/ pentru sistemele UNIX sau directorul parinte al scriptului pentru Windows.
-Pe langa acest parametru a fost adaugata si metoda setProviderID care primeste un sigur parametru. Acest parametru poate ajuta developerii ce vor sa distinga conturile de afiliat printr-un ID unic sau alt tip de identificator. Daca folositi clasa implicita AuthProviderFile puteti apela metoda setProdiverID in felul urmator:
- ```php
-    AuthProviderFile::setProviderID(string|array|object);
-    ```
-Exemplu complet cu AuthProviderFile ca si clasa folosita:
- ```php
-    AuthProviderFile::setProviderID('abc');
-    Auth::setUserDetails('test', '1234', AuthProviderFile::class);
-    ```
+### Update 1.18.0
+Incepand cu versiunea **1.18.0** venim in ajutorul dezvoltatorilor ce administreaza mai multe conturi.<br>
+A fost adaugat inca un parametru, optional, in metoda **setUserDetails**. <br>
+Acesta trebuie sa extinda clasa **[AuthProvider](https://github.com/celdotro/marketplace/blob/master/src/AuthProvider.php "AuthProvider")**, si sa contina metodele obligatorii din aceea clasa. <br>
+Daca nu este trimis acest parametru, se va utiliza implicit clasa **[AuthProviderFile](https://github.com/celdotro/marketplace/blob/master/src/AuthProviderFile.php "AuthProviderFile")** care va salva pentru fiecare cont token-ul in fisier diferit. <br>
+Pentru sisteme UNIX, token-urile vor fi salvate implicit in directorul **/tmp/**, iar **pentru Windows in directorul parinte al scriptului**.<br>
+Pe langa acest parametru a fost adaugata si metoda **setProviderID** care primeste un **singur parametru**. Acest parametru poate ajuta developerii ce vor sa distinga conturile de afiliat printr-un **ID unic sau alt tip de identificator**. Daca folositi clasa implicita **[AuthProviderFile](https://github.com/celdotro/marketplace/blob/master/src/AuthProviderFile.php "AuthProviderFile")** puteti apela metoda setProdiverID in felul urmator:
+```
+AuthProviderFile::setProviderID(string|array|object);
+```
+Exemplu complet cu [AuthProviderFile](https://github.com/celdotro/marketplace/blob/master/src/AuthProviderFile.php "AuthProviderFile") ca si clasa folosita:
+ ```
+ AuthProviderFile::setProviderID('abc');
+ Auth::setUserDetails('test', '1234', AuthProviderFile::class);
+ ```
 
 2. Decide daca doresti sa folosesti serverul demo sau cel live. Daca vrei sa folosesti server-ul live, comenteaza linia de cod:
    ```php
