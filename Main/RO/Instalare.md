@@ -90,6 +90,7 @@ Raspunsul nu este optimizat pentru browser, deoarece acest proiect contine o col
     ```php
     Auth::setUserDetails('USERNAME', 'PASSWORD');
     ```
+
 2. Decide daca doresti sa folosesti serverul demo sau cel live. Daca vrei sa folosesti server-ul live, comenteaza linia de cod:
    ```php
    celmarket\Config::setDemo();
@@ -104,5 +105,22 @@ Pentru a clona acest wiki, folositi:
    ```shell
     git clone https://github.com/celdotro/marketplace.wiki
    ```
+
+### Update 1.18.0
+Incepand cu versiunea **1.18.0** venim in ajutorul dezvoltatorilor ce administreaza mai multe conturi.<br>
+A fost adaugat inca un parametru (**optional**) in metoda **setUserDetails**. <br>
+Acesta trebuie sa extinda clasa **[AuthProvider](https://github.com/celdotro/marketplace/blob/master/src/AuthProvider.php "AuthProvider")**, si sa contina metodele obligatorii din aceea clasa. <br>
+Daca nu este trimis acest parametru, se va utiliza implicit clasa **[AuthProviderFile](https://github.com/celdotro/marketplace/blob/master/src/AuthProviderFile.php "AuthProviderFile")** care va salva pentru fiecare cont token-ul in fisier diferit. <br>
+Pentru sisteme UNIX, token-urile vor fi salvate implicit in directorul **/tmp/**, iar **pentru Windows in directorul parinte al scriptului**.<br>
+Pe langa acest parametru a fost adaugata si metoda **setProviderID** care primeste un **singur parametru**. Acest parametru poate ajuta developerii ce vor sa distinga conturile de afiliat printr-un **ID unic sau alt tip de identificator**. <br> Exemplu utilizare metoda **setProviderID** pentru clasa [AuthProviderFile](https://github.com/celdotro/marketplace/blob/master/src/AuthProviderFile.php): <br>
+```
+AuthProviderFile::setProviderID(string|array|object);
+```
+Exemplu complet cu [AuthProviderFile](https://github.com/celdotro/marketplace/blob/master/src/AuthProviderFile.php "AuthProviderFile") ca si clasa folosita:
+ ```
+ AuthProviderFile::setProviderID('abc');
+ Auth::setUserDetails('test', '1234', AuthProviderFile::class);
+ ```
+
 Puteti citi fiserele asa cum sunt sau cu ajutorul unui interpretor de Markdown. 
 Cu toate acestea, este recomandat sa nu clonati acest wiki, ci sa-l cititi direct de pe github. 
