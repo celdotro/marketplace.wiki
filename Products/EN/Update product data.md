@@ -20,11 +20,6 @@ saveProducts
     * **model** = product's model
     * pretf = supplier's price (only if pretlei wasn't supplied)
     * pretlei = RON price (only if pretf wasn't supplied)
-    * moneda = currency's name
-      * USD = USA Dollar
-      * EUR = Euro
-      * RON = Romanian Leu
-      * lei = Romanian Leu
     * status = product's status
     * pret_vechi = old price
     * pret_promo = promotional price (must be greater than 0)

@@ -21,11 +21,6 @@ saveProducts
     * **model** = modelul produslui
     * pretf = pretul de furnizor (numai daca nu este specificat pretul in lei)
     * pretlei = pretul in lei (numai daca nu este specificat pretf)
-    * moneda = numele monedei
-      * USD = Dolar SUA
-      * EUR = Euro
-      * RON = Leu romanesc
-      * lei = Leu romanesc
     * status = statusul produsului
     * pret_vechi = pretul vechi
     * pret_promo = pretul promotional (trebuie sa fie mai mare ca 0)
