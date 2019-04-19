@@ -20,6 +20,7 @@ An object with the following attributes
   * (array element) = address
 
 # Example - PHP
+[https://github.com/celdotro/marketplace_examples/blob/master/Admin/40.getContact.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/40.getContact.php)
 
 # Example - JSON
 ```JSON
