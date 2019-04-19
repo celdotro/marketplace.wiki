@@ -20,7 +20,7 @@ Un obiect cu urmatoarele atribute
   * (element din array) = adrese de email
 
 # Exemplu - PHP
-[https://github.com/celdotro/marketplace_examples/blob/master/Admin/40.getContact.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/40.getContact.php)
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/40.getContact.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/40.getContact.php)
 
 # Exemplu - JSON
 ```JSON
