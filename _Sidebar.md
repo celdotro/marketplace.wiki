@@ -54,6 +54,7 @@
   * Retur produs [[RO](https://github.com/celdotro/marketplace/wiki/Retur-produs)] | Return product [[EN](https://github.com/celdotro/marketplace/wiki/Product-return)]
   * Finalizare combinata [[RO](https://github.com/celdotro/marketplace/wiki/Finalizere-combinata-a-comenzii)] | Finish combined [[EN](https://github.com/celdotro/marketplace/wiki/Finish-order-combined)]
   * Adaugare greutate [[RO](https://github.com/celdotro/marketplace/wiki/Adaugare-greutate)] | Add weight [[EN](https://github.com/celdotro/marketplace/wiki/Add-weight)]
+  * Schimba data finalizarii [[RO](https://github.com/celdotro/marketplace/wiki/Schimba-data-finalizarii)] | Change finishing date [[EN](https://github.com/celdotro/marketplace/wiki/Change-finishing-date)]
 * Pagini [[RO](https://github.com/celdotro/marketplace/wiki/Pagini-(ro))] | Pages [[EN](https://github.com/celdotro/marketplace/wiki/Pages-(en))]
   * Listare [[RO](https://github.com/celdotro/marketplace/wiki/Listare-Pagini)] | List [[EN](https://github.com/celdotro/marketplace/wiki/List-pages)]
   * Salvare [[RO](https://github.com/celdotro/marketplace/wiki/Salvare-pagina)] | Save [[EN](https://github.com/celdotro/marketplace/wiki/Save-pages)]

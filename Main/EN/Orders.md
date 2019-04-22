@@ -29,3 +29,4 @@ Orders are automatically imported, contain one or more products and represent th
   * [Return product](https://github.com/celdotro/marketplace/wiki/Product-return)
   * [Finish combined](https://github.com/celdotro/marketplace/wiki/Finish-order-combined)
   * [Add weight](https://github.com/celdotro/marketplace/wiki/Add-weight)
+  * [Change finishing date](https://github.com/celdotro/marketplace/wiki/Change-finishing-date)

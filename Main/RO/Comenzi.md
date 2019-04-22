@@ -29,3 +29,4 @@ Comenzile sunt preluate automat, contin unul sau mai multe produse si pe baza lo
   * [Retur produs](https://github.com/celdotro/marketplace/wiki/Retur-produs)
   * [Finalizare combinata](https://github.com/celdotro/marketplace/wiki/Finalizere-combinata-a-comenzii)
   * [Adaugare greutate](https://github.com/celdotro/marketplace/wiki/Adaugare-greutate)
+  * [Schimba data finalizarii](https://github.com/celdotro/marketplace/wiki/Schimba-data-finalizarii)
