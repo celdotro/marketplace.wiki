@@ -5,6 +5,7 @@
 celmarket\Orders\OrdersUpdate
 
 # Method
+changeFinishingDate
 
 # API
 * method: orders
