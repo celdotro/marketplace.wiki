@@ -104,6 +104,7 @@ An object with the following attributes
 * usesSmartBill = whether the affiliate uses Smart Bill
   * 0 = doesn't use Smart Bill
   * 1 = uses Smart Bill
+* canCancel = 1 -> in case the payment is unconfirmed the order can be cancelled
 
 # Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)

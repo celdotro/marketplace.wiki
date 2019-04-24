@@ -104,6 +104,7 @@ Un obiect cu urmatoarele atribute
 * coupons = cupoanele afiliatului -> array
   * (element din array) = cupon
     * coupon_id = ID-ul cuponului
+* canCancel = 1 -> in caz ca plata este neconfirmata, comanda poate fi anulata
 
 # Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/3.getOrderInfo.php)
