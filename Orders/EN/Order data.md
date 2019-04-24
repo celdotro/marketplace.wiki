@@ -190,7 +190,8 @@ An object with the following attributes
     "coupons": [
       {
         "coupon_id" : "X"
-      }
+      },
+     "canCancel": 0
     ]
   }
 }

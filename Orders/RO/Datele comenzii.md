@@ -191,7 +191,8 @@ Un obiect cu urmatoarele atribute
           {
             "coupon_id" : "X"
           }
-        ]
+        ],
+    "canCancel": 0
   }
 }
 ```
