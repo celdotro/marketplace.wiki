@@ -169,6 +169,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Dezabonare de la newsletter API](https://github.com/celdotro/marketplace/wiki/Dezabonare-de-la-newsletter-API)
   * [Status abonare newsletter API](https://github.com/celdotro/marketplace/wiki/Status-abonare-newsletter-API)
   * [Preia informatii combinate](https://github.com/celdotro/marketplace/wiki/Preia-informatii-combinate)
+  * [Preluare prefix](https://github.com/celdotro/marketplace/wiki/Preluare-prefix)
 * [Rapoarte](https://github.com/celdotro/marketplace/wiki/Rapoarte)
   * [Plati cu cardul](https://github.com/celdotro/marketplace/wiki/Plati-cu-cardul)
   * [Diferenta pret](https://github.com/celdotro/marketplace/wiki/Diferenta-pret)

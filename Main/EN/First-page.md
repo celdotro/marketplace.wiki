@@ -168,6 +168,7 @@ The WIKI has a 2 level structure:
   * [Unsubscribe from API newsletter](https://github.com/celdotro/marketplace/wiki/Unsubscribe-from-API-newsletter)
   * [Subscription status to API newsletter](https://github.com/celdotro/marketplace/wiki/Subscription-status-to-API-newsletter)
   * [Get combined information](https://github.com/celdotro/marketplace/wiki/Get-information-combined)
+  * [Get prefix](https://github.com/celdotro/marketplace/wiki/Get-prefix)
 * [Reports](https://github.com/celdotro/marketplace/wiki/Reports)
   * [Card payments](https://github.com/celdotro/marketplace/wiki/Card-payments)
   * [Price difference](https://github.com/celdotro/marketplace/wiki/Price-difference)

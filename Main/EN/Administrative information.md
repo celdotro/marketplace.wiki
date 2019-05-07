@@ -39,3 +39,4 @@ General information about the affiliate's interaction with Corsar Online.
 * [Unsubscribe from API newsletter](https://github.com/celdotro/marketplace/wiki/Unsubscribe-from-API-newsletter)
 * [Subscription status to API newsletter](https://github.com/celdotro/marketplace/wiki/Subscription-status-to-API-newsletter)
 * [Get combined information](https://github.com/celdotro/marketplace/wiki/Get-information-combined)
+* [Get prefix](https://github.com/celdotro/marketplace/wiki/Get-prefix)

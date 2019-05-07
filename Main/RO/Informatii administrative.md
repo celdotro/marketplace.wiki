@@ -39,3 +39,4 @@ Informatii generale despre interactiunea afiliatului cu Corsar Online.
 * [Dezabonare de la newsletter API](https://github.com/celdotro/marketplace/wiki/Dezabonare-de-la-newsletter-API)
 * [Status abonare newsletter API](https://github.com/celdotro/marketplace/wiki/Status-abonare-newsletter-API)
 * [Preia informatii combinate](https://github.com/celdotro/marketplace/wiki/Preia-informatii-combinate)
+* [Preluare prefix](https://github.com/celdotro/marketplace/wiki/Preluare-prefix)
