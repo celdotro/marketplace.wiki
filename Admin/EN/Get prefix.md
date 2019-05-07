@@ -19,6 +19,7 @@ An object with the following attributes
 * prefix = the prefix
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/41.getPrefix.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/41.getPrefix.php)
 
 # Example - JSON
 ```JSON

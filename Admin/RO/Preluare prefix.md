@@ -19,6 +19,7 @@ Un obiect cu urmatoarele atribute
 * prefix = prefixul
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/41.getPrefix.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/41.getPrefix.php)
 
 # Exemplu - JSON
 ```JSON
