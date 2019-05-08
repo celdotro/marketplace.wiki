@@ -40,3 +40,4 @@ Informatii generale despre interactiunea afiliatului cu Corsar Online.
 * [Status abonare newsletter API](https://github.com/celdotro/marketplace/wiki/Status-abonare-newsletter-API)
 * [Preia informatii combinate](https://github.com/celdotro/marketplace/wiki/Preia-informatii-combinate)
 * [Preluare prefix](https://github.com/celdotro/marketplace/wiki/Preluare-prefix)
+* [Listare pagini cu incalcari de contract](https://github.com/celdotro/marketplace/wiki/Listare-pagini-cu-incalcari-de-contract)

@@ -146,6 +146,7 @@
   * Status abonare newsletter API [[RO](https://github.com/celdotro/marketplace/wiki/Status-abonare-newsletter-API)] | Subscription status to API newsletter [[EN](https://github.com/celdotro/marketplace/wiki/Subscription-status-to-API-newsletter)]
   * Preia informatii combinate [[RO](https://github.com/celdotro/marketplace/wiki/Preia-informatii-combinate)] | Get combined information [[EN](https://github.com/celdotro/marketplace/wiki/Get-information-combined)]
   * Preluare prefix [[RO](https://github.com/celdotro/marketplace/wiki/Preluare-prefix)] | Get prefix [[EN](https://github.com/celdotro/marketplace/wiki/Get-prefix)]
+  * Listare pagini cu incalcari de contract [[RO](https://github.com/celdotro/marketplace/wiki/Listare-pagini-cu-incalcari-de-contract)] | List pages that breach the contract [[EN](https://github.com/celdotro/marketplace/wiki/List-pages-that-breach-the-contract)]
 * Rapoarte [[RO](https://github.com/celdotro/marketplace/wiki/Rapoarte)] | Reports [[EN](https://github.com/celdotro/marketplace/wiki/Reports)]
   * Plati cu cardul [[RO](https://github.com/celdotro/marketplace/wiki/Plati-cu-cardul)] | Card payments [[EN](https://github.com/celdotro/marketplace/wiki/Card-payments)]
   * Diferenta pret [[RO](https://github.com/celdotro/marketplace/wiki/Diferenta-pret)] | Price difference [[EN](https://github.com/celdotro/marketplace/wiki/Price-difference)]
