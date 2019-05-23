@@ -79,6 +79,9 @@ importProducts
          * mode = characteristic's mode
            * 1 = text
            * 2 = image 
+    * virtual = whether the product is virtual
+      * 0 = not virtual
+      * 1 = virtual
   2. *short import* (fields written in bold characters are mandatory) -> array
      * **products_model** = product's model
      * *pretf* = supplier's price (at least 1 of 'stoc' or 'pretf' have to be specified)
@@ -154,6 +157,7 @@ An object with the following attributes
                 "hasTVA": 1,
                 "type": "insert",
                 "procesare_in": 1,
+                "virtual": 0,
                 "family_id": 1,
                 "family_name": 1,
                 "family_type": [

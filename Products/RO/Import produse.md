@@ -80,6 +80,9 @@ importProducts
               * mode = modul caracteristicii
                 * 1 = text
                 * 2 = imagine
+     * virtual = daca produsul este virtual
+       * 0 = nu este virtual
+       * 1 = este virtual
   2. *import rapid* (campurile scrise cu caractere aldine sunt obligatorii) -> array
      * **products_model** = modelul produsului
      * *pretf* = pret furnizor (cel putin 1 dintre campurile "stoc" si "pretf" trebuie specificat)
@@ -157,6 +160,7 @@ In caz de succes, va fi afisat mesajul "Total updated: X", unde X este numarul t
                 "hasTVA": 1,
                 "type": "insert",
                 "procesare_in": 1,
+                "virtual": 0,
                 "family_id": 1,
                 "family_name": 1,
                 "family_type": [
