@@ -37,6 +37,7 @@ listOrders
   * last_changed = last change
     * minDate = minimum date
     * maxDate = maximum date  
+  * phoneNumber = client's phone number
 
 # Response
 An object with the following attributes

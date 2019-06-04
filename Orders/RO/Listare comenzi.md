@@ -37,6 +37,7 @@ listOrders
   * last_changed = ultima schimbare -> array
     * minDate = data minima
     * maxDate = data maxima  
+  * phoneNumber = numarul de telefon al clientului
 
 # Raspuns
 Un obiect cu urmatoarele atribute
