@@ -76,6 +76,7 @@ The WIKI has a 2 level structure:
   * [Finish combined](https://github.com/celdotro/marketplace/wiki/Finish-order-combined)
   * [Add weight](https://github.com/celdotro/marketplace/wiki/Add-weight)
   * [Change finishing date](https://github.com/celdotro/marketplace/wiki/Change-finishing-date)
+  * [Mark order as disputed](https://github.com/celdotro/marketplace/wiki/Dispute-order)
 * [Pages](https://github.com/celdotro/marketplace/wiki/Pages-(en))
   * [List](https://github.com/celdotro/marketplace/wiki/List-pages)
   * [Save](https://github.com/celdotro/marketplace/wiki/Save-pages)

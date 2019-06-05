@@ -19,6 +19,7 @@ An object with the following attributes
 * success = 1 -> operation was successfully executed
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/Orders/34.makeOrderDisputed.php](https://github.com/celdotro/marketplace_examples/blob/master/Orders/34.makeOrderDisputed.php)
 
 # Example - JSON
 ```JSON

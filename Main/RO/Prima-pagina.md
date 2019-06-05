@@ -79,6 +79,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Finalizare combinata](https://github.com/celdotro/marketplace/wiki/Finalizere-combinata-a-comenzii)
   * [Adaugare greutate](https://github.com/celdotro/marketplace/wiki/Adaugare-greutate)
   * [Schimba data finalizarii](https://github.com/celdotro/marketplace/wiki/Schimba-data-finalizarii)
+  * [Disputa comanda](https://github.com/celdotro/marketplace/wiki/Disputa-comanda)
 * [Pagini](https://github.com/celdotro/marketplace/wiki/Pagini-(ro))
   * [Listeaza categorii](https://github.com/celdotro/marketplace/wiki/Listare-Pagini)
   * [Salvare](https://github.com/celdotro/marketplace/wiki/Salvare-pagina)
