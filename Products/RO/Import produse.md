@@ -44,7 +44,6 @@ importProducts
      * garantie = durata garantiei pentru persoanele fizice in luni
      * garantie_pj = durata garantiei pentru persoanele juridice in luni
      * products_url = adresa url a produslui
-     * products_image = imaginea produsului
      * charact = caracteristici -> array
        * (element din array) = caracteristica -> array
          * (nume caracteristica) => valori caracteristica -> array
