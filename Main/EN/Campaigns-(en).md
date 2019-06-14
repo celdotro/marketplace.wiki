@@ -19,3 +19,4 @@ Usually the discount is the same for all products that belong to a specific camp
 * [Change coupon status](https://github.com/celdotro/marketplace/wiki/Change-coupon-status)
 * [Check coupon usage](https://github.com/celdotro/marketplace/wiki/Check-coupon-usage)
 * [Coupons data](https://github.com/celdotro/marketplace/wiki/Coupon-data)
+* [Add group of products to campaign](https://github.com/celdotro/marketplace/wiki/Add-products-group-to-campaign)

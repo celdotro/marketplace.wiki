@@ -48,6 +48,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Schimbare status cupon](https://github.com/celdotro/marketplace/wiki/Schimbare-status-cupon)
   * [Verifica utilizarea cuponului](https://github.com/celdotro/marketplace/wiki/Verifica-utilizarea-cuponului)
   * [Date cupon](https://github.com/celdotro/marketplace/wiki/Date-cupon)
+  * [Adaugare grup de produse in campanie](https://github.com/celdotro/marketplace/wiki/Adaugare-grup-de-produse-in-campanie)
 * [Facturi](https://github.com/celdotro/marketplace/wiki/Facturi-(ro))
   * [Stergere factura](https://github.com/celdotro/marketplace/wiki/Stergere-factura)
 * [Comenzi](https://github.com/celdotro/marketplace/wiki/Comenzi)
