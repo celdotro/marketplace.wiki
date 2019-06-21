@@ -1,3 +1,5 @@
+# !!! DEPRECATED !!!
+
 # About
 * Updates a product's data
 * Can't update pretf and pretlei in the same time

@@ -1,3 +1,5 @@
+# !!! DEPRECATED !!!
+
 # Despre
 * Actualizeaza datele unui produs
 * Nu se pot actualiza pretf si pretlei in acelasi timp
