@@ -76,7 +76,8 @@ Un obiect cu urmatoarele atribute
       "j2": "X",
       "j3": "X",
       "j4": "X"
-    }
+    },
+    "timpProcesareImplicit": "X"
   }
 }
 ```
