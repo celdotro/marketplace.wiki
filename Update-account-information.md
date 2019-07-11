@@ -35,6 +35,7 @@ updateAccountInformation
   * j2 = second part (01-12)
   * j3 = third part
   * j4 = fourth part (year)
+* timpProcesareImplicit = Number of days for default processing time of an order
 
 # Response
 An object with the following attributes
