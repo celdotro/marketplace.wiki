@@ -75,7 +75,8 @@ An object with the following attributes
       "j2": "X",
       "j3": "X",
       "j4": "X"
-    }
+    },
+    "timpProcesareImplicit": "X"
   }
 }
 ```
