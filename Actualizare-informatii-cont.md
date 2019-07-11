@@ -36,6 +36,7 @@ updateAccountInformation
   * j2 = a doua parte (01-12)
   * j3 = a treia parte
   * j4 = a patra parte (anul)
+* timpProcesareImplicit = numarul de zile implicit pentru procesarea comenzilor
 
 # Raspuns
 Un obiect cu urmatoarele atribute
@@ -63,7 +64,8 @@ Un obiect cu urmatoarele atribute
       "j2": "X",
       "j3": "X",
       "j4": "X"
-    }
+    },
+    "timpProcesareImplicit": "X"
   },
   
   "response": {
