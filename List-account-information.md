@@ -37,6 +37,7 @@ An object with the following attributes
   * j2
   * j3
   * j4
+* timpProcesareImplicit = default processing time for orders
 
 # Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/9.getAccountInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/9.getAccountInformation.php)
@@ -74,7 +75,8 @@ An object with the following attributes
       "j2": "X",
       "j3": "X",
       "j4": "X"
-    }
+    },
+    "timpProcesareImplicit": "X"
   }
 }
 ```

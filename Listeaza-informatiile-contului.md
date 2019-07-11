@@ -38,6 +38,7 @@ Un obiect cu urmatoarele atribute
   * j2
   * j3
   * j4
+* timpProcesareImplicit = numarul de zile implicit pentru procesarea comenzilor
 
 # Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/9.getAccountInformation.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/9.getAccountInformation.php)
@@ -75,7 +76,8 @@ Un obiect cu urmatoarele atribute
       "j2": "X",
       "j3": "X",
       "j4": "X"
-    }
+    },
+    "timpProcesareImplicit": "X"
   }
 }
 ```
