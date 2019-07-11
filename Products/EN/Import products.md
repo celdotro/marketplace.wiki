@@ -82,6 +82,7 @@ importProducts
     * virtual = whether the product is virtual
       * 0 = not virtual
       * 1 = virtual
+    * vendor_ext_id = your product ID
   2. *short import* (fields written in bold characters are mandatory) -> array
      * **products_model** = product's model
      * *pretf* = supplier's price (at least 1 of 'stoc' or 'pretf' have to be specified)

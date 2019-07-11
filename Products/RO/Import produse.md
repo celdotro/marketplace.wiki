@@ -82,6 +82,7 @@ importProducts
      * virtual = daca produsul este virtual
        * 0 = nu este virtual
        * 1 = este virtual
+     * vendor_ext_id = ID-ul dumneavoastra pentru produs
   2. *import rapid* (campurile scrise cu caractere aldine sunt obligatorii) -> array
      * **products_model** = modelul produsului
      * *pretf* = pret furnizor (cel putin 1 dintre campurile "stoc" si "pretf" trebuie specificat)
