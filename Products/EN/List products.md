@@ -10,7 +10,7 @@ listProducts
 
 # API
 * method: products
-* action: listProducts
+* action: readProducts
  
 # Parameters
 * start = start position

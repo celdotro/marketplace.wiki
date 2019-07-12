@@ -10,7 +10,7 @@ listProducts
 
 # API
 * metoda: products
-* actiune: listProducts
+* actiune: readProducts
  
 # Parametri
 * start = pozitia de start a listarii
