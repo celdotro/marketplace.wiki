@@ -20,6 +20,7 @@ Un obiect cu urmatoarele atribute
 *  awb = numarul noului AWB
 
 # Exemplu - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/AWB/5.generateAwb.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/5.generateAwb.php)
 
 # Exemplu - JSON
 ```JSON

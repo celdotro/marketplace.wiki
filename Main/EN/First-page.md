@@ -30,6 +30,7 @@ The WIKI has a 2 level structure:
   * [Import](https://github.com/celdotro/marketplace/wiki/AWB-Import)
   * [Delete](https://github.com/celdotro/marketplace/wiki/AWB-Delete)
   * [Print](https://github.com/celdotro/marketplace/wiki/AWB-Print)
+  * [Generate AWB](https://github.com/celdotro/marketplace/wiki/Generate-AWB)
 * [Campaigns](https://github.com/celdotro/marketplace/wiki/Campaigns-(en))
   * [Add campaign](https://github.com/celdotro/marketplace/wiki/Add-Campaign)
   * [Save campaign](https://github.com/celdotro/marketplace/wiki/Save-Campaign)

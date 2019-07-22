@@ -20,6 +20,7 @@ An object with the following attributes
 *  awb = new AWB number
 
 # Example - PHP
+> [https://github.com/celdotro/marketplace_examples/blob/master/AWB/5.generateAwb.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/5.generateAwb.php)
 
 # Example - JSON
 ```JSON
