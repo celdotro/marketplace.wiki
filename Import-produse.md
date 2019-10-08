@@ -62,7 +62,6 @@ importProducts
            * 0 = imagine noua
            * != 0 = ID-ul unei imagini existente
        * url = URL-ul imaginii
-     * cand = data de la care este disponibil
      * pret_vechi = pretul vechi
      * status = statusul produsului (1 daca nu e setat)
      * hasTVA = daca parametrul 'pretf' are sau nu TVA-ul inclus 
@@ -154,7 +153,6 @@ In caz de succes, va fi afisat mesajul "Total updated: X", unde X este numarul t
                 ],
                 "recomandate": 1,
                 "procesare_in": 1,
-                "cand": "2018-01-01 00:00:00",
                 "pret_vechi": 1,
                 "status": 1,
                 "hasTVA": 1,
