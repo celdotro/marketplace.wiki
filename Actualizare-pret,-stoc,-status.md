@@ -20,7 +20,6 @@ updateStockAndPrice
     * pretf = pretul de furnizor (numai daca nu este specificat pretul in lei)
     * status = statusul produsului
     * pret_vechi = pretul vechi
-    * start = data de inceput a pretului special (mai mica decat end)
     * procesare_in = timpul de livrare al produsului (in zile)
     * stoc = stocul aferent produsului
 
