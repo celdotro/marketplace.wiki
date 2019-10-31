@@ -64,8 +64,8 @@ Un obiect cu urmatoarele atribute
     ],
     "bad_list": [
       {
-        'column' => 'X',
-        'msg' => 'X'
+        'column': 'X',
+        'msg': 'X'
       }
     ]
   }
