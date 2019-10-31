@@ -90,6 +90,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Listare categorii](https://github.com/celdotro/marketplace/wiki/Listeaza-categorii)
   * [Listare produse](https://github.com/celdotro/marketplace/wiki/Listeaza-produse)
   * [Import produse](https://github.com/celdotro/marketplace/wiki/Import-produse)
+  * [Actualizare stoc, pret, status](https://github.com/celdotro/marketplace/wiki/Actualizare-pret,-stoc,-status)
   * [Adaugare bonus](https://github.com/celdotro/marketplace/wiki/Adauga-bonus)
   * [Listare bonus](https://github.com/celdotro/marketplace/wiki/Listeaza-bonus)
   * [Stergere bonus](https://github.com/celdotro/marketplace/wiki/Stergere-bonus)
