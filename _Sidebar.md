@@ -66,6 +66,7 @@
   * Listare categorii [[RO](https://github.com/celdotro/marketplace/wiki/Listeaza-categorii)] | List categories [[EN](https://github.com/celdotro/marketplace/wiki/List-categories)]
   * Listare produse [[RO](https://github.com/celdotro/marketplace/wiki/Listeaza-produse)] | List products [[EN](https://github.com/celdotro/marketplace/wiki/List-products)]
   * Import produse [[RO](https://github.com/celdotro/marketplace/wiki/Import-produse)] | Import products [[EN](https://github.com/celdotro/marketplace/wiki/Import-products)]
+  * Actualizare stoc, pret, status [[RO](https://github.com/celdotro/marketplace/wiki/Actualizare-pret,-stoc,-status)] | Update stock, price, status [[EN](https://github.com/celdotro/marketplace/wiki/Update-price,-old-price,-stock,-status)]
   * Adaugare bonus [[RO](https://github.com/celdotro/marketplace/wiki/Adauga-bonus)] | Add bonus [[EN](https://github.com/celdotro/marketplace/wiki/Add-bonus)]
   * Listare bonus [[RO](https://github.com/celdotro/marketplace/wiki/Listeaza-bonus)] | Get bonus [[EN](https://github.com/celdotro/marketplace/wiki/List-bonus)]
   * Stergere bonus [[RO](https://github.com/celdotro/marketplace/wiki/Stergere-bonus)] | Delete bonus [[EN](https://github.com/celdotro/marketplace/wiki/Delete-bonus)]
