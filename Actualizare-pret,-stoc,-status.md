@@ -26,8 +26,7 @@ updateStockAndPrice
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* updated = produse actualizate -> array
-  * (element din array) = modelul produsului
+* updated = produse actualizate -> numar
 * bad_list = produse nemodificate -> array
   * (element din array) = modelul produsului
 
