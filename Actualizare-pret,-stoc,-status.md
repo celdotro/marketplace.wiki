@@ -13,6 +13,7 @@ updateStockAndPrice
  
 # Parametri
 *Campurile scrise cu caractere aldine sunt obligatorii*  
+**Puteti trimite maxim 5000 produse intr-un singur request.**
   
 * products = array cu produsele sub forma unui sub-array -> array
   * (element din array) = produs -> array
