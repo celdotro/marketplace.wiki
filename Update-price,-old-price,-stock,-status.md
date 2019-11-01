@@ -13,7 +13,8 @@ updateStockAndPrice
  
 # Params
 *Fields with bold are required*  
-  
+**The limit per requested for products is 5000.**
+
 * products = array that contains a subarray with products-> array
   * (element from array) = product -> array
     * **products_model** = Product's model
