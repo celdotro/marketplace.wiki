@@ -1,5 +1,5 @@
 # Despre
-* Insereaza sau actualizeaza un produs.
+* Insereaza sau actualizeaza unul sau mai multe produse.
 * Poate primi o forma detaliata sau una scurta
   * **Forma detaliata** este folosita pentru produsele care nu au fost adaugate inca sau pentru care se fac schimbari majore (altele decat cele permise de parametrii formei scurte)
   * **Forma scurta** este pentru produsele deja aprobate
