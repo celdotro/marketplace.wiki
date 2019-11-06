@@ -120,6 +120,8 @@ In caz de succes, va fi afisat mesajul "Total updated: X", unde X este numarul t
       "products": {
           "0" :
               {
+                "forceInsert": 1,
+                "overridePrice": 1,
                 "products_name": "X",
                 "products_model": "X",
                 "manufacturers_name": "X",
