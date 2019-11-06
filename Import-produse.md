@@ -23,10 +23,10 @@ importProducts
 * actiune: importer
  
 # Parametri
-* forceInsert = insereaza produsele, iar daca mai exista, le adauga prefix
-* overridePrice = insereaza chiar daca diferenta este mai mare de 10%
 * (products) = lista produselor importate => pot fi 2 tipuri -> array
   1. *import complet* (campurile scrise cu caractere aldine sunt obligatorii iar pentru cele scrise cu caractere cursive urmeaza o regula care va fi specificata in acelasi rand) -> array
+     * **forceInsert = insereaza produsele, iar daca mai exista, le adauga prefix
+     * **overridePrice = insereaza chiar daca diferenta este mai mare de 10%
      * **products_name** = numele produsului
      * **products_model** = modelul produsului
      * **manufacturers_name** = numele producatorului
