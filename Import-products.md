@@ -25,8 +25,8 @@ importProducts
 # Parameters
 * (products) = list of imported products => there are 2 types -> array
   1. *full import* (fields written in bold characters are mandatory and those written in italics follow a rule that will be described in the same row) -> array
-     * **forceInsert** = inserts products and if they exists, then it adds a prefix
-     * **overridePrice** = inserts even if the price difference is greater than 10%
+     * forceInsert = inserts products and if they exists, then it adds a prefix
+     * overridePrice = inserts even if the price difference is greater than 10%
      * **products_name** = product's name
      * **products_model** = product's model
      * **manufacturers_name** = manufacturer's name
