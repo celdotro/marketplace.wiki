@@ -1,5 +1,5 @@
 # Link
-* In order to open the project, access the following link: https://documenter.getpostman.com/view/6917192/S17kzrZw
+* In order to open the project, access the following link: https://documenter.getpostman.com/view/7949575/SzYdUGoM?version=latest
 * Push "Run in Postman"
 
 # Program settings
