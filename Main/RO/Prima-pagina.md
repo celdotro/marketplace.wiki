@@ -31,7 +31,7 @@ WIKI-ul este structurat pe 2 nivele:
   * [Adaugare](https://github.com/celdotro/marketplace/wiki/Creare-AWB)
   * [Stergere](https://github.com/celdotro/marketplace/wiki/Stergere-AWB)
   * [Listare](https://github.com/celdotro/marketplace/wiki/Listare-AWB)
-  * [Print](https://github.com/celdotro/marketplace/wiki/AWB-Print)
+  * [Printare](https://github.com/celdotro/marketplace/wiki/Printare-AWB)
   * [Generare AWB](https://github.com/celdotro/marketplace/wiki/Generare-AWB)  
 * [Campanii](https://github.com/celdotro/marketplace/wiki/Campanii-(ro))
   * [Adaugare campanie](https://github.com/celdotro/marketplace/wiki/Adaugare-campanie)
