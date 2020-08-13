@@ -1,34 +1,55 @@
 # Despre
-Listarea unui AWB presupune trimiterea id-ului comenzii metodei din API.  
+* Listeaza toate AWB-urile unei comenzi
 
 # Clasa
-celmarket\AWB\AWBInfo
+celmarket\Orders\OrdersAWB
 
 # Metoda
-printAwb
+getAwbs
 
 # API
 * metoda: orders
-* actiune: printAwb
- 
+* actiune: getOrderAwbs
+
 # Parametri
-* cmd = ID-ul comenzii
+* orders_id = ID-ul comenzii
 
 # Raspuns
-Document PDF encodat in Base64.
+Un obiect cu urmatoarele atribute
+* success = 1 sau 0
+* list = lista de AWB-uri -> array
+    * (element din array) = un AWB -> obiect
+        * id = ID-ul AWB-ului
+        * courier_account = ID-ul contului de curier
+        * courier_id = ID-ul curierului
+        * courier = numele curierului
+        * awb_number = numarul AWB
+        * status_id = ID status AWB
+        * added = data adaugarii (Y-m-d H:i:s)
 
 # Exemplu - PHP
-> [https://github.com/celdotro/marketplace_examples/blob/master/AWB/3.printAwb.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/3.printAwb.php)
+> [https://github.com/celdotro/marketplace_examples/blob/master/AWB/2.getAwbs.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/2.getAwbs.php)
 
 # Exemplu - JSON
 ```JSON
 {
-  "request": {
-   "cmd": 1 
-  },
-  
-  "response": {
-    "X"
-  }
+    "request": {
+        "orders_id": 123
+    },
+
+    "response": {
+        "success": 1,
+        "list": [
+            {
+                "id": "e59b2779414e8a2ab9f9c753cb33ef39",
+                "courier_account": 6,
+                "courier_id": 1,
+                "courier": "Fan Courier",
+                "awb_number": "2225000120072",
+                "status_id": 1,
+                "added": "12-08-2020 11:09"
+            }
+        ]
+    }
 }
 ```
