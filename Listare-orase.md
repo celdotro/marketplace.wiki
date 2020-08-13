@@ -19,7 +19,7 @@ Un array cu urmatoarele elemente
 * (element din  array) = un oras
 
 # Exemplu - PHP
-<!-- > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php) -->
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/51.getCitiesList.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/51.getCitiesList.php)
 
 # Exemplu - JSON
 ```JSON
