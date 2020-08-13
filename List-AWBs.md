@@ -28,7 +28,7 @@ An object with the following attributes
         * added = added date (Y-m-d H:i:s)
 
 # Example - PHP
-<!-- > [https://github.com/celdotro/marketplace_examples/blob/master/AWB/5.generateAwb.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/5.generateAwb.php) -->
+> [https://github.com/celdotro/marketplace_examples/blob/master/AWB/2.getAwbs.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/2.getAwbs.php)
 
 # Example - JSON
 ```JSON
