@@ -1,24 +1,25 @@
 # Despre
-* Un AWB poate fi creat pentru o singura comanda
+* Seteaza un AWB deja generat pe o comanda
 
 # Clasa
-celmarket\AWB\AWBImport
+celmarket\Orders\OrdersAWB
 
 # Metoda
-importAwb
+setAwb
 
 # API
 * metoda: orders
-* actiune: importAwb
+* actiune: generateAwb
  
 # Parametri
-* cmd = ID-ul comenzii
-* awb = codul AWB-ului
-* idAdresaRidicare = ID-ul adresei de ridicare a produselor de catre curier (optional - in caz ca nu este specificat, se va folosi cel implicit)
+* orders_id = ID-ul comenzii
+* courier_id = ID-ul curierului
+* awb_number = numarul AWB
 
 # Raspuns
 Un obiect cu urmatoarele atribute
-* success = 1 => operatiunea a fost executata cu succes
+* success = 1 sau 0
+* awb_number = numarul AWB
 
 # Exemplu - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/AWB/1.importAWB.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/1.importAWB.php)
@@ -26,14 +27,16 @@ Un obiect cu urmatoarele atribute
 # Exemplu - JSON
 ```JSON
 {
-  "request": {
-   "cmd": 1,
-   "awb": 1,
-   "idAdresaRidicare": 1 
-  },
+    "request": {
+        "manual": true,
+        "orders_id": 1,
+        "courier_id": 1,
+        "awb_number": "123456789"
+    },
   
-  "response": {
-    "success": 1
-  }
+    "response": {
+        "success": 1,
+        "awb_number": "123456789"
+    }
 }
 ```
