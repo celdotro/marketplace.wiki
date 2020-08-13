@@ -33,7 +33,7 @@ An object with the following attributes
     * password = password is not valid
 
 # Example - PHP
-<!-- > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/4.addAddress.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/4.addAddress.php) -->
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/48.addAccount.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/48.addAccount.php)
 
 # Example - JSON
 ```JSON
