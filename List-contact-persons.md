@@ -37,7 +37,7 @@ An object with the following attributes
 * limit = limit per page
 
 # Example - PHP
-<!-- > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php) -->
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/45.getContacts.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/45.getContacts.php)
 
 # Example - JSON
 ```JSON
