@@ -33,7 +33,7 @@ Un obiect cu urmatoarele atribute
     * password = parola nu este valida
 
 # Exemplu - PHP
-<!-- > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/4.addAddress.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/4.addAddress.php) -->
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/48.addAccount.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/48.addAccount.php)
 
 # Exemplu - JSON
 ```JSON
