@@ -34,7 +34,7 @@ Un array cu urmatoarele elemente
         * 0 = contul este inactiv
 
 # Exemplu - PHP
-<!-- > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php) -->
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/47.getAccounts.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/47.getAccounts.php)
 
 # Exemplu - JSON
 ```JSON
