@@ -19,7 +19,7 @@ Un array cu urmatoarele elemente
 * (element din  array) = un judet
 
 # Exemplu - PHP
-<!-- > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php) -->
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/50.getCountiesList.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/50.getCountiesList.php)
 
 # Exemplu - JSON
 ```JSON
