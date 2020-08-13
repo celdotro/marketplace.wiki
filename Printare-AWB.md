@@ -21,7 +21,7 @@ Un obiect cu urmatoarele atribute
 * pdf = document PDF encodat in base64
 
 # Exemplu - PHP
-<!-- > [https://github.com/celdotro/marketplace_examples/blob/master/AWB/5.generateAwb.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/5.generateAwb.php) -->
+> [https://github.com/celdotro/marketplace_examples/blob/master/AWB/3.printAwb.php](https://github.com/celdotro/marketplace_examples/blob/master/AWB/3.printAwb.php)
 
 # Exemplu - JSON
 ```JSON
