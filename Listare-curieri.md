@@ -30,7 +30,7 @@ Un array cu urmatoarele elemente
         * 0 = curierul este inactiv
 
 # Exemplu - PHP
-<!-- > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php) -->
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/46.getCouriers.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/46.getCouriers.php)
 
 # Exemplu - JSON
 ```JSON
