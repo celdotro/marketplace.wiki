@@ -37,7 +37,7 @@ Un obiect cu urmatoarele atribute
 * limit = limita pe pagina
 
 # Exemplu - PHP
-<!-- > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php) -->
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/45.getContacts.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/45.getContacts.php)
 
 # Exemplu - JSON
 ```JSON
