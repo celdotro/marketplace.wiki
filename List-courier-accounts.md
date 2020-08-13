@@ -34,7 +34,7 @@ An array with the following elements
         * 0 = inactive
 
 # Example - PHP
-<!-- > [https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/6.listAddresses.php) -->
+> [https://github.com/celdotro/marketplace_examples/blob/master/Admin/47.getAccounts.php](https://github.com/celdotro/marketplace_examples/blob/master/Admin/47.getAccounts.php)
 
 # Example - JSON
 ```JSON
