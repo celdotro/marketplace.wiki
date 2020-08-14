@@ -17,6 +17,8 @@ sendOrderCustomEmail
 * **subject** = subiectul email-ului
 * **body** = continutul email-ului
 * replyID = ID-ul mesajului la care se raspunde
+* attachments = atasamente email
+* emailTest = adresa de email pentru teste
 
 # Raspuns
 Un obiect cu urmatoarele atribute
