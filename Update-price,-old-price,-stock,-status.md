@@ -18,6 +18,7 @@ updateStockAndPrice
 * products = array that contains a subarray with products-> array
   * (element from array) = product -> array
     * **products_model** = Product's model
+    * **vendor_ext_id** = unique identification id  (for products that have duplicate models)
     * pretf = price without VAT
     * status = Product's status
     * pret_vechi = Old prive
@@ -40,6 +41,7 @@ An object with the following props
    "products": [
     {
       "products_model": "X",
+      "vendor_ext_id": 1231231,
       "pretf": 1,
       "status": 1,
       "pret_vechi": 1,
@@ -48,6 +50,7 @@ An object with the following props
     },
     {
       "products_model": "X",
+      "vendor_ext_id": 4412212,
       "pretf": 1,
       "status": 1,
       "pret_vechi": 1,
