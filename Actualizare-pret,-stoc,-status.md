@@ -41,6 +41,7 @@ Un obiect cu urmatoarele atribute
    "products": [
     {
       "products_model": "X",
+      "vendor_ext_id": 1231112,
       "pretf": 1,
       "status": 1,
       "pret_vechi": 1,
@@ -49,6 +50,7 @@ Un obiect cu urmatoarele atribute
     },
     {
       "products_model": "X",
+      "vendor_ext_id": 2212322,
       "pretf": 1,
       "status": 1,
       "pret_vechi": 1,
