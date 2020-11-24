@@ -18,6 +18,7 @@ updateStockAndPrice
 * products = array cu produsele sub forma unui sub-array -> array
   * (element din array) = produs -> array
     * **products_model** = modelul produslui
+    * **vendor_ext_id** = codul unic intern al produsului (daca aveti mai multe produse cu model identic)
     * pretf = pretul de furnizor (numai daca nu este specificat pretul in lei)
     * status = statusul produsului
     * pret_vechi = pretul vechi
