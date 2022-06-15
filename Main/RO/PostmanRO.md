@@ -1,5 +1,5 @@
 # Link
-* Pentru a deschide proiectul, intrati pe link-ul urmator: https://documenter.getpostman.com/view/7949575/SzYdUGoM?version=latest
+* Pentru a deschide proiectul, intrati pe link-ul urmator: https://documenter.getpostman.com/view/7949575/UzBiQ8zj
 * Apasati pe Run in Postman
 
 # Setari in program
