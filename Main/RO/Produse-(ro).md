@@ -7,6 +7,7 @@ Dupa import, un produs va trece prin procesul de aprobare.
 * [Listare categorii](https://github.com/celdotro/marketplace/wiki/Listeaza-categorii)
 * [Listare produse](https://github.com/celdotro/marketplace/wiki/Listeaza-produse)
 * [Import produse](https://github.com/celdotro/marketplace/wiki/Import-produse)
+* [Listare status import produse](https://github.com/celdotro/marketplace/wiki/Get-products-import-status)
 * [Adaugare bonus](https://github.com/celdotro/marketplace/wiki/Adauga-bonus)
 * [Listare bonus](https://github.com/celdotro/marketplace/wiki/Listeaza-bonus)
 * [Stergere bonus](https://github.com/celdotro/marketplace/wiki/Stergere-bonus)
