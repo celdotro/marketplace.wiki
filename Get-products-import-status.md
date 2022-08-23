@@ -24,7 +24,7 @@ An array of objects with the following attributes
 * message = extra info
 
 # Import statuses
-* **IMPORT_PENDING** - Product it's in import queue waiting for approval
+* **IMPORT_PENDING** - Product is in import queue waiting for approval
 * **IMPORT_REFUSED** - Product has been rejected (message attribute offers reason)
 * **ON_SITE** - Product / Offer is published
 * **ON_SITE_PENDING_UPDATE** - Product / Offer is published but has modifications pending
