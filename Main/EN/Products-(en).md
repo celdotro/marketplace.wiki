@@ -7,6 +7,7 @@ After import, a product will be submitted for approval.
 * [List categories](https://github.com/celdotro/marketplace/wiki/List-categories)
 * [List products](https://github.com/celdotro/marketplace/wiki/List-products)
 * [Import products](https://github.com/celdotro/marketplace/wiki/Import-products)
+* [List products import status](https://github.com/celdotro/marketplace/wiki/Get-products-import-status)
 * [Add bonus](https://github.com/celdotro/marketplace/wiki/Add-bonus)
 * [Get bonus](https://github.com/celdotro/marketplace/wiki/List-bonus)
 * [Delete bonus](https://github.com/celdotro/marketplace/wiki/Delete-bonus)
