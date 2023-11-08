@@ -1,27 +1,28 @@
-# Despre
-* Permite stergerea unei facturi
 
-# Clasa
+# About
+* Allows the deletion of an invoice
+
+# Class
 celmarket\Invoices\InvoicesData
 
-# Metoda
+# Method
 removeInvoice
 
 # API
-* metoda: orders
-* actiunea: deleteOrderInvoice
+* method: orders
+* action: deleteOrderInvoice
  
-# Parametri
-* orders_id = id-ul comenzii
-* series = seria facturii
-* number = numarul facturii
+# Parameters
+* orders_id = order ID
+* series = invoice series
+* number = invoice number
 
-# Raspuns
-Un obiect cu urmatoarele atribute
-* success = 1 -> stergerea a fost realizata cu succes
+# Response
+An object with the following attributes
+* success = 1 -> deletion was successful
 
-# Exemplu - PHP
+# Example - PHP
 > [https://github.com/celdotro/marketplace_examples/blob/master/Invoices/2.removeInvoice.php](https://github.com/celdotro/marketplace_examples/blob/master/Invoices/2.removeInvoice.php)
 
-# Documentatie Postman
+# Postman Documentation
 > [https://documenter.getpostman.com/view/7949575/UzBiQ8zj#6f12a7cf-6c17-4587-b18c-4c35d8a9fd73](https://documenter.getpostman.com/view/7949575/UzBiQ8zj#6f12a7cf-6c17-4587-b18c-4c35d8a9fd73)
