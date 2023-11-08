@@ -25,6 +25,7 @@
   * Date cupon [[RO](https://github.com/celdotro/marketplace/wiki/Date-cupon)] | Coupons data [[EN](https://github.com/celdotro/marketplace/wiki/Coupon-data)]
   * Adaugare grup de produse in campanie [[RO](https://github.com/celdotro/marketplace/wiki/Adaugare-grup-de-produse-in-campanie)] | Add group of products to campaign [[EN](https://github.com/celdotro/marketplace/wiki/Add-products-group-to-campaign)]
 * Facturi [[RO](https://github.com/celdotro/marketplace/wiki/Facturi-(ro))] | Invoices [[EN](https://github.com/celdotro/marketplace/wiki/Invoices-(en))]
+  * Listeaza facturi [[RO](https://github.com/celdotro/marketplace/wiki/Listeaza-facturi)] | List invoices [[EN](https://github.com/celdotro/marketplace/wiki/List-invoices)]
   * Adaugare factura [[RO](https://github.com/celdotro/marketplace/wiki/Adaugare-factura)] | Add invoice [[EN](https://github.com/celdotro/marketplace/wiki/Add-invoice)]
   * Printare factura [[RO](https://github.com/celdotro/marketplace/wiki/Printare-factura)] | Print invoice [[EN](https://github.com/celdotro/marketplace/wiki/Print-Invoice)]
   * Stergere factura [[RO](https://github.com/celdotro/marketplace/wiki/Stergere-factura)] | Remove invoice [[EN](https://github.com/celdotro/marketplace/wiki/Remove-Invoice)]
